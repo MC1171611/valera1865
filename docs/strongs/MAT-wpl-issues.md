@@ -63,6 +63,14 @@ About 16,000 word rows; 330 have no Strong's number (mostly `\add` words and `¶
 | 5:38 | 2532–2534 | a los antiguos: | Probably an oversight |
 | 25:42 | 18869 | me | Probably an oversight |
 
+## Likely wrong (valid) numbers
+
+| Ref | WPL | Value | Likely |
+|---|---|---|---|
+| 6:25 | no (¿La vida no es más…?) | 5590 (copied from "vida") | 3780 |
+
+More may surface while settling the conventions — see `CONVENTIONS.md` §12.
+
 ## Other observations
 
 - 82 rows contain `\add` and also carry Strong's numbers (e.g. `para invalidar\add los\add*` → 2647). These need nested markup: `\w para invalidar\+add los\+add*|strong="G2647"\w*`.
