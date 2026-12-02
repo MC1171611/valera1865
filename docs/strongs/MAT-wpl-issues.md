@@ -15,7 +15,12 @@ Reviewed 2026-12-02 on branch `mateo-strongs-wpl`. Nothing in `USFM/` has been c
 
 About 16,000 word rows; 330 have no Strong's number (mostly `\add` words and `¶`).
 
-## Text differences vs. `USFM/41_MAT_RV1865.usfm`
+> **Update 2026-12-02:** the book files were replaced by the Paratext export (`USFM/41MATESrv1865.SFM`,
+> spelling update included). Against the new text, 184 of 1,107 Mateo lines now differ from the spreadsheet
+> (mostly accents). The table below is the comparison with the old file; the conversion script must
+> re-align the spreadsheet words to the current text.
+
+## Text differences vs. the old `USFM/41_MAT_RV1865.usfm`
 
 1,102 of 1,107 lines rebuild identically. The spreadsheet is older in these 5; **the repo text wins**:
 
