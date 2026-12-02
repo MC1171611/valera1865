@@ -1,7 +1,10 @@
 # Mateo — Strong's WPL spreadsheet review
 
-Source: `RV1865.wpl.xlsx`, sheet `MAT` (also contains a `2JN` sheet in the same layout and an empty `Sheet1`).
-Reviewed 2026-12-02 on branch `mateo-strongs-wpl`. Nothing in `USFM/` has been changed yet.
+Source: `docs/strongs/RV1865.wpl.xlsx`, sheet `MAT` (also contains a `2JN` sheet in the same layout and an empty `Sheet1`).
+Reviewed 2026-12-02 on branch `mateo-strongs-wpl`.
+
+**Review status: pending.** The issues below are flagged for review; none of the Strong's numbers have been
+changed yet. In the tables, "Row" means the value in the spreadsheet's `Line` column.
 
 ## Spreadsheet layout
 
@@ -16,9 +19,16 @@ Reviewed 2026-12-02 on branch `mateo-strongs-wpl`. Nothing in `USFM/` has been c
 About 16,000 word rows; 330 have no Strong's number (mostly `\add` words and `¶`).
 
 > **Update 2026-12-02:** the book files were replaced by the Paratext export (`USFM/41MATESrv1865.SFM`,
-> spelling update included). Against the new text, 184 of 1,107 Mateo lines now differ from the spreadsheet
-> (mostly accents). The table below is the comparison with the old file; the conversion script must
-> re-align the spreadsheet words to the current text.
+> spelling update included), and the spreadsheet's WPL words were then updated to the new spellings
+> (237 cells in `MAT`, 3 in `2JN`; Strong's numbers and WJ marks untouched). All 1,107 Mateo lines and
+> all 21 lines of 2 Juan now rebuild identically from the spreadsheet. Notes from that update:
+>
+> - 9:36 `derramadas`→`derramados`, `esparcidas,`→`esparcidos,` (wording correction in the text).
+> - 18:3 `que sino`→`que si no` (still one row, 1437 3361).
+> - 5:1 `\add Jesús\add*`→`Jesús`; the row remains untagged (no Ἰησοῦς in the Greek). Decide whether it needs a number.
+> - 2 Juan: `solo`→`sólo` follows the exported text (an accent added, not removed); check in Paratext.
+>
+> The section below is the original comparison with the old file, kept for reference.
 
 ## Text differences vs. the old `USFM/41_MAT_RV1865.usfm`
 
