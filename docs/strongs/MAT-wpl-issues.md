@@ -1,0 +1,107 @@
+# Mateo — Strong's WPL spreadsheet review
+
+Source: `docs/strongs/RV1865.wpl.xlsx`, sheet `MAT` (also contains a `2JN` sheet in the same layout and an empty `Sheet1`).
+Reviewed 2026-12-02 on branch `mateo-strongs-wpl`.
+
+**Review status: pending.** The issues below are flagged for review; none of the Strong's numbers have been
+changed yet. In the tables, "Row" means the value in the spreadsheet's `Line` column.
+
+## Spreadsheet layout
+
+| Column | Content |
+|---|---|
+| Line | Row number (has gaps; not reliable as a key) |
+| WJ | `TRUE` when the row is words of Jesus |
+| USFM | Structural lines: `\id`, `\toc1-3`, `\mt`, `\cl`, `\c`, `\v` |
+| WPL | Spanish word or phrase (may contain `\add…\add*`, `\sc…\sc*`, `¶`, punctuation) |
+| Strongs ×4 | Greek Strong's numbers (1–4 per phrase) |
+
+About 16,000 word rows; 330 have no Strong's number (mostly `\add` words and `¶`).
+
+> **Update 2026-12-02:** the book files were replaced by the Paratext export (`USFM/41MATESrv1865.SFM`,
+> spelling update included), and the spreadsheet's WPL words were then updated to the new spellings
+> (237 cells in `MAT`, 3 in `2JN`; Strong's numbers and WJ marks untouched). All 1,107 Mateo lines and
+> all 21 lines of 2 Juan now rebuild identically from the spreadsheet. Notes from that update:
+>
+> - 9:36 `derramadas`→`derramados`, `esparcidas,`→`esparcidos,` (wording correction in the text).
+> - 18:3 `que sino`→`que si no` (still one row, 1437 3361).
+> - 5:1 `\add Jesús\add*`→`Jesús`; the row remains untagged (no Ἰησοῦς in the Greek). Decide whether it needs a number.
+> - 2 Juan: `solo`→`sólo` follows the exported text (an accent added, not removed); check in Paratext.
+>
+> The section below is the original comparison with the old file, kept for reference.
+
+## Text differences vs. the old `USFM/41_MAT_RV1865.usfm`
+
+1,102 of 1,107 lines rebuild identically. The spreadsheet is older in these 5; **the repo text wins**:
+
+| Ref | Spreadsheet | Repo |
+|---|---|---|
+| 5:1 | `\add Jesús\add*` | Jesús (not marked as added) |
+| 8:17 | El tomó | Él tomó |
+| 20:23 | El les dice | Él les dice |
+| 21:16 | Si: | Sí: |
+| 22:43 | El les dice | Él les dice |
+
+## Invalid Strong's numbers (Greek ends at 5624)
+
+"Likely" values are unverified guesses from the Greek text; check before applying.
+
+| Ref | Row | WPL | Value(s) | Likely |
+|---|---|---|---|---|
+| 6:16 | 3091 | que ayunan. | 35822 | 3522 |
+| 6:31 | 3444 | o | 22288 | 2228 |
+| 8:32 | 4740 | de los | 33588 | 3588 |
+| 10:15 | 5871 | os | 8213 | 5213 |
+| 13:30 | 8878 | allegádlo | 48863 | 4863 |
+| 15:33 | 10831 | tantos | 6118 | 5118 |
+| 16:7 | 11085 | tomamos | 32983 | 2983 |
+| 17:4 | 11679 | otra. | 11520 | 1520 |
+| 17:27 | 12145 | porque | 24443 | 2443 |
+| 19:15 | 13313 | las manos, | 3588, 8495 | 3588, 5495 |
+| 20:10 | 13843 | los primeros, | 33588, 4413 | 3588, 4413 |
+| 20:12 | 13891 | el calor | 35588, 2742 | 3588, 2742 |
+| 21:38 | 15220 | al hijo, | 3588, 8207 | 3588, 5207 |
+| 22:34 | 16032 | se juntaron | 5863 | 4863 |
+| 23:26 | 16754 | lo \add que está\add* de fuera | 3588, 16622 | 3588, 1622 |
+| 23:34 | 16916 | escribas; | 0.1122 (decimal) | 1122 |
+| 24:24 | 17479 | darán | 0.02 (decimal) | ? (1325?) |
+| 25:24 | 18472 | también | 25302 | 2532 |
+| 25:25 | 18515 | lo \add que es\add* tuyo. | 53588, 4674 | 3588, 4674 |
+| 25:35 | 18715 | tuve hambre, | 9383 | 3983 |
+
+## Untagged words (not `\add`, not `¶`)
+
+| Ref | Rows | WPL | Note |
+|---|---|---|---|
+| 1:11 | 182–186 | [a Joacim; y Joacim engendró] | Bracketed text not in the Greek — leave untagged |
+| 1:19 | 335 | como | Probably an oversight |
+| 5:38 | 2532–2534 | a los antiguos: | Probably an oversight |
+| 25:42 | 18869 | me | Probably an oversight |
+
+## Likely wrong (valid) numbers
+
+| Ref | WPL | Value | Likely |
+|---|---|---|---|
+| 6:25 | no (¿La vida no es más…?) | 5590 (copied from "vida") | 3780 |
+
+More may surface while settling the conventions — see `CONVENTIONS.md` §12.
+
+## Other observations
+
+- 82 rows contain `\add` and also carry Strong's numbers (e.g. `para invalidar\add los\add*` → 2647). These need nested markup: `\w para invalidar\+add los\+add*|strong="G2647"\w*`.
+- `\add` count: 307 in spreadsheet vs 306 in repo (the 5:1 difference above).
+- The repo has no `\wj` yet; the WJ column would add it (≈9,250 word rows).
+
+## Proposed USFM 3 conversion rules
+
+- One `\w …|strong="G####"\w*` per WPL row; multiple numbers as `strong="G3588,G935"`.
+- Leading `¿ ¡ ( [` and trailing `. , ; : ? ! ) ]` stay outside `\w`.
+- Inside `\wj … \wj*` use `\+w … \+w*`; close `\wj*` before each `\v`.
+- `\add` inside a tagged phrase becomes `\+add`; untagged `\add`, `¶` and brackets stay as plain text.
+- Validate by stripping tags and diffing each verse against the current file; then run through u2o.
+
+## Open decisions
+
+1. Add `\wj` from the WJ column, or Strong's only?
+2. Fix typos in the spreadsheet, or apply the "Likely" column with review?
+3. Include 2 Juan on this branch?
