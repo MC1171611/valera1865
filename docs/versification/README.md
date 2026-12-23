@@ -1,4 +1,4 @@
-# Verse numbering: Reina-Valera 1865 and the KJV
+# Verse numbering: Valera 1865 and the KJV
 
 In ten books the 1865 printing numbers some verses differently from the King James Version.
 This table lists every such verse, so the two texts can be lined up verse by verse, for example
@@ -20,7 +20,7 @@ printing splits in two lists two verses; two KJV verses that it joins list the s
 Made with `Tools/usfm2json.py` in the Sermon Notes app (MC1171611/sermonfolder), which uses the
 map to look up passages typed with either numbering and to show the KJV and the Valera side by side.
 
-| KJV | Reina-Valera 1865 | How |
+| KJV | Valera 1865 | How |
 |---|---|---|
 | Judges 14:18 | Jueces 14:18, 14:19 | `\va` |
 | Judges 14:19 | Jueces 14:20 | `\va` |
