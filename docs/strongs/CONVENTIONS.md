@@ -6,6 +6,8 @@ places where Mateo is inconsistent and a choice is needed before other books are
 
 Status: **draft for review**. Nothing here is final until marked as decided.
 
+Decided so far: dictionary (lemma) numbers, not form numbers (Vince, 2026-12-29; section 12, item 1).
+
 ---
 
 ## 1. The unit of tagging: one row = one Greek correspondence
@@ -29,9 +31,9 @@ Each WPL row is the Spanish word or phrase that renders one Greek word (or a tig
   - `el Señor` → 5259, 3588, 2962 (ὑπὸ τοῦ κυρίου)
   - `Juan` → 846, 3588, 2491 (αὐτὸς ὁ Ἰωάννης)
 - Use several numbers when the Spanish cannot be split without breaking a word or an idiom:
-  - `conviene` → 4241, 2076 (πρέπον ἐστίν)
+  - `conviene` → 4241, 1510 (πρέπον ἐστίν)
   - `haber concebido` → 1722, 1064, 2192 (ἐν γαστρὶ ἔχουσα)
-  - `que interpretado quiere decir:` → 3739, 2076, 3177
+  - `que interpretado quiere decir:` → 3739, 1510, 3177
 
 ## 3. The Greek article (3588)
 
@@ -68,13 +70,14 @@ Fixed phrases stay together: `en pos de` → 3694 · `al rededor de` → 4012 ·
   (`le` 154/159, `su` 106/111, `sus` 65/68).
 - Enclitic pronouns stay on the verb row, with 846 added when the Greek has it:
   `dejarla` → 630, 846 · `a adorarle.` → 4352, 846.
-- First and second person: see section 12, item 1 (inconsistent).
+- First and second person → the dictionary number: **1473** (ἐγώ: yo, me, mí, mi, nos, nosotros, nuestro) and
+  **4771** (σύ: tú, te, ti, tu, os, vosotros, vuestro).
 
 ## 6. Verbs
 
 - One row per Greek verb, including Spanish auxiliaries and reflexive `se`:
   `he venido` → 2064 · `se cumpliese` → 4137 · `habéis de comer,` → 5315.
-- `es` → 2076 (67) or 1510 (27) — see section 12, item 1.
+- Every form of εἰμί (`es`, `son`, `era`, `será`, `sea`…) → the dictionary number **1510**.
 
 ## 7. Conjunctions and particles
 
@@ -119,21 +122,20 @@ Fixed phrases stay together: `en pos de` → 3694 · `al rededor de` → 4012 ·
 
 ## 12. Inconsistencies to decide before tagging other books
 
-1. **Pronoun and verb numbers: form numbers or dictionary (lemma) numbers.**
-   Strong's has separate numbers for many inflected forms. Mateo uses both systems:
+1. **DECIDED 2026-12-29 (Vince): dictionary (lemma) numbers, not form numbers.**
+   Strong's has separate numbers for many inflected forms, and Mateo mixed both systems. The form numbers in
+   the spreadsheet were converted (806 cells in `MAT`; `2JN` had none):
 
-   | Spanish | Form numbers | Dictionary number |
+   | Dictionary number | Form numbers it replaces | Cells changed |
    |---|---|---|
-   | os | 5213, 5209 (78) | 4771 (25) |
-   | te | 4571, 4671 (35) | 4771 (16) |
-   | me | 3165, 3427, 3450 (32) | 1473 (5) |
-   | vosotros | 5210, 5216, 5209 (38) | 4771 (13) |
-   | nos | 2248, 2254 (5) | 1473 (2) |
-   | es | 2076 (67) | 1510 (27) |
+   | 1473 ἐγώ | 1691, 1698, 1700, 2248, 2249, 2254, 2257, 3165, 3427, 3450 | 191 |
+   | 4771 σύ | 4571, 4671, 4675, 5209, 5210, 5213, 5216 | 342 |
+   | 1510 εἰμί | 1488, 1498, 1511, 1526, 2070, 2071, 2075, 2076, 2077, 2252, 2258, 2277, 2468, 5600, 5607 | 214 |
+   | 3778 οὗτος | 5023, 5024, 5025, 5026, 5124–5130 | 59 |
 
-   Choosing the dictionary numbers (1473, 4771, 1510) matches what the tagged Greek texts and most modern
-   tools use, and makes the concordance/lexicon cleaner. Choosing form numbers matches older KJV-style
-   tagging. Either way, the other numbers can be converted automatically.
+   Not converted, because Strong's gives them entries of their own rather than calling them a case or person of
+   another word: 2036 (εἶπον), 4483 and 2046 (said), 1492 (saw), 2400 and 2396 (he aquí), 5315 (ate), 4119 and 4118 (more, most).
+   Robinson's tagged text files several of these under 3004, 3708 and 4183. Still to be confirmed.
 
 2. **Article on its own row or joined to the noun.** Both occur for the same construction:
    `la` (3588) + `nave` (4143) on two rows, but `la transmigración` → 3588, 3350 on one row

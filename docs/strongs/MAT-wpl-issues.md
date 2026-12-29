@@ -3,8 +3,8 @@
 Source: `docs/strongs/RV1865.wpl.xlsx`, sheet `MAT` (also contains a `2JN` sheet in the same layout and an empty `Sheet1`).
 Reviewed 2026-12-02 on branch `mateo-strongs-wpl`.
 
-**Review status: pending.** The issues below are flagged for review; none of the Strong's numbers have been
-changed yet. In the tables, "Row" means the value in the spreadsheet's `Line` column.
+**Review status: pending.** The issues below are flagged for review. The only change to the numbers so far is the
+2026-12-29 conversion of form numbers to dictionary numbers (`CONVENTIONS.md` section 12, item 1). In the tables, "Row" means the value in the spreadsheet's `Line` column.
 
 ## Spreadsheet layout
 
@@ -29,6 +29,20 @@ About 16,000 word rows; 330 have no Strong's number (mostly `\add` words and `¶
 > - 2 Juan: `solo`→`sólo` follows the exported text (an accent added, not removed); check in Paratext.
 >
 > The section below is the original comparison with the old file, kept for reference.
+
+> **Update 2026-12-29:** every number was compared, verse by verse, with Robinson's tagged Textus Receptus
+> (<https://github.com/byztxt/greektext-textus-receptus>, public domain). It found many more typing slips than the
+> tables below: valid numbers that belong to another word (3:11 `agua` 520 for 5204). All proposals, including the ones
+> below, are in **`MAT-number-corrections.csv`**: 186 rows (182 Mateo, 4 2 Juan), **none applied**. That file replaces the
+> "Likely" columns below, which predate the conversion to dictionary numbers.
+>
+> - Limit of the check: it finds a number whose Greek word is not in the verse, or is used more often than the Greek
+>   has it. It does not find two numbers swapped inside one verse.
+> - Names and the article (section 12, item 3): 723 names compared. In 7 the Greek has the article and the row lacks 3588
+>   (3:9, 3:16, 4:23, 8:10, 15:1, 17:8, 21:27); they are in the CSV. The other names without 3588 follow the Greek.
+> - Neighbouring rows with the same number (item 4): only 6:25 and 24:21 are errors; both are in the CSV.
+> - 5:38 `a los antiguos:` has no Greek behind it in this text, and neither do 5:1 `Jesús` and 1:19 `como`: they can
+>   stay untagged. 25:42 `me` is a real slip: its number is on the next row.
 
 ## Text differences vs. the old `USFM/41_MAT_RV1865.usfm`
 
