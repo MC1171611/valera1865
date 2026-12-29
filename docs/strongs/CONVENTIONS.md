@@ -6,7 +6,8 @@ places where Mateo is inconsistent and a choice is needed before other books are
 
 Status: **draft for review**. Nothing here is final until marked as decided.
 
-Decided so far: dictionary (lemma) numbers, not form numbers (Vince, 2026-12-29; section 12, item 1).
+Decided so far: dictionary (lemma) numbers, not form numbers (section 12, item 1); names and 3588 follow the
+Greek (item 3); numbers on supplied words (item 5). All Vince, 2026-12-29. Still open: the article (item 2).
 
 ---
 
@@ -135,7 +136,8 @@ Fixed phrases stay together: `en pos de` → 3694 · `al rededor de` → 4012 ·
 
    Not converted, because Strong's gives them entries of their own rather than calling them a case or person of
    another word: 2036 (εἶπον), 4483 and 2046 (said), 1492 (saw), 2400 and 2396 (he aquí), 5315 (ate), 4119 and 4118 (more, most).
-   Robinson's tagged text files several of these under 3004, 3708 and 4183. Still to be confirmed.
+   Robinson's tagged text files several of these under 3004, 3708 and 4183. Vince confirmed on 2026-12-29 that
+   Strong's own entries are kept.
 
 2. **Article on its own row or joined to the noun.** Both occur for the same construction:
    `la` (3588) + `nave` (4143) on two rows, but `la transmigración` → 3588, 3350 on one row
@@ -144,14 +146,13 @@ Fixed phrases stay together: `en pos de` → 3694 · `al rededor de` → 4012 ·
    Suggestion: give the article its own row whenever the Spanish article directly renders the Greek article,
    and join only when something comes between them (`su padre,` → 3588, 3962).
 
-3. **Names with and without 3588.** `Jesús` alone has 3588 141 times and not 20 times; `Dios` 24 / 26;
-   `Pedro` 16 / 8. Some are real Greek differences; others may be oversights. Check against the Greek text.
+3. **DECIDED 2026-12-29: names follow the Greek.** 3588 when the Greek has the article, none when it doesn't.
+   Mateo was checked against the Greek; the 7 names that lacked it were corrected.
 
-4. **Repeated numbers on neighbouring rows.** 27 places where two neighbouring rows carry the same number.
-   Most are genuine (`Señor, Señor,`), but some look like copy errors:
-   6:25 `vida` | `no` both 5590 (`no` is probably 3780, οὐχί).
+4. **SETTLED 2026-12-29: repeated numbers.** When one Greek word is split over two Spanish rows, both rows carry its
+   number (`recibirán` | `por heredad.` → 2816). The copy errors found in Mateo (6:25, 24:21 and others) were corrected.
 
-5. **Supplied words that render an article** (`\add hijo\add*` → 3588). Keep tagging these, or always leave
-   `\add` untagged?
+5. **DECIDED 2026-12-29: supplied words.** An `\add` word keeps a number when a Greek word stands behind it
+   (`\add hijo\add*` → 3588, nine such rows in Mateo); otherwise it stays untagged.
 
 See `MAT-wpl-issues.md` for invalid numbers and text differences.

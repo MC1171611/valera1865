@@ -3,8 +3,8 @@
 Source: `docs/strongs/RV1865.wpl.xlsx`, sheet `MAT` (also contains a `2JN` sheet in the same layout and an empty `Sheet1`).
 Reviewed 2026-12-02 on branch `mateo-strongs-wpl`.
 
-**Review status: pending.** The issues below are flagged for review. The only change to the numbers so far is the
-2026-12-29 conversion of form numbers to dictionary numbers (`CONVENTIONS.md` section 12, item 1). In the tables, "Row" means the value in the spreadsheet's `Line` column.
+**Review status: corrections applied 2026-12-29**, approved by Vince: form numbers became dictionary numbers, and the 186
+rows in `MAT-number-corrections.csv` were corrected. The tables below are kept as the record of the first review. In the tables, "Row" means the value in the spreadsheet's `Line` column.
 
 ## Spreadsheet layout
 
@@ -33,7 +33,7 @@ About 16,000 word rows; 330 have no Strong's number (mostly `\add` words and `¶
 > **Update 2026-12-29:** every number was compared, verse by verse, with Robinson's tagged Textus Receptus
 > (<https://github.com/byztxt/greektext-textus-receptus>, public domain). It found many more typing slips than the
 > tables below: valid numbers that belong to another word (3:11 `agua` 520 for 5204). All proposals, including the ones
-> below, are in **`MAT-number-corrections.csv`**: 186 rows (182 Mateo, 4 2 Juan), **none applied**. That file replaces the
+> below, are in **`MAT-number-corrections.csv`**: 186 rows (182 Mateo, 4 2 Juan), all applied. That file replaces the
 > "Likely" columns below, which predate the conversion to dictionary numbers.
 >
 > - Limit of the check: it finds a number whose Greek word is not in the verse, or is used more often than the Greek
@@ -114,8 +114,8 @@ More may surface while settling the conventions — see `CONVENTIONS.md` §12.
 - `\add` inside a tagged phrase becomes `\+add`; untagged `\add`, `¶` and brackets stay as plain text.
 - Validate by stripping tags and diffing each verse against the current file; then run through u2o.
 
-## Open decisions
+## Decisions (Vince, 2026-12-29)
 
-1. Add `\wj` from the WJ column, or Strong's only?
-2. Fix typos in the spreadsheet, or apply the "Likely" column with review?
-3. Include 2 Juan on this branch?
+1. The words of Jesus are marked: `\wj` comes from the WJ column when the tagged USFM is made.
+2. Corrections are made in the spreadsheet, from the reviewed list.
+3. 2 Juan stays with Mateo as the second test book.
