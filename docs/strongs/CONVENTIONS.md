@@ -8,7 +8,7 @@ Status: **draft for review**. Nothing here is final until marked as decided.
 
 Decided so far: dictionary (lemma) numbers, not form numbers (section 12, item 1); names and 3588 follow the
 Greek (item 3); numbers on supplied words (item 5). the article gets its own row (item 2);
-the words of Jesus are marked in the data. All Vince, 2026-12-29. Still open: possessives and other grouped words (item 6).
+the words of Jesus are marked in the data. All Vince, 2026-12-29. Possessives and similar words are split from their noun (item 6).
 
 ---
 
@@ -29,7 +29,7 @@ Each WPL row is the Spanish word or phrase that renders one Greek word (or a tig
 
 - Up to 4 numbers per row.
 - **Numbers are listed in Greek word order**, not Spanish order:
-  - `a su pueblo` → 3588, 2992, 846 (τὸν λαὸν αὐτοῦ)
+  - `cuando le vieron,` → 1492, 846 (ἰδόντες αὐτὸν)
   - `el` → 5259, 3588 (ὑπὸ τοῦ, before `Señor` 2962)
   - `Juan` → 846, 3588, 2491 (αὐτὸς ὁ Ἰωάννης)
 - Use several numbers when the Spanish cannot be split without breaking a word or an idiom:
@@ -142,8 +142,8 @@ Fixed phrases stay together: `en pos de` → 3694 · `al rededor de` → 4012 ·
    Strong's own entries are kept.
 
 2. **DECIDED 2026-12-29 (Vince): split a row where a separate part of the Spanish translates its own Greek word.**
-   Anything that translates a single Greek word stays whole, however long it is. Applied to the article in Mateo:
-   956 rows were split (1,023 rows added); 2 Juan needed none.
+   Anything that translates a single Greek word stays whole, however long it is. Applied in Mateo:
+   956 rows were split for the article (1,023 rows added), then 320 more under item 6 (401 rows added). 2 Juan needed none.
 
    | Case | Example |
    |---|---|
@@ -170,9 +170,22 @@ Fixed phrases stay together: `en pos de` → 3694 · `al rededor de` → 4012 ·
 5. **DECIDED 2026-12-29: supplied words.** An `\add` word keeps a number when a Greek word stands behind it
    (`\add hijo\add*` → 3588, nine such rows in Mateo); otherwise it stays untagged.
 
-6. **OPEN: possessives, demonstratives and adjectives.** `su`, `mi`, `este`, `aquel` have their own row in some places
-   (`su` 846, 106 rows) and are joined in about 220 others (`su nombre` 3588, 3686, 846). The rule in item 2 would split them.
-   Left joined until decided. Five other unclear phrases are listed in
-   `MAT-wpl-issues.md`.
+6. **DECIDED 2026-12-29 (Vince): possessives, demonstratives and similar words get their own row.**
+
+   | Case | Example |
+   |---|---|
+   | Possessive or demonstrative + noun | `su` 846 \| `nombre` 3588, 3686 · `esta` 3778 \| `piedra,` 3588, 3037 |
+   | The same after `a`, `de`, `con` that stands for the Greek article | `a` 3588 \| `su` 846 \| `pueblo` 2992 |
+   | Possessive where the Greek has only the article | `sus` 3588 \| `discípulos,` 3101 |
+   | Adjective or number + noun | `con gran` 3173 \| `voz,` 5456 |
+   | Object pronoun before the verb | `le` 846 \| `vistieron` 1746 |
+   | Preposition + noun | `de` 575 \| `lejos` 3113 |
+
+   Stays whole:
+
+   - One Greek word whose translation wraps around another: `como los diez oyeron` 191, 3588, 1176 · `cuando le vieron,` 1492, 846.
+   - One Greek word that is a phrase in Spanish, with its article: `los de Herodes,` 3588, 2265.
+   - A `y` or `como` with no Greek word of its own, which belongs to the verb: `y le adoraron,` 4352, 846.
+   - Fixed expressions: `por tanto`, `¿por qué`, `cualquiera que`, `hasta que`, `he menester`.
 
 See `MAT-wpl-issues.md` for invalid numbers and text differences.

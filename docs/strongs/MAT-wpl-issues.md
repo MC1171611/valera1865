@@ -122,9 +122,9 @@ More may surface while settling the conventions — see `CONVENTIONS.md` §12.
 2. Corrections are made in the spreadsheet, from the reviewed list.
 3. 2 Juan stays with Mateo as the second test book.
 
-## Unclear splits (open)
+## Phrases kept whole (decided by Vince, 2026-12-29)
 
-Left whole for now. The article rule doesn't say clearly how to divide them:
+One Greek word wraps around another, or the phrase is a single name in Greek:
 
 | Ref | Phrase | Numbers | Why |
 |---|---|---|---|
