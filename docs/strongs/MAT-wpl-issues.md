@@ -33,13 +33,14 @@ About 16,000 word rows; 330 have no Strong's number (mostly `\add` words and `¶
 > **Update 2026-12-29:** every number was compared, verse by verse, with Robinson's tagged Textus Receptus
 > (<https://github.com/byztxt/greektext-textus-receptus>, public domain). It found many more typing slips than the
 > tables below: valid numbers that belong to another word (3:11 `agua` 520 for 5204). All proposals, including the ones
-> below, are in **`MAT-number-corrections.csv`**: 186 rows (182 Mateo, 4 2 Juan), all applied. That file replaces the
+> below, are in **`MAT-number-corrections.csv`**: 186 rows (182 Mateo, 4 2 Juan). 184 are applied; two
+> added a second article by mistake and were withdrawn (4:23, 17:8). That file replaces the
 > "Likely" columns below, which predate the conversion to dictionary numbers.
 >
 > - Limit of the check: it finds a number whose Greek word is not in the verse, or is used more often than the Greek
 >   has it. It does not find two numbers swapped inside one verse.
-> - Names and the article (section 12, item 3): 723 names compared. In 7 the Greek has the article and the row lacks 3588
->   (3:9, 3:16, 4:23, 8:10, 15:1, 17:8, 21:27); they are in the CSV. The other names without 3588 follow the Greek.
+> - Names and the article (section 12, item 3): 723 names compared. In 5 the Greek has the article and the row lacked 3588
+>   (3:9, 3:16, 8:10, 15:1, 21:27); they are in the CSV. The other names without 3588 follow the Greek.
 > - Neighbouring rows with the same number (item 4): only 6:25 and 24:21 are errors; both are in the CSV.
 > - 5:38 `a los antiguos:` has no Greek behind it in this text, and neither do 5:1 `Jesús` and 1:19 `como`: they can
 >   stay untagged. 25:42 `me` is a real slip: its number is on the next row.
@@ -117,5 +118,18 @@ More may surface while settling the conventions — see `CONVENTIONS.md` §12.
 ## Decisions (Vince, 2026-12-29)
 
 1. The words of Jesus are marked: `\wj` comes from the WJ column when the tagged USFM is made.
+   The color is a display setting that each reader can turn on or off.
 2. Corrections are made in the spreadsheet, from the reviewed list.
 3. 2 Juan stays with Mateo as the second test book.
+
+## Unclear splits (open)
+
+Left whole for now. The article rule doesn't say clearly how to divide them:
+
+| Ref | Phrase | Numbers | Why |
+|---|---|---|---|
+| 14:13 | cuando el pueblo \add lo\add* oyó, | 191, 3588, 3793 | `cuando … oyó` is one Greek word, with `el pueblo` inside it |
+| 14:14 | los que de ellos había enfermos. | 3588, 732, 846 | same, around `de ellos` |
+| 20:24 | como los diez oyeron | 191, 3588, 1176 | same, around `los diez` |
+| 24:46 | cuando su Señor viniere, | 2064, 3588, 2962, 846 | same, around `su Señor` |
+| 22:16 | los de Herodes, | 3588, 2265 | one Greek word (Herodians) plus its article; `los` could be either |

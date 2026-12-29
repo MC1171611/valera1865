@@ -7,7 +7,8 @@ places where Mateo is inconsistent and a choice is needed before other books are
 Status: **draft for review**. Nothing here is final until marked as decided.
 
 Decided so far: dictionary (lemma) numbers, not form numbers (section 12, item 1); names and 3588 follow the
-Greek (item 3); numbers on supplied words (item 5). All Vince, 2026-12-29. Still open: the article (item 2).
+Greek (item 3); numbers on supplied words (item 5). the article gets its own row (item 2);
+the words of Jesus are marked in the data. All Vince, 2026-12-29. Still open: possessives and other grouped words (item 6).
 
 ---
 
@@ -26,10 +27,10 @@ Each WPL row is the Spanish word or phrase that renders one Greek word (or a tig
 
 ## 2. Several numbers on one row
 
-- Up to 4 numbers per row (Mateo: 1 → 13,569 rows; 2 → 2,023; 3 → 343; 4 → 36).
+- Up to 4 numbers per row.
 - **Numbers are listed in Greek word order**, not Spanish order:
   - `a su pueblo` → 3588, 2992, 846 (τὸν λαὸν αὐτοῦ)
-  - `el Señor` → 5259, 3588, 2962 (ὑπὸ τοῦ κυρίου)
+  - `el` → 5259, 3588 (ὑπὸ τοῦ, before `Señor` 2962)
   - `Juan` → 846, 3588, 2491 (αὐτὸς ὁ Ἰωάννης)
 - Use several numbers when the Spanish cannot be split without breaking a word or an idiom:
   - `conviene` → 4241, 1510 (πρέπον ἐστίν)
@@ -118,6 +119,7 @@ Fixed phrases stay together: `en pos de` → 3694 · `al rededor de` → 4012 ·
 - Leading `¿` (171), `¡` (27), `(` and `[` stay attached the same way.
 - Bracketed text not found in the Greek (1:11 `[a Joacim; y Joacim engendró]`) is untagged.
 - **WJ column**: `TRUE` on every row spoken by Jesus; speech introductions (`dijo:`) are not marked.
+  The marks belong in the data (`\wj` in the tagged USFM). The color is a display setting: each reader can turn the red on or off.
 
 ---
 
@@ -139,20 +141,38 @@ Fixed phrases stay together: `en pos de` → 3694 · `al rededor de` → 4012 ·
    Robinson's tagged text files several of these under 3004, 3708 and 4183. Vince confirmed on 2026-12-29 that
    Strong's own entries are kept.
 
-2. **Article on its own row or joined to the noun.** Both occur for the same construction:
-   `la` (3588) + `nave` (4143) on two rows, but `la transmigración` → 3588, 3350 on one row
-   (`el/la/los/las` alone as 3588: 482 rows; article joined to its noun with 3588 plus the noun's number:
-   535 rows).
-   Suggestion: give the article its own row whenever the Spanish article directly renders the Greek article,
-   and join only when something comes between them (`su padre,` → 3588, 3962).
+2. **DECIDED 2026-12-29 (Vince): split a row where a separate part of the Spanish translates its own Greek word.**
+   Anything that translates a single Greek word stays whole, however long it is. Applied to the article in Mateo:
+   956 rows were split (1,023 rows added); 2 Juan needed none.
+
+   | Case | Example |
+   |---|---|
+   | Article, or preposition + article | `el` 3588 \| `mancebo` 3495 · `de los` 3588 \| `cielos` 3772 · `del` 3588 \| `hombre` 444 |
+   | Preposition standing for a Greek article | `de` 3588 \| `Dios` 2316 · `a` 3588 \| `Jesús` 2424 |
+   | Relative or pronoun | `lo que` 3588 \| `fue sembrado` 4687 · `ellos` 3588 \| `dijeron:` 2036 |
+   | `está`, `estaba` supplied beside an adverb or preposition: with the relative | `que está` 3588 \| `en` 1722 \| `los cielos` 3772 |
+   | `está`, `son`, `fue` as part of a verb form or adjective: with that word | `el que` 3588 \| `está sentado` 2521 · `los que` 3588 \| `son grandes` 3173 |
+   | Contraction of a Greek preposition and article: both numbers | `al` 1519, 3588 \| `templo,` 2411 |
+   | A long rendering of one Greek word | `los` 3588 \| `príncipes de los sacerdotes` 749 |
+   | Greek article with no Spanish word of its own: stays on the noun | `Jesús` 3588, 2424 · `miedo.` 3588, 5401 |
+   | Spanish article where the Greek has none: stays on the noun | `el ángel` 32 |
+   | Idiom that cannot be divided: stays whole | `para siempre.` 1519, 3588, 165 |
+
+   When a row is split, the last piece usually keeps the old `Line` number and the others take free numbers before it
+   (or a decimal, when there is none), so `Line` stays unique and in order.
 
 3. **DECIDED 2026-12-29: names follow the Greek.** 3588 when the Greek has the article, none when it doesn't.
-   Mateo was checked against the Greek; the 7 names that lacked it were corrected.
+   Mateo was checked against the Greek; the 5 names that lacked it were corrected.
 
 4. **SETTLED 2026-12-29: repeated numbers.** When one Greek word is split over two Spanish rows, both rows carry its
    number (`recibirán` | `por heredad.` → 2816). The copy errors found in Mateo (6:25, 24:21 and others) were corrected.
 
 5. **DECIDED 2026-12-29: supplied words.** An `\add` word keeps a number when a Greek word stands behind it
    (`\add hijo\add*` → 3588, nine such rows in Mateo); otherwise it stays untagged.
+
+6. **OPEN: possessives, demonstratives and adjectives.** `su`, `mi`, `este`, `aquel` have their own row in some places
+   (`su` 846, 106 rows) and are joined in about 220 others (`su nombre` 3588, 3686, 846). The rule in item 2 would split them.
+   Left joined until decided. Five other unclear phrases are listed in
+   `MAT-wpl-issues.md`.
 
 See `MAT-wpl-issues.md` for invalid numbers and text differences.
