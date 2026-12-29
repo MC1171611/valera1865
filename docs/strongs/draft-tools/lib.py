@@ -11,7 +11,7 @@ def norm(form,num,parse):
         if f=='idou': return 2400
         if f=='ide' or f=='idete' and 'AM' in parse: return 2396 if f=='ide' else 1492
         if re.match(r'(eid|id)',f): return 1492
-        if re.match(r'(oy|of)',f): return 3700
+        if re.match(r'(oy|of|wfq)',f): return 3700
     if num==2068 and re.match(r'(e?fag)',f): return 5315
     if num==4183:
         if '-C' in parse: return 4119
