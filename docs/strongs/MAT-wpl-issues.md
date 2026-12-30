@@ -37,6 +37,11 @@ About 16,000 word rows; 330 have no Strong's number (mostly `\add` words and `¶
 > added a second article by mistake and were withdrawn (4:23, 17:8). That file replaces the
 > "Likely" columns below, which predate the conversion to dictionary numbers.
 >
+> - Second pass, the same day: a blind re-tagging of chapters 8, 17 and 28 led to 97 more corrected rows, at the end of the
+>   same CSV. 71 used 3004 or 3708 where the Greek form belongs to 2036 (said), 1492 (saw), 2396 or 3700, mostly in chapters 18-28;
+>   18 rows (9 pairs) had their numbers swapped with a neighbouring row (8:13 `su` | `criado`); 8 rows moved an article to its contraction.
+> - Words of Jesus: 14 rows that lacked the mark now have it: 4:10 `Vete,`, 14:16, 14:18, 26:25 `Tú lo has dicho.` and
+>   28:9 `Tengáis gozo.`
 > - Limit of the check: it finds a number whose Greek word is not in the verse, or is used more often than the Greek
 >   has it. It does not find two numbers swapped inside one verse.
 > - Names and the article (section 12, item 3): 723 names compared. In 5 the Greek has the article and the row lacked 3588
