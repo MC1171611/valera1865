@@ -112,6 +112,16 @@ ws('3 Random sample',['Verse','Spanish','Numbers','Greek','Whole verse',Y],samp,
 ws('4 Greek without Spanish',['Verse','Greek','Number','Why','Whole verse',Y],un,[12,16,10,32,70,28])
 ws('5 Words of Jesus',['Verse','Words marked','How much',Y],wjr,[12,100,20,28])
 ws('6 Second pass',['Verse','Greek','Number','My row','The second pass chose','Whole verse',Y],sp,[12,18,10,28,28,70,28])
+OWN={(1,12,2):(2117,'εὐθύς has its own entry; I used 2112, εὐθέως'),(1,28,6):(2117,'εὐθύς has its own entry; I used 2112, εὐθέως'),
+(4,32,10):(3187,'"greater" has its own entry; I used 3173, "great"'),(9,34,12):(3187,'"greater" has its own entry; I used 3173, "great"'),(12,31,11):(3187,'"greater" has its own entry; I used 3173, "great"'),
+(7,36,13):(4054,'"more" (adverb) has its own entry; I used 4053'),(12,40,13):(4055,'"more" (adjective) has its own entry; I used 4053'),(15,14,12):(4056,'"more exceedingly" has its own entry; I used 4057'),
+(14,35,3):(3397,'"a little" has its own entry; I used 3398, "small"'),(14,70,7):(3397,'"a little" has its own entry; I used 3398, "small"')}
+own=[]
+for (c,v,i),(n,why) in OWN.items():
+    r=[r for r in d[c,v] if i in r[4]][0];was=g[c,v][i-1][1];assert was!=n
+    own.append((f'Mark {c}:{v}',r[0],', '.join(map(str,r[1])),', '.join(str(n if j==i else x) for j,x in zip(r[4],r[1])),gk(g[c,v][i-1][0]),why,u[c,v],''))
+own.append(('All of these','','','','','This is the same question as in the Mateo list ("Strong\'s own entry"). One answer settles both books.','','Use the own entry? (y/n)'))
+ws("7 Strong's own entries",['Verse','Spanish','Now','Proposed','Greek','Why','Whole verse','Your answer'],own,[12,26,14,14,20,48,60,28])
 o=[]
 for k,rows in d.items():
     if k[1]==1: o.append((None,f'\\c {k[0]}',None))

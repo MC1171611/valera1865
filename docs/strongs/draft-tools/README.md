@@ -19,3 +19,14 @@ Blind test (2026-12-29, against commit 1cd9079): 1,348 places compared, 11 mista
 checks, plus one speech (8:2) wrongly marked as words of Jesus.
 Lessons: added `su` stays untagged and 3588 stays on the noun; `no` before `a nadie` also takes 3367; `de` or `a` standing for
 the article gets its own row.
+
+## Recheck of Mark 1–16 (2026-12-30)
+The checks used on Mateo (`/mnt/project-files/strongs/checks/`) adapted to the draft format. Paths are hard-coded to `/tmp/w` and `/tmp/ck`.
+`check_load.py` was named `mk.py`; the other `check_*.py` files import it under that name.
+- `check_mswap.py` (needs `check_al3.py`): swapped numbers, 579 flags read, no swap found.
+- `check_mkjv.py`: against the KJV with Strong's.
+- `check_words.py`: Spanish wordings under each number that Mateo does not have.
+- `check_mp4.py`: prepositions, conjunctions and pronouns against their Greek position.
+- `check_form2.py`: Greek forms where Mateo's number differs from Robinson's.
+Corrected: 11:13 (686), 13:23 (4280), 14:41 (3063), 15:47 (4226). Robinson's file carries another number there; see `FIX` in `lib.py`.
+Ten places wait for the "Strong's own entry" decision (sheet 7 of the review workbook).

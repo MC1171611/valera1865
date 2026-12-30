@@ -17,6 +17,8 @@ def norm(form,num,parse):
         if '-C' in parse: return 4119
         if '-S' in parse: return 4118
     return num
+# Robinson's file merges or mislabels these; the Strong's entry follows the Greek word and Mateo's own tagging
+FIX={('MR',4,41,10):686,('MR',11,13,9):686,('MR',13,23,5):4280,('MR',14,41,10):3063,('MR',15,47,10):4226}
 def greek(code):
     t=open(G%code,encoding='latin-1').read()
     out={}
@@ -39,6 +41,8 @@ def greek(code):
                         w[j][0]=w[j-1][0]+'/'+w[j][0]; w[j][3]=''; del w[j-1]
             else: w.append([k,None,'',v])
         out[int(m[1]),int(m[2])]=[(a,norm(a.split('/')[-1],n or 0,p),p,v) for a,n,p,v in w]
+    for (b,c,v,i),n in FIX.items():
+        if b==code: a=out[c,v][i-1]; out[c,v][i-1]=(a[0],n)+a[2:]
     return out
 def usfm(path):
     out={};c=0;v=None
