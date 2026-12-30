@@ -43,3 +43,636 @@
 1:43 Y=1 le=3 encargó estrechamente,=2 y luego=4 le=6 echó,=5
 1:44 Y=1 le=3 dice:=2 « Mira=4 \add que\add*= no=5? digas=7 a nadie=5 nada;=6 sino=8 ve,=9 muéstrate=10.11 al=12 sacerdote,=13 y=14 ofrece=15 por=16 tu=19 limpieza=17.18 lo que=20 Moisés=22 mandó=21 para que=23 les=25 conste.=24 »
 1:45 Y=2 él=1 salido,=3 comenzó=4 a publicar,=5 y=7 a divulgar=8 grandemente=6? el=9 negocio,=10 de manera que=11 ya=12? Jesús=13? no=12? podía=14 entrar=18 manifiestamente=15 en=16 la ciudad;=17 mas=19 estaba=24 fuera=20 en=21 los lugares=23 desiertos,=22 y=25 venían=26 a=27 él=28 de todas partes.=29
+2:1 Y=1 entró=3 otra vez=2 en=4 Capernaum=5 después de=6 \add algunos\add*= días;=7 y=8 se oyó=9 que=10 estaba=13 en=11 casa.=12
+2:2 Y=1 luego=2 se juntaron a él=3 muchos,=4 que=5 ya no=6 cabían=7 ni aun=8 al contorno=9.10? de la=11 puerta;=12 y=13 les=15 predicaba=14 la=16 palabra.=17
+2:3 Entonces=1 vinieron=2 a=3 él=4 \add unos\add*= trayendo=6 un paralítico,=5 que era traído=7 de=8 cuatro.=9
+2:4 Y=1 como no=2 podían=3 llegar=4 a él=5 a causa de=6 la=7 multitud,=8 descubrieron=9 la=10 techumbre=11 donde=12 estaba,=13 y=14 habiéndo\add la\add* destechado,=15 bajaron=16 el=17 lecho=18 en=19 que=20 el=21 paralítico=22 estaba echado.=23
+2:5 Y=2 viendo=1 Jesús=3.4 la=5 fe=6 de ellos,=7 dice=8 al=9 paralítico:=10 « Hijo,=11 tus=16 pecados=14.15 te=13 son perdonados.=12 »
+2:6 Y=2 estaban=1 allí=6 sentados=7 algunos=3 de los=4 escribas,=5 los cuales=8? pensando=9 en=10 sus=13 corazones,=11.12
+2:7 Decían:=0 ¿Por qué=1 habla=4 este=2.3? blasfemias?=5 ¿Quién=6 puede=7 perdonar=8 pecados,=9 sino=10.11 solo=12 Dios?=13.14
+2:8 Y=1 conociendo=3 luego=2 Jesús=4.5 en=6 su=8 espíritu=7 que=9 pensaban=11 esto=10 dentro de=12 sí,=13 les=15 dijo:=14 « ¿Por qué=16 pensáis=18 estas cosas=17 en=19 vuestros=22 corazones?=20.21
+2:9 ¿Cuál=1 es=2 más fácil:=3 Decir=4 al=5 paralítico:=6 \add Tus\add*= pecados=9.10 te=8 son perdonados;=7 o=11 decirle:=12 Levántate,=13 y=14 toma=15 tu=16 lecho,=17.18 y=19 anda?=20
+2:10 Pues=2 porque=1 sepáis=3 que=4 el=7 Hijo=8 del=9 hombre=10 tiene=6 potestad=5 en=12 la=13 tierra=14 de perdonar=11 \add los\add*= pecados,=15 » (dice=16 al=17 paralítico:)=18
+2:11 « A ti=1 digo:=2 Levántate,=3 y=4 toma=5 tu=8 lecho,=6.7 y=9 vete=10 a=11 tu=14 casa.=12.13 »
+2:12 Entonces=1 \add él\add*= se levantó=2 luego;=3 y=4 tomando=5 su=6? lecho,=7 se salió=8 delante de=9 todos,=10 de manera que=11 todos=13 quedaron atónitos,=12 y=14 glorificaron=15 a=16 Dios,=17 diciendo:=18.19 Nunca=20 tal=21 hemos visto.=22
+2:13 ¶= Y=1 volvió a=3? salir=2 a=4 la=5 mar,=6 y=7 toda=8 la=9 multitud=10 venía=11 a=12 él,=13 y=14 les=16 enseñaba.=15
+2:14 Y=1 pasando=2 vio=3 a Leví,=4 \add hijo\add*=5 de=6 Alfeo,=7 sentado=8 al=9.10 banco de los tributos,=11 y=12 le=14 dice:=13 « Sígueme.=15.16 » Y=17 levantándose,=18 le=20 siguió.=19
+2:15 Y=1 aconteció,=2 que estando Jesús a la mesa=3.4.5.6? en=7 casa=8.9 de él,=10 muchos=12 publicanos=13 y=14 pecadores=15 se sentaban también juntamente=11.16? con=17 Jesús,=18 y=19 con=20 sus=22 discípulos;=21 porque=24 había=23 muchos,=25 y=26 le=28 seguían.=27
+2:16 Y=1 los=2 escribas=3 y=4 los=5 Fariseos,=6 viéndole=7.8 comer=9 con=10 publicanos,=11.12 y=13 con pecadores,=14 dijeron=15 a=16 sus=18 discípulos:=17 ¿Qué es esto,=19 que=20 \add vuestro Maestro\add*= come=26 y=27 bebe=28 con=21 publicanos,=22.23 y=24 con pecadores?=25
+2:17 Y=1 oyéndo\add lo\add*=2 Jesús,=3.4 les=6 dice:=5 « Los=10 sanos=11 no=7 tienen=9 necesidad=8 de médico,=12 sino=13 los que=14 tienen=16 mal.=15 No=17 he venido=18 a llamar=19 a los justos,=20 mas=21 los pecadores=22 a=23 arrepentimiento.=24 »
+2:18 ¶= Y=1 los=3 discípulos=4 de Juan,=5 y=6 \add los\add*=7 de los=8 Fariseos=9 ayunaban;=2.10 y=11 vienen,=12 y=13 le=15 dicen:=14 ¿Por qué=16.17 los=18 discípulos=19 de Juan,=20 y=21 \add los\add*=22 de los=23 Fariseos=24 ayunan;=25 y=27 tus=28 discípulos=26.29 no=30 ayunan?=31
+2:19 Y=1 Jesús=4.5 les=3 dice:=2 « No=6 pueden=7 ayunar=19 los que=8 son de bodas,=9.10.11? cuando=12.13 el=14 esposo=15 está=18 con=16 ellos:=17 entre tanto que=20.21 tienen=24 consigo=22.23 al=25 esposo=26 no=27 pueden=28 ayunar.=29
+2:20 Mas=2 vendrán=1 días,=3 cuando=4 el=8 esposo=9 será quitado=5 de=6 ellos;=7 y=10 entonces=11 en=13 aquellos=14 días=15.16 ayunarán.=12
+2:21 Nadie=1.2? echa=6 remiendo=3 de paño=4 nuevo=5 en=7 vestido=8 viejo;=9 de otra manera=10.11.12 el=14 mismo=16? remiendo=15 nuevo=17.18 tira=13 del=19 viejo,=20 y=21 se hace=24 peor=22 rotura.=23
+2:22 Ni=1 nadie=2 echa=3 vino=4 nuevo=5 en=6 odres=7 viejos;=8 de otra manera=9.10.11 el=13 vino=14 nuevo=15.16 rompe=12 los=17 odres,=18 y=19 se derrama=22 el=20 vino,=21 y=23 los=24 odres=25 se pierden;=26 mas=27 el vino=28 nuevo=29 en=30 odres=31 nuevos=32 se ha de echar.=33 »
+2:23 ¶= Y=1 aconteció,=2 que pasando él=3.4 por=8 los=9 sembrados=10 en=5 sábado,=6.7 sus=15 discípulos=13.14 andando=16.17 comenzaron=11.12? a arrancar=18 espigas.=19.20
+2:24 Entonces=1 los=2 Fariseos=3 le=5 dijeron:=4 He aquí,=6 ¿por qué=7 hacen=8 en=9 sábado=10.11 lo que=12 no=13 es lícito?=14
+2:25 Y=1 él=2 les=4 dijo:=3 « ¿Nunca=5 leísteis=6 qué=7 hizo=8 David=9 cuando=10 tuvo=12 necesidad,=11 y=13 tuvo hambre,=14 él=15 y=16 los que estaban=17 con=18 él?=19
+2:26 ¿Cómo=1 entró=2 en=3 la=4 casa=5 de=6 Dios,=7 siendo=8? Abiatar=9 sumo sacerdote,=10.11 y=12 comió=17 los=13 panes=14 de la=15 proposición,=16 de los cuales=18 no=19 es lícito=20 comer,=21 sino=22.23 a los=24 sacerdotes,=25 y=26 aun=28 dio=27 a los que=29 estaban=32 con=30 él?=31 »
+2:27 Díjoles=2.3 también:=1 « El=4 sábado=5 por causa del=6.7 hombre=8 fue hecho:=9 no=10 el=11 hombre=12 por causa del=13.14 sábado.=15
+2:28 Así que=1 el=4 Hijo=5 del=6 hombre=7 Señor=2 es=3 también=8 del=9 sábado.=10 »
+3:1 Y=1 otra vez=3 entró=2 en=4 la=5 sinagoga;=6 y=7 había=8 allí=9 un hombre=10 que tenía=12 una=13 mano=14 seca.=11
+3:2 Y=1 le=3 acechaban,=2 si=4 en=5 sábado=6 le=8 sanaría,=7 para=9 acusarle.=10.11
+3:3 Entonces=1 dijo=2 al=3 hombre=4 que=5 tenía=7 la=8 mano=9 seca:=6 « Levántate=10 en=11 medio.=12.13 »
+3:4 Y=1 les=3 dice:=2 « ¿Es lícito=4 hacer bien=7 en=5 sábados,=6 o=8 hacer mal?=9 ¿salvar=11 la vida,=10 o=12 matar?=13 » Mas=15 ellos=14 callaban.=16
+3:5 Y=1 mirándolos en derredor=2.3 con=4 enojo,=5 condoleciéndose=6 de=7 la=8 dureza=9 de=10 su=12 corazón,=11 dice=13 al=14 hombre:=15 « Extiende=16 tu=19 mano.=17.18 » Y=20 \add la\add*= extendió,=21 y=22 su=26 mano=24.25 fue restituida=23 sana=27 como=28 la=29 otra.=30
+3:6 Entonces=1 saliendo=2 los=3 Fariseos=4 tomaron=10 consejo=9 con=6 los=7 Herodianos=8 contra=11 él,=12 para=13 matarle.=14.15
+3:7 ¶= Mas=1 Jesús=2.3 se apartó=4 a=9 la=10 mar=11 con=5 sus=8 discípulos;=6.7 y=12 le=19 siguió=18 una gran=13 multitud=14 de=15 Galilea,=16.17 y=20 de=21 Judea,=22.23
+3:8 Y=1 de=2 Jerusalem,=3 y=4 de=5 Idumea,=6.7 y=8 \add de\add*= la otra parte=9 del=10 Jordán;=11 y=12 de los que=13 \add moraban\add*= al rededor de=14 Tiro=15 y=16 de Sidón,=17 grande=19 multitud,=18 oyendo=20 cuán grandes cosas=21 hacía,=22 vinieron=23 a=24 él.=25
+3:9 Y=1 dijo=2 a=3 sus=5 discípulos=4 que=6 una navecilla=7 le=9 estuviese siempre apercibida,=8 por causa de=10 la=11 multitud,=12 para que=13 no=14 le=16 oprimiesen.=15
+3:10 Porque=2 había sanado=3 a muchos,=1 de tal manera que=4 caían sobre=5 él,=6 cuantos=10 tenían=11 plagas,=12 por=7 tocarle.=8.9
+3:11 Y=1 los=2 espíritus=3 inmundos,=4.5 en viéndole,=6.7.8 se postraban delante de=9 él,=10 y=11 daban voces,=12 diciendo:=13.14 Tú=15 eres=16 el=17 Hijo=18 de=19 Dios.=20
+3:12 Mas=1 él les=4 reñía=3 mucho=2 que=5 no=6 le=7 manifestasen.=8.9
+3:13 Y=1 subió=2 al=3.4 monte,=5 y=6 llamó a \add sí\add*=7 los que=8 él=10 quiso;=9 y=11 vinieron=12 a=13 él.=14
+3:14 ¶= Y=1 ordenó=2 a doce=3 para que=4 estuviesen=5 con=6 él,=7 y=8 para=9 enviarlos=10.11 a predicar;=12
+3:15 Y=1 que tuviesen=2 potestad=3 de sanar=4 enfermedades,=5.6 y=7 de echar fuera=8 demonios:=9.10
+3:16 A=3? Simón,=4 al cual=1? puso por sobrenombre=2.5 Pedro;=6
+3:17 Y=1 a Santiago,=2 \add hijo\add*=3 de=4 Zebedeo,=5 y=6 a Juan=7 hermano=8.9 de=10 Santiago,=11 y=12 les=14 puso por sobrenombre=13.15 Boanerges,=16 que=17 es,=18 Hijos=19 de trueno;=20
+3:18 Y=1 a Andrés,=2 y=3 a Felipe,=4 y=5 a Bartolomé,=6 y=7 a Mateo,=8 y=9 a Tomás,=10 y=11 a Santiago,=12 \add hijo\add*=13 de=14 Alfeo,=15 y=16 a Tadeo,=17 y=18 a Simón=19 el=20 Cananeo,=21
+3:19 Y=1 a Judas=2 Iscariote,=3 el que=4 le=7 entregó;=5.6? y=8 vinieron=9 a=10 casa.=11
+3:20 ¶= Y=1 otra vez=3 se juntó=2 la multitud,=4 de tal manera que=5 ellos=8 ni aun=6.9? podían=7 comer=11 pan.=10
+3:21 Y=1 como \add lo\add* oyeron=2 los=3 suyos,=4.5 vinieron=6 para prenderle;=7.8 porque=10 decían:=9.11 Está fuera de sí.=12
+3:22 ¶= Y=1 los=2 escribas=3 que=4 habían venido=7 de=5 Jerusalem,=6 decían=8 que=9 tenía=11 a Belzebú,=10 y=12 que=13 por=14 el=15 príncipe=16 de los=17 demonios=18 echaba fuera=19 los=20 demonios.=21
+3:23 Y=1 llamándoles,=2.3 les=7 dijo=6 por=4 parábolas:=5 « ¿Cómo=8 puede=9 Satanás=10 echar fuera=12 a Satanás?=11
+3:24 Y=1 si=2 un reino=3 contra=4 sí mismo=5 fuere dividido,=6 no=7 puede=8 permanecer=9 el=10 tal=12 reino.=11
+3:25 Y=1 si=2 una casa=3 fuere dividida=6 contra=4 sí misma,=5 no=7 puede=8 permanecer=9 la=10 tal=12 casa.=11
+3:26 Y=1 si=2 Satanás=3.4 se levantare=5 contra=6 sí mismo,=7 y=8 fuere dividido,=9 no=10 puede=11 permanecer;=12 mas=13 tiene=15 fin.=14
+3:27 Nadie=1.3 puede=2 saquear=13 las=4 alhajas=5 del=6 valiente=7 entrando=8 en=9 su=12 casa,=10.11 si=14 antes=16 no=15 atare=19 al=17 valiente;=18 y=20 entonces=21 saqueará=25 su=24 casa.=22.23
+3:28 De cierto=1 os=3 digo,=2 \add que\add*=4 todos=5 los=7 pecados=8 serán perdonados=6 a los=9 hijos=10 de los=11 hombres,=12 y=13 las blasfemias=14 cualesquiera con que=15.16 blasfemaren:=17
+3:29 Mas=2 cualquiera que=1.3 blasfemare=4 contra=5 el=6 Espíritu=7 Santo,=8.9 no=10 tiene=11 perdón=12 para siempre;=13.14.15 mas=16 está=18 expuesto=17 a juicio=20 eterno.=19 »
+3:30 Porque=1 decían:=2 Tiene=5 espíritu=3 inmundo.=4
+3:31 ¶= Vienen=1 pues=2 sus=8 hermanos=3.4 y=5 su madre,=6.7? y=9 estando=11 de fuera,=10 enviaron=12 a=13 él=14 llamándole.=15.16
+3:32 Y=1 la multitud=3 estaba asentada=2 al rededor de=4 él,=5 y=7 le=8 dijeron:=6 He aquí,=9 tu=12 madre=10.11 y=13 tus=16 hermanos=14.15 te=19 buscan=18 fuera.=17
+3:33 Y=1 él les=3 respondió,=2 diciendo:=4 « ¿Quién=5 es=6 mi=9 madre,=7.8 y=10 mis=13 hermanos?=11.12 »
+3:34 Y=1 mirando al derredor=2.3? a los que=4 estaban sentados=7 en derredor de=5 él,=6 dijo:=8 « He aquí=9 mi=12 madre,=10.11 y=13 mis=16 hermanos.=14.15
+3:35 Porque=2 cualquiera que=1.3 hiciere=4 la=5 voluntad=6 de=7 Dios,=8 este=9 es=17 mi=11 hermano,=10 y=12 mi=14 hermana,=13 y=15 mi madre.=16 »
+4:1 Y=1 otra vez=2 comenzó=3 a enseñar=4 junto a=5 la=6 mar,=7 y=8 se juntó=9 a=10 él=11 una gran=13 multitud,=12 tanto que=14 entrándose él=15.16 en=17 un=18 barco,=19 se sentó=20 en=21 la=22 mar,=23 y=24 toda=25 la=26 multitud=27 estaba=34 en=31 tierra=32.33 junto a=28 la=29 mar.=30
+4:2 Y=1 les=3 enseñaba=2 por=4 parábolas=5 muchas cosas,=6 y=7 les=9 decía=8 en=10 su=13 doctrina:=11.12
+4:3 « Oíd:=1 He aquí,=2 el que=4 sembraba=5 salió=3 a=6 sembrar.=7
+4:4 Y=1 aconteció=2 sembrando,=3.4.5 que una parte=6.7 cayó=8 junto al=9.10 camino;=11 y=12 vinieron=13 las=14 aves=15 del=16 cielo,=17 y=18 la=20 tragaron.=19
+4:5 Y=2 otra parte=1 cayó=3 en=4 pedregales,=5.6 donde=7 no=8 tenía=9 mucha=11 tierra;=10 y=12 luego=13 nació,=14 porque=15.16 no=17 tenía=18 la tierra=20 profunda.=19
+4:6 Mas,=2 salido=3 el sol,=1 se quemó;=4 y=5 por cuanto=6.7 no=8 tenía=9 raíz=10 se secó.=11
+4:7 Y=1 otra parte=2 cayó=3 en=4 espinas;=5.6 y=7 crecieron=8 las=9 espinas,=10 y=11 la=13 ahogaron,=12 y=14 no=16 dio=17 fruto.=15
+4:8 Y=1 otra parte=2 cayó=3 en=4 buena=7.8 tierra,=5.6 y=9 dio=10 fruto,=11 que subió=12 y=13 creció;=14 y=15 llevó=16 uno=17 a treinta,=18 y=19 otro=20 a sesenta,=21 y=22 otro=23 a ciento.=24 »
+4:9 Entonces=1 les=3 dijo:=2 « El que=4 tiene=5 oídos=6 para oír,=7 oiga.=8 »
+4:10 Y=2 cuando=1 estuvo=3 solo=4 le=6 preguntaron,=5 los que estaban=7 al rededor de=8 él=9 con=10 los=11 doce,=12 de la=13 parábola.=14
+4:11 Y=1 les=3 dijo:=2 « A vosotros=4 es dado=5 saber=6 el=7 misterio=8 del=9 reino=10 de=11 Dios;=12 mas=14 a los que están=13.15? fuera,=16 por=17 parábolas=18 se les hace=21 todo;=19.20
+4:12 Para que=1 viendo,=2 vean=3 y=4 no=5 vean;=6 y=7 oyendo,=8 oigan=9 y=10 no=11 entiendan;=12 porque no=13 se conviertan,=14 y=15 les=17 sean perdonados=16 \add sus\add*= pecados.=18.19 »
+4:13 Y=1 les=3 dijo:=2 « ¿No=4 sabéis=5 esta=8 parábola?=6.7 ¿Cómo=10 pues=9 entenderéis=14 todas=11 las=12 parábolas?=13
+4:14 El que=1 siembra=2 siembra=5 la=3 palabra.=4
+4:15 Y=2 estos=1 son=3 los de=4 junto al=5.6 camino,=7 en los que=8 la=10 palabra=11 es sembrada;=9 mas=12 después que=13 la oyeron,=14 luego=15 viene=16 Satanás,=17.18 y=19 quita=20 la=21 palabra=22 que=23 fue sembrada=24 en=25 sus=28 corazones.=26.27
+4:16 Y=1 asimismo=4 estos=2 son=3 los que=5 son sembrados=9 en=6 pedregales;=7.8 los que=10 cuando=11 han oído=12 la=13 palabra,=14 luego=15 la=19 reciben=18 con=16 gozo;=17
+4:17 Mas=1 no=2 tienen=3 raíz=4 en=5 sí,=6 antes=7 son=9 temporales;=8 que=10 en levantándose=11 la tribulación,=12 o=13 la persecución=14 por causa de=15 la=16 palabra,=17 luego=18 se escandalizan.=19
+4:18 Y=1 estos=2 son=3 los que=4 son sembrados=8 entre=5 espinas;=6.7 los que=11 oyen=14 la=12 palabra;=13
+4:19 Mas=1 las=2 congojas=3 de=4 este=6 siglo,=5 y=7 el=8 engaño=9 de las=10 riquezas,=11 y=12 las=13 codicias=17 que hay en=14 las=15 otras cosas,=16 entrando=18 ahogan=19 la=20 palabra,=21 y=22 viene a quedar=24 sin fruto.=23
+4:20 Y=1 estos=2 son=3 los que=4 fueron sembrados=10 en=5 buena=8.9 tierra;=6.7 los que=11 oyen=12 la=13 palabra,=14 y=15 \add la\add*= reciben,=16 y=17 hacen fruto,=18 uno=19 a treinta,=20 otro=22 a sesenta,=23 otro=25 a ciento.=26 »
+4:21 Díjoles=2.3 también:=1 « ¿Viene=4?.7? la=5 luz=6 para=8 ser puesta=12 debajo de=9 un=10 almud,=11 o=13 debajo de=14 la=15 cama?=16 ¿No=17 \add viene\add*= para=18 ser puesta=22 en=19 el=20 candelero?=21
+4:22 Porque=2 no=1 hay=3 nada=4 oculto=5 que=6 no=8 haya de ser manifestado;=7.9? ni=10 secreto,=11?.12 que no=13? haya de venir=14.17? en=15 descubierto.=16
+4:23 Si=1 alguno=2 tiene=3 oídos=4 para oír,=5 oiga.=6 »
+4:24 Díjoles=2.3 también:=1 « Mirad=4 lo que=5 oís:=6 Con=7 la medida=9 que=8 medís,=10 os=12 medirán otros;=11 y=13 será añadido=14 a vosotros=15 los que=16 oís.=17
+4:25 Porque=2 al que=1.3 tiene,=4 le=6 será dado;=5 y=7 al que=8 no=9 tiene,=10 aun=11 lo que=12 tiene=13 le será quitado.=14.15?.16?
+4:26 Decía=2 más:=1? « Así=3 es=4 el=5 reino=6 de=7 Dios,=8 como=9 si=10 un hombre=11 echase=12 simiente=13.14 en=15 la=16 tierra;=17
+4:27 Y=1 durmiese=2 y=3 se levantase=4 de noche=5 y=6 de día,=7 y=8 la=9 simiente=10 brotase=11 y=12 creciese=13 como=14 él=17 no=15 sabe.=16
+4:28 Porque=2 la=3 tierra=4 de suyo=1 fructifica,=5 primero=6 yerba,=7 luego=8 espiga,=9 después=10 grano=12 lleno=11 en=13 la=14 espiga.=15
+4:29 Y=2 cuando=1 el=4 fruto=5 fuere producido,=3 luego=6 se mete=7 la=8 hoz,=9 porque=10 la=12 siega=13 es llegada.=11 »
+4:30 También=1 decía:=2 « ¿A qué=3 haremos semejante=4 el=5 reino=6 de=7 Dios?=8 ¿O=9 con=10 qué=11 parábola=12 le=14 compararemos?=13
+4:31 \add Es\add*= como=1 el grano=2 de la mostaza,=3 que=4 cuando=5 es sembrado=6 en=7 tierra=8.9 es=14 el más pequeño=10 de todas=11 las=12 simientes=13 que hay=15 en=16 la=17 tierra;=18
+4:32 Mas=1 cuando=2 fuere sembrado,=3 sube,=4 y=5 se hace=6 la mayor=10 de todas=7 las=8 legumbres;=9 y=11 hace=12 grandes=14 ramas,=13 de tal manera que=15 las=21 aves=22 del=23 cielo=24 puedan=16 hacer nidos=25 debajo de=17 su=20 sombra.=18.19 »
+4:33 Y=1 con muchas=4 tales=2 parábolas=3 les=6 hablaba=5 la=7 palabra,=8 conforme a lo que=9 podían=10 oír.=11
+4:34 Y=2 sin=1 parábola=3 no=4 les=6 hablaba;=5 mas=9 a=10 sus=12 discípulos=11 en particular=7.8 declaraba=13 todo.=14
+4:35 Y=1 les=3 dijo=2 aquel=4.5? día,=6.7 cuando fue=9 tarde:=8 « Pasemos=10 a=11 la otra parte.=12.13 »
+4:36 Y=1 enviada=2 la=3 multitud,=4 le=6 tomaron=5 así como=7 estaba=8 en=9 la=10 nave,=11 y=12.14? había=16 también con=17? él=18 otros=13 barquichuelos.=15
+4:37 Y=1 se levantó=2 una grande=5 tempestad=3 de viento,=4 y=7 echaba=9 las=6 ondas=8 en=10 la=11 nave,=12 de tal manera que=13 ya=15 se llenaba.=14.16?
+4:38 Y=1 él=3 estaba=2 en=4 la=5 popa=6 durmiendo=10 sobre=7 un=8 cabezal;=9 y=11 le=13 despertaron,=12 y=14 le=16 dicen:=15 ¿Maestro,=17 no=18 te=20 importa nada=19 que=21 perezcamos?=22
+4:39 Y=1 levantándose=2 \add él\add*,= riñó=3 al=4 viento,=5 y=6 dijo=7 a la=8 mar:=9 « Calla,=10 enmudece.=11 » Y=12 cesó=13 el=14 viento;=15 y=16 fue hecha=17 grande=19 bonanza.=18
+4:40 Y=1 a ellos=3 dijo:=2 « ¿Por qué=4 estáis=6 tan=7 medrosos?=5 ¿Cómo es que=8 no=9 tenéis=10 fe?=11 »
+4:41 Y=1 temieron=2 con gran=4 temor,=3 y=5 decían=6 el uno al otro:=7.8 ¿Quién=9 es=12 este,=11 que=13 aun=14 el=15 viento=16 y=17 la=18 mar=19 le=21 obedecen?=20
+5:1 Y=1 vinieron=2 a=3 la otra parte=4.5 de la=6 mar=7 a=8 la=9 provincia=10 de los=11 Gadarenos.=12
+5:2 Y=1 salido=2 él=3 de=4 la=5 nave,=6 luego=7 le=9 salió al encuentro=8 un hombre=13 de=10 los=11 sepulcros=12 con=14 un espíritu=15 inmundo,=16
+5:3 Que=1 tenía=4 \add su\add*= morada=2.3 en=5 los=6 sepulcros,=7 y=8 ni aun=9 con cadenas=10 le=13 podía=12 alguien=11 atar;=14
+5:4 Porque=1.2 muchas veces=4 había sido atado=3?.8 con grillos=5 y=6 cadenas,=7 mas=9 las=13 cadenas=14 habían sido hechas pedazos=10 por=11 él,=12 y=15 los=16 grillos=17 desmenuzados;=18 y=19 nadie=20 le=21 podía=22 domar.=23
+5:5 Y=1 siempre=2 de día=7 y=6 de noche=5 andaba=15 dando voces=16 en=8 los=9 montes=10 y=11 en=12 los=13 sepulcros,=14 e=17 hiriéndose=18.19 con piedras.=20
+5:6 Y=2 como vio=1 a=3 Jesús=4 de=5 lejos,=6 corrió,=7 y=8 le=10 adoró;=9
+5:7 Y=1 clamando=2 a gran=4 voz,=3 dijo:=5 ¿Qué=6 tengo yo que ver=7.8 contigo,=9 Jesús,=10 Hijo=11 del=12 Dios=13 Altísimo?=14.15 Te=17 conjuro por=16.18? Dios=19 que no=20 me=21 atormentes.=22
+5:8 Porque=2 le=3 decía:=1 « Sal=4 de=9 este=10 hombre,=11 espíritu=5.6 inmundo.=7.8 »
+5:9 Y=1 le=3 preguntó:=2 « ¿Cómo=4 te=5 llamas?=6 » Y=7 respondió,=8 diciendo:=9 Legión=10 me=12 llamo;=11 porque=13 somos=15 muchos.=14
+5:10 Y=1 le=3 rogaba=2 mucho=4 que=5 no=6 los=7 echase=8 fuera de=9 aquel=10 país.=11
+5:11 Y=2 estaba=1 allí=3 cerca de=4 los=5 montes=6 una grande=9 manada=7 de puercos=8 paciendo.=10
+5:12 Y=1 le=3 rogaron=2 todos=4 aquellos=5 demonios,=6 diciendo:=7 Envíanos=8.9 a=10 los=11 puercos=12 para que=13 entremos=16 en=14 ellos.=15
+5:13 Y=1 les=3 permitió=2 luego=4 Jesús;=5.6 y=7 saliendo=8 aquellos=9 espíritus=10 inmundos,=11.12 entraron=13 en=14 los=15 puercos;=16 y=17 la=19 manada=20 se precipitó con impetuosidad=18 por=21 un=22 despeñadero=23 en=24 la=25 mar,=26 y=28 eran=27 como=29 dos mil,=30 y=31 se ahogaron=32 en=33 la=34 mar.=35
+5:14 Y=2 los que=1 apacentaban=3 los=4 puercos=5 huyeron,=6 y=7 dieron aviso=8 en=9 la=10 ciudad=11 y=12 en=13 los=14 campos.=15 Y=16 salieron=17 para ver=18 qué=19 era=20 aquello que=21 había acontecido.=22
+5:15 Y=1 vienen=2 a=3 Jesús,=4.5 y=6 ven=7 al que=8 había sido atormentado del demonio,=9 sentado,=10 y=11 vestido,=12 y=13 en seso=14 el que=15 había tenido=16 la=17 legión;=18 y=19 tuvieron temor.=20
+5:16 Y=1 les=3 contaron=2 los que=4 \add lo\add* habían visto,=5 cómo=6 había acontecido=7 al que=8 había tenido el demonio,=9 y=10 \add lo\add*= de=11 los=12 puercos.=13
+5:17 Y=1 comenzaron=2 a rogarle=3.4 que se fuese=5 de=6 los=7 términos=8 de ellos.=9
+5:18 Y=1 entrando=2 él=3 en=4 la=5 nave,=6 le=8 rogaba=7 el que=9 había sido fatigado del demonio,=10 para=11 estar=12 con=13 él.=14
+5:19 Mas=2 Jesús=1.3 no=4 le=6 permitió,=5 sino=7 le=9 dijo:=8 « Vete=10 a=11 tu=14 casa=12.13 a=15 los=16 tuyos,=17 y=18 cuéntales=19.20 cuán grandes cosas=21 el=23 Señor=24 ha hecho=25 contigo,=22 y=26 \add como\add*= ha tenido misericordia=27 de ti.=28 »
+5:20 Y=1 se fue,=2 y=3 comenzó=4 a publicar=5 en=6 Decápolis=7.8 cuán grandes cosas=9 Jesús=12.13 había hecho=10 con él;=11 y=14 todos=15 se maravillaban.=16
+5:21 ¶= Y=1 pasando=2 otra vez=8 Jesús=3.4 en=5 una=6 nave=7 a=9 la otra parte,=10.11 se juntó=12 a=15 él=16 una gran=14 multitud;=13 y=17 estaba=18 junto a=19 la=20 mar.=21
+5:22 Y=1 vino=2?.3 uno=4 de los=5 príncipes de la sinagoga=6 llamado=7 Jairo;=8 y=9 como le vio,=10.11 se postró=12 a=13 sus=16 pies,=14.15
+5:23 Y=1 le=3 rogaba=2 mucho,=4 diciendo:=5.6 Mi=9 hija=7.8 está=11 a la muerte:=10 Ven=12?.13 y pon=14 las=16 manos=17 sobre ella,=15 para que=18 sea sana,=19 y=20 vivirá.=21
+5:24 Y=1 fue=2 con=3 él,=4 y=5 le=7 seguía=6 mucha=9 gente,=8 y=10 le=12 apretaban.=11
+5:25 Y=1 una=3? mujer=2 que estaba=4 con=5 flujo=6 de sangre=7 doce=9 años hacía,=8
+5:26 Y=1 había sufrido=3 mucho=2 de=4 muchos=5 médicos,=6 y=7 había gastado=8 todo=12 lo que=9 tenía,=10.11 y=13 nada=14 había aprovechado,=15 antes=16 le iba=21 peor,=17.18.19.20?
+5:27 Como oyó=1 \add hablar\add*= de=2 Jesús,=3.4 vino=5 entre=6 el=7 gentío=8 por detrás,=9 y tocó=10 su=13 vestido.=11.12
+5:28 Porque=2 decía:=1.3 Si \add yo\add* tocare tan solamente=4?.8? su=7 vestido,=5.6 quedaré sana.=9
+5:29 Y=1 luego=2 la=4 fuente=5 de=6 su=8 sangre=7 se secó,=3 y=9 sintió=10 en \add su\add* cuerpo=11.12? que=13 estaba sana=14 de=15 aquel=16 azote.=17
+5:30 Y=1 Jesús=3.4 luego=2 conociendo=5 en=6 sí mismo=7 la=8 virtud=11 que había salido=12 de=9 él,=10 volviéndose=13 hacia=14 el=15 gentío,=16 dijo:=17 « ¿Quién=18 ha tocado=20 mis=19 vestidos?=21.22 »
+5:31 Y=1 le=3 dijeron=2 sus=6 discípulos:=4.5 Ves=7 que la=8 multitud=9 te=11 aprieta,=10 y=12 dices:=13 ¿Quién=14 me=15 ha tocado?=16
+5:32 Y=1 \add él\add*= miraba al rededor=2 por ver=3 a la que=4 había hecho=6 esto.=5
+5:33 Entonces=2 la=1 mujer=3 temiendo=4 y=5 temblando,=6 sabiendo=7 lo que=8 en=10 sí=11 había sido hecho,=9 vino,=12 y=13 se postró delante de=14 él,=15 y=16 le=18 dijo=17 toda=19 la=20 verdad.=21
+5:34 Y=2 él=1 le=4 dijo:=3 « Hija,=5 tu=8 fe=6.7 te=10 ha hecho sana;=9 ve=11 en=12 paz,=13 y=14 queda=15 sana=16 de=17 tu=20 azote.=18.19 »
+5:35 ¶= Hablando=3 aún=1 él,=2 vinieron=4 \add de casa\add*= del=5.6 príncipe de la sinagoga,=7 diciendo:=8.9 Tu=12 hija=10.11 es muerta:=13 ¿para qué=14 fatigas=16 más=15 al=17 Maestro?=18
+5:36 Mas=2 Jesús=1.3 luego,=4 en oyendo=5 esta=6 razón=7 que se decía,=8 dijo=9 al=10 príncipe de la sinagoga:=11 « No=12 temas:=13 cree=15 solamente.=14 »
+5:37 Y=1 no=2 permitió=3 que alguno=4 viniese tras=6 él,=5 sino=7.8 Pedro,=9 y=10 Santiago,=11 y=12 Juan=13 hermano=14.15 de Santiago.=16
+5:38 Y=1 vino=2 a=3 casa=4.5 del=6 príncipe de la sinagoga,=7 y=8 vio=9 el alboroto,=10 y=11 los que lloraban=12 y=13 gemían=14 mucho.=15
+5:39 Y=1 entrado,=2 les=4 dice:=3 « ¿Por qué=5 os alborotáis,=6 y=7 lloráis?=8 La=9 joven=10 no=11 es muerta,=12 sino que=13 duerme.=14 »
+5:40 Y=1 hacían burla=2 de él;=3 mas=5 él,=4 echados fuera=6 todos,=7 toma=8 al=9 padre=10 y=13 a la=14 madre=15 de la=11 joven,=12 y=16 a los que estaban=17 con=18 él,=19 y=20 entra=21 donde=22 estaba=23 la=24 joven=25 echada.=26
+5:41 Y=1 tomando=2 la=3 mano=4 de la=5 joven,=6 le=8 dice:=7 « Talitha=9 cumi;=10 » que=11 quiere decir:=12.13 « Joven,=14.15 a ti=16 digo,=17 levántate.=18 »
+5:42 Y=1 luego=2 la=4 joven=5 se levantó,=3 y=6 andaba;=7 porque=9 era=8 de doce=11 años:=10 y=12 se espantaron=13 de grande=15 espanto.=14
+5:43 Mas=1 \add él\add*= les=3 encargó estrechamente=2.4? que=5 nadie=6 lo=8 supiese;=7 y=9 dijo=10 que diesen=11 de comer=13 a la joven.=12
+6:1 Y=1 salió=2 de allí,=3 y=4 vino=5 a=6 su=9 tierra;=7.8 y=10 le=12 siguieron=11 sus=15 discípulos.=13.14
+6:2 Y=1 llegado=2 el sábado,=3 comenzó=4 a enseñar=8 en=5 la=6 sinagoga;=7 y=9 muchos=10 oyéndo\add le\add*=11 estaban atónitos,=12 diciendo:=13 ¿De dónde=14 tiene este=15? estas cosas?=16 ¿Y=17 qué=18 sabiduría=20 \add es\add*= esta=19 que=21? le=23 es dada,=22 que=24.25? tales=27 maravillas=26 son hechas=32 por=28 sus=31 manos?=29.30
+6:3 ¿No=1 es=3 este=2 el=4 carpintero,=5 hijo=6.7 de María,=8 hermano=9 de Santiago,=11 y=12 de Joses,=13 y=14 de Judas,=15 y=16 de Simón?=17 ¿No=18.19? están=20 también=10? aquí=24 con=25 nosotros=26 sus=23 hermanas?=21.22 Y=27 se escandalizaban=28 en=29 él.=30
+6:4 Mas=2 Jesús=4.5 les=3 decía:=1.6 « No=7 hay=8 profeta=9 deshonrado=10 sino=11.12 en=13 su=16 tierra,=14.15 y=17 entre=18 sus=19 parientes,=20 y=21 en=22 su=25 casa.=23.24 »
+6:5 Y=1 no=2 pudo=3 allí=4 hacer=7 alguna=5 maravilla:=6 solamente que=8.9 sanó=15 unos pocos=10 enfermos,=11 poniendo sobre ellos=12 las=13 manos.=14
+6:6 Y=1 estaba maravillado=2 de=3 la=4 incredulidad=5 de ellos;=6 y=7 rodeaba=8 las=9 aldeas=10 de al derredor=11 enseñando.=12
+6:7 ¶= Y=1 llamó=2 a los=3 doce,=4 y=5 comenzó=6 a enviarlos=7.8 de dos en dos,=9.10 y=11 les=13 dio=12 potestad=14 sobre los=15 espíritus=16 inmundos;=17.18
+6:8 Y=1 les=3 mandó=2 que=4 no=5 llevasen=6 nada=5 para=7 el camino,=8 sino=9.10 solamente=12 un bordón;=11 ni=13 alforja,=14 ni=15 pan,=16 ni=17 dinero=21 en=18 la=19 bolsa;=20
+6:9 Mas=1 que calzasen=2 sandalias;=3 y=4 no=5 vistiesen=7 dos=8 ropas.=9
+6:10 Y=1 les=3 decía:=2 « En=7? cualquier=4.5? casa=8 que entrareis,=6 posad=10 allí=9 hasta que=11.12 salgáis=13 de aquel lugar.=14
+6:11 Y=1 todos aquellos que=2.3 no=4 os=6 recibieren,=5 ni=7 os=9 oyeren,=8 saliendo=10 de allí,=11 sacudid=12 el=13 polvo=14 que está=15 debajo de=16 vuestros=19 pies=17.18 en=20 testimonio=21 contra ellos.=22 De cierto=23 os=25 digo,=24 que más tolerable=26 será=27 \add el castigo\add*= de Sodoma,=28 o=29 de Gomorra=30 en=31 el día=32 del juicio,=33 que=34 el de=35? aquella=37 ciudad.=36 »
+6:12 Y=1 saliendo=2 predicaban,=3 que=4 se arrepintiesen los hombres.=5
+6:13 Y=1 echaban fuera=4 muchos=3 demonios,=2 y=5 ungían=6 con aceite=7 a muchos=8 enfermos,=9 y=10 sanaban.=11
+6:14 ¶= Y=1 oyó=2 el=3 rey=4 Herodes=5 \add la fama de\add* Jesús,= porque=7 su=11 nombre=9.10 era hecho=8 notorio,=6 y=12 dijo:=13.14 Juan=15 el=16 Bautista=17 ha resucitado=20 de=18 los muertos;=19 y=21 por tanto=22.23 virtudes=25.26 obran=24 en=27 él.=28
+6:15 Otros=1 decían:=2.3 Elías=4 es.=5 Y=7 otros=6 decían:=8.9 Profeta=10 es;=11 o=12 alguno=13?.14 de los=15 profetas.=16
+6:16 Y=2 oyéndo\add lo\add*=1 Herodes,=3.4 dijo:=5.6 Este=11 es=12 Juan=10 el que=7 yo=8 degollé:=9 él=13 ha resucitado=14 de=15 los muertos.=16
+6:17 Porque=2 el=3 mismo=1 Herodes=4 había enviado=5 y prendido=6 a=7 Juan,=8 y=9 le=11 había aprisionado=10 en=12 la=13 cárcel=14 a causa de=15 Herodías,=16 mujer=17.18 de Felipe=19 su=22 hermano;=20.21 porque=23 la=24 había tomado por mujer.=25
+6:18 Porque=2 Juan=3.4 decía=1.7 a=5 Herodes:=6 No=8 te=10 es lícito=9 tener=11 la=12 mujer=13 de=14 tu=16 hermano.=15
+6:19 Por tanto=2 Herodías=1.3 le=5 tenía ojeriza,=4 y=6 deseaba=7 matarle;=8.9 mas=10 no=11 podía;=12
+6:20 Porque=2 Herodes=1.3 temía=4 a=5 Juan,=6 conociéndole=7.8 por varón=9 justo=10 y=11 santo;=12 y=13 le=15 tenía respeto,=14 y=16 obedeciéndole=17.18 hacía=20 muchas cosas;=19 y=21 le=23 oía=24 de buena gana.=22
+6:21 Y=1 viniendo=2 un día=3 oportuno,=4 en que=5 Herodes,=6 en la=7 fiesta de=8? su=9 nacimiento,=8? hacía=11 cena=10 a=12 sus=14 príncipes=13 y=15 tribunos,=16.17 y=18 a los=19 principales=20 de=21 Galilea,=22
+6:22 Y=1 entrando=2 la=3 hija=4 de=6 Herodías,=5?.7 y=8 danzando,=9 y=10 agradando=11 a=12 Herodes,=13 y=14 a los que=15 estaban con él a la mesa,=16 el=18 rey=19 dijo=17 a la=20 moza:=21 Pídeme=22.23 lo que=24.25 quisieres,=26 que=27 yo te=29 \add lo\add*= daré.=28
+6:23 Y=1 le=3 juró:=2.4 Todo lo que=5.6 me=7 pidieres=8 te=10 daré=9 hasta=11 la mitad=12 de=13 mi=15 reino.=14
+6:24 Y=2 saliendo=3 ella,=1 dijo=4 a=5 su=7 madre:=6 ¿Qué=8 pediré?=9 Y=11 ella=10 dijo:=12 La=13 cabeza=14 de Juan=15 el=16 Bautista.=17
+6:25 Entonces=1 \add ella\add*= entró=2 prestamente=3?.4.5 al=6.7 rey,=8 y pidió,=9 diciendo:=10 Quiero=11 que=12 ahora luego=17 me=13 des=14 en=18 un plato=19 la=20 cabeza=21 de Juan=22 el=23 Bautista.=24
+6:26 Y=1 el=4 rey=5 se entristeció mucho;=2.3 \add mas\add*= a causa del=6.7 juramento,=8 y=9 de los que=10 estaban con él a la mesa,=11 no=12 quiso=13 negárse\add lo\add*.=14.15
+6:27 Y=1 luego=2 el=4 rey,=5 enviando=3 uno de la guardia,=6 mandó=7 que fuese traída=8 su=11 cabeza.=9.10 El cual=12.13? fue,=14 y le=16 degolló=15 en=17 la=18 cárcel.=19
+6:28 Y=1 trajo=2 su=5 cabeza=3.4 en=6 un plato,=7 y=8 la=10 dio=9 a la=11 moza,=12 y=13 la=14 moza=15 la=17 dio=16 a=18 su=20 madre.=19
+6:29 Y=1 oyéndo\add lo\add*=2 sus=5 discípulos,=3.4 vinieron,=6 y=7 tomaron=8 su=11 cuerpo,=9.10 y=12 le=14 pusieron=13 en=15 un sepulcro.=17
+6:30 ¶= Y=1 los=3 apóstoles=4 se juntaron=2 a=5 Jesús,=6.7 y=8 le=10 contaron=9 todo=11 lo que=12?.13 habían hecho,=14 y=15 lo que=16 habían enseñado.=17
+6:31 Y=1 \add él\add*= les=3 dijo:=2 « Venid=4 vosotros=5.6 aparte=7.8 a=9 un lugar=11 desierto,=10 y=12 reposad=13 un poco;=14 » porque=16 eran=15 muchos=22 los que=17 iban=18 y=19 venían,=20.21? que=23 ni aun=24 tenían lugar=26 de comer.=25
+6:32 Y=1 se fueron=2 en una=6 nave=7 a=3 un lugar=5 desierto=4 aparte.=8.9
+6:33 Y=1 los=3 vieron=2 ir=4 muchos,=5.6? y=7 lo=9 conocieron;=8 y=11 concurrieron=17 allá=18 muchos=10 a pie=12 de=13 las=14?.15 ciudades,=16 y=19 vinieron antes que=20 ellos,=21 y=22 se juntaron=23 a=24 él.=25
+6:34 Y=1 saliendo=2 Jesús=4.5 vio=3 \add una\add*= grande=6 multitud,=7 y=8 tuvo misericordia=9 de=10 ellos,=11 porque=12 eran=13 como=14 ovejas=15 sin=16.17 pastor;=18 y=19 les=22 comenzó=20 a enseñar=21 muchas cosas.=23
+6:35 Y=1 como ya fue el día muy entrado,=2.3.4.5? sus=10 discípulos=8.9 llegaron=6 a él,=7 diciendo:=11.12 El=15 lugar=16 es=14 desierto,=13 y=17 el día=19 \add es\add*= ya=18 muy entrado,=20
+6:36 Envíalos=1.2 para que=3 vayan=4 a=5 los=6 cortijos=8 y=9 aldeas=10 de al derredor,=7 y compren=11 para sí=12 pan,=13 porque=15 no=17 tienen=18 qué=14 comer.=16
+6:37 Y=2 respondiendo=3 él,=1 les=5 dijo:=4 « Dadles=6.7 de comer=9 vosotros;=8 » y=10 le=12 dijeron:=11 \add ¿Qué?\add*= ¿Iremos=13 a comprar=14 pan=17 por doscientos=15 denarios,=16 para=18? darles=19.20 de comer?=21
+6:38 Y=2 él=1 les=4 dice:=3 « ¿Cuántos=5 panes=6 tenéis?=7 Id,=8 y=9 vedlo.=10 » Y=11 sabiéndolo ellos,=12 dijeron:=13 Cinco,=14 y=15 dos=16 peces.=17
+6:39 Y=1 les=3 mandó=2 que hiciesen recostar=4 a todos=5 por ranchos=6.7 sobre=8 la=9 yerba=11 verde.=10
+6:40 Y=1 se recostaron=2 por partes, por ranchos,=3.4? de ciento en ciento,=5.6 y=7 de cincuenta en cincuenta.=8.9
+6:41 Y=1 tomados=2 los=3 cinco=4 panes=5 y=6 los=7 dos=8 peces,=9 mirando=10 al=11.12 cielo,=13 bendijo,=14 y=15 rompió=16 los=17 panes,=18 y=19 dio=20 a=21 sus=23 discípulos=22 para que=24 les=26 pusiesen delante.=25 Y=27 los=28 dos=29 peces=30 repartió=31 entre todos.=32
+6:42 Y=1 comieron=2 todos,=3 y=4 se hartaron.=5
+6:43 Y=1 alzaron=2 de los pedazos=3 doce=4 esportones=5 llenos,=6 y=7 de=8 los=9 peces.=10
+6:44 Y=1 eran=2 los que=3 comieron=4 de los=5 panes=6 cinco mil=7?.8 varones.=9
+6:45 ¶= Y=1 luego=2 dio priesa=3 a=4 sus=6 discípulos=5 a subir=7 en=8 la=9 nave,=10 e=11 ir delante de él=12 a=13 la otra parte=14.15 a=16 Betsaida,=17 entre tanto que=18 él=19 despedía=20 la=21 multitud.=22
+6:46 Y=1 después que los hubo despedido,=2.3 se fue=4 al=5.6 monte=7 a orar.=8
+6:47 Y=1 como fue=3 la tarde,=2 la=5 nave=6 estaba=4 en=7 medio=8 de la=9 mar,=10 y=11 él=12 solo=13 en=14 tierra.=15.16
+6:48 Y=1 los=3 vio=2 que se trabajaban=4 navegando,=5.6.7 porque=9 el=10 viento=11 les=13 era=8 contrario;=12 y=14 cerca de=15 la cuarta=16 vela=17 de la=18 noche=19 vino=20 a=21 ellos=22 andando=23 sobre=24 la=25 mar,=26 y=27 quería=28 pasarlos.=29.30
+6:49 Y=2 viéndole=3.4 ellos,=1 que andaba=5 sobre=6 la=7 mar,=8 pensaron=9 que era=11 fantasma,=10 y=12 dieron voces;=13
+6:50 Porque=2 todos=1 le=3 veían,=4 y=5 se turbaron.=6 Mas=7 luego=8 habló=9 con=10 ellos,=11 y=12 les=14 dijo:=13 « Aseguraos,=15 yo=16 soy:=17 no=18 tengáis miedo.=19 »
+6:51 Y=1 subió=2 a=3 ellos=4 en=5 la=6 nave,=7 y=8 el=10 viento=11 reposó,=9 y=12 \add ellos\add*= en gran manera=13.14.15 estaban fuera de sí,=16.17.18? y=19 se maravillaban;=20
+6:52 Porque=2 \add aún\add*= no=1 entendían=3 \add el milagro\add*= de=4 los=5 panes;=6 porque=8 sus=11 corazones=9.10 estaban=7 endurecidos.=12
+6:53 ¶= Y=1 cuando fueron a la otra parte,=2 vinieron=3 a=4 tierra=5.6 de Genesaret,=7 y=8 tomaron puerto.=9
+6:54 Y=1 saliendo=2 ellos=3 de=4 la=5 nave,=6 luego=7 le=9 conocieron.=8
+6:55 Y corriendo=1 por toda=2 la=3 tierra de al derredor,=4.5? comenzaron=6 a traer de todas partes=13 enfermos=10?.11.12 en=7 lechos,=8.9 como=14? oyeron=15 que=16 estaba=18 allí.=17
+6:56 Y=1 donde quiera que=2.3 entraba,=4 en=5 aldeas,=6 o=7 ciudades,=8 o=9 heredades,=10 ponían=14 en=11 las=12 calles=13 los que=15 estaban enfermos,=16 y=17 le=19 rogaban=18 que=20 tocasen=27 siquiera=21 el=22 borde=23 de=24 su=26 vestido,=25 y=28 todos los que=29.30 le=32 tocaban=31 quedaron sanos.=33
+7:1 Y=1 se juntaron=2 a=3 él=4 los=5 Fariseos,=6 y=7 algunos=8 de los=9 escribas=10 que habían venido=11 de=12 Jerusalem.=13
+7:2 Los cuales=1? viendo=2 a algunos=3 de=4 sus=6 discípulos=5 comer=12 pan=13 con manos=8 comunes,=7 es a saber,=9.10 por lavar,=11 los condenaban.=14
+7:3 Porque=2 los=1 Fariseos,=3 y=4 todos=5 los=6 Judíos,=7 teniendo=16 la=17 tradición=18 de los=19 ancianos,=20 si=8 muchas veces=10 no=9 se lavan=11 las=12 manos,=13 no=14 comen;=15
+7:4 Y=1 \add volviendo\add*= de=2 la plaza,=3 si=4 no=5 se lavaren,=6 no=7 comen;=8 y=9 otras=10 muchas cosas=11 hay=12 que=13 han recibido=14 para guardar,=15 \add como\add*= el lavar=16 de las copas,=17 y=18 de los jarros,=19 y=20 de los vasos de metal,=21 y=22 de los lechos.=23
+7:5 Y=1? le=3 preguntaron=2 los=4 Fariseos=5 y=6 los=7 escribas:=8 ¿Por qué=9.10 tus=13 discípulos=11.12 no=14 andan=15 conforme a=16 la=17 tradición=18 de los=19 ancianos,=20 mas=21 comen=24 pan=25.26 con las manos=23 por lavar?=22
+7:6 Y=2 respondiendo=3 él,=1 les=5 dijo:=4.6 « Hipócritas,=12.13 bien=7 profetizó=8 de=10 vosotros=11 Isaías,=9 como=14 está escrito:=15 Este=16 pueblo=17.18 con los=19 labios=20 me=21 honra,=22 mas=24 su=26 corazón=23.25 lejos=27 está=28 de=29 mí.=30
+7:7 Mas=2 en vano=1 me=4 honran,=3 enseñando=5 \add como\add*= doctrinas,=6 mandamientos=7 de hombres.=8
+7:8 Porque=2 dejando=1 el=3 mandamiento=4 de=5 Dios,=6 tenéis=7 la=8 tradición=9 de los=10 hombres:=11 \add como\add*= el lavar=12 de los jarros,=13 y=14 de las copas;=15 y=16 hacéis=21 muchas=20 otras cosas=17 semejantes=18 a estas.=19 »
+7:9 Les=3 decía=2 también:=1 « Bien=4 invalidáis=5 el=6 mandamiento=7 de=8 Dios=9 para=10 guardar=14 vuestra=13 tradición.=11.12
+7:10 Porque=2 Moisés=1 dijo:=3 Honra=4 a=5 tu=7 padre=6 y=8 a=9 tu=11 madre;=10 y:=12 El que=13 maldijere=14 al padre=15 o=16 a la madre=17 muera=19 de muerte.=18
+7:11 Y=2 vosotros=1 decís:=3 Si=4 el hombre=6 dijere=5 a su=7? padre=8 o=9 a \add su\add* madre:=10?.11 El Corbán=12 (que=13 quiere decir,=14 don=15 mío)=18?.19? a ti aprovechará;=16?.17?.20 \add quedará libre\add*.=
+7:12 Y=1 no=2? le=4 dejáis=3 más=2 hacer=6 nada=5 por=7? su=9 padre,=8 o=10 por=11? su=13 madre;=12
+7:13 Invalidando=1 la=2 palabra=3 de=4 Dios=5 con=6? vuestra=8 tradición=7 que=9 disteis;=10 y=11 muchas cosas=14 hacéis=15 semejantes=12 a estas.=13 »
+7:14 ¶= Y=1 llamando=2 a toda=3 la=4 multitud,=5 les=7 dijo:=6 « Oídme=8.9 todos,=10 y=11 entended.=12
+7:15 Nada=1 hay=2 fuera=3 del=4 hombre=5 que entrando=6 en=7 él,=8 le=11 pueda=9?.10 contaminar;=12 mas=13 lo que=14 sale=15 de=16 él,=17 aquello=18 es=19 lo que=20 contamina=21 al=22 hombre.=23
+7:16 Si=1 alguno=2 tiene=3 oídos=4 para oír,=5 oiga.=6 »
+7:17 Y=1 entrándose,=2?.3 dejada=6? la=7 multitud,=8 en=4 casa,=5 le=10 preguntaron=9 sus=13 discípulos=11.12 de=14 la=15 parábola.=16
+7:18 Y=1 les=3 dice:=2 « ¿Así=4 también=5 vosotros=6 sois=8 sin entendimiento?=7 ¿No=9 entendéis=10 que=11 todo=12 lo de=13 fuera=14 que entra=15 en=16 el=17 hombre,=18 no=19 le=21 puede=20 contaminar?=22
+7:19 Porque=1 no=2 entra=3 en=5 su=4 corazón,=6.7 sino=8 en=9 el=10 vientre;=11 y=12 sale=16 a=13 la=14 secreta,=15 purgando=17 todas=18 las=19 viandas.=20 »
+7:20 Y=2 decía:=1.3 « Lo que=4 del=5.6 hombre=7 sale,=8 aquello=9 contamina=10 al=11 hombre.=12
+7:21 Porque=2 de dentro,=1 del=3.4 corazón=5 de los=6 hombres,=7 salen=12 los=8 malos=10.11 pensamientos,=9 los adulterios,=13 las fornicaciones,=14 los homicidios,=15
+7:22 Los hurtos,=1 las avaricias,=2 las maldades,=3 el engaño,=4 la lujuria,=5 el ojo=6 maligno,=7 la blasfemia,=8 la soberbia,=9 la insensatez.=10
+7:23 Todas=1 estas=2 maldades=3.4 de dentro=5 salen,=6 y=7 contaminan=8 al=9 hombre.=10 »
+7:24 ¶= Y=1 levantándose=3 de allí,=2 se fue=4 a=5 los=6 términos=7 de Tiro=8 y=9 de Sidón,=10 y=11 entrando=12 en=13 casa=14.15 quiso=17 que nadie=16 \add lo\add*= supiese;=18 mas=19 no=20 pudo=21 esconderse.=22
+7:25 Porque=2 una mujer,=3 cuya=6.10? hija=8.9 tenía=7 un espíritu=11 inmundo,=12 luego que oyó=1 de=4 él=5 vino,=13 y se echó=14 a=15 sus=18 pies.=16.17
+7:26 Y=2 la=3 mujer=4 era=1 Griega,=5 Sirofenisa=6 de=7 nación,=8 y=9 le=11 rogaba=10 que=12 echase fuera=15 de=16 su=19 hija=17.18 al=13 demonio.=14
+7:27 Mas=2 Jesús=1.3 le=5 dijo:=4 « Deja=6 primero=7 hartarse=8 los=9 hijos;=10 porque=12 no=11 es=14 bien=13 tomar=15 el=16 pan=17 de los=18 hijos,=19 y=20 echar\add lo a\add*=21 los=22 perros.=23 »
+7:28 Y=2 respondió=3 ella,=1 y=4 le=6 dijo:=5 Sí,=7 Señor,=8 pero=9.10? los=11 perros=12 debajo de=13 la=14 mesa=15 comen=16 de=17 las=18 migajas=19 de los=20 hijos.=21
+7:29 Entonces=1 le=3 dice:=2 « Por=4 esta=5 palabra,=6.7 ve:=8 el=10 demonio=11 ha salido=9 de=12 tu=15 hija.=13.14 »
+7:30 Y=1 como fue=2 a=3 su=6 casa,=4.5 halló=7 que el=8 demonio=9 había salido,=10 y=11 a la=12 hija=13 echada=14 sobre=15 la=16 cama.=17
+7:31 ¶= Y=1 volviendo a=2 salir=3 de=4 los=5 términos=6 de Tiro=7 y=8 de Sidón,=9 vino=10 a=11 la=12 mar=13 de=14 Galilea=15 por=16 en medio=17 de los=18 términos=19 de Decápolis.=20
+7:32 Y=1 le=3 traen=2 un sordo=4 y tartamudo,=5 y=6 le=8 ruegan=7 que=9 le=11 ponga=10 la=12 mano=13 encima.=10
+7:33 Y=1 tomándole=2.3 de=4 la=5 multitud=6 aparte,=7.8 metió=9 sus=12 dedos=10.11 en=13 las=14 orejas=15 de él,=16 y=17 escupiendo=18 tocó=19 su=22 lengua.=20.21
+7:34 Y=1 mirando=2 al=3.4 cielo=5 gimió,=6 y=7 dijo:=8.9? « Ephphatha;=10 » es decir:=11.12 « Sé abierto.=13 »
+7:35 Y=1 luego=2 fueron abiertos=3 sus=4 oídos;=5.6 y=7 fue desatada=8 la=9 ligadura=10 de=11 su=13 lengua,=12 y=14 hablaba=15 bien.=16
+7:36 Y=1 les=3 mandó=2 que=4 no=5 lo dijesen=6 a nadie;=5 mas=8 cuanto más=7 les=10 mandaba,=9?.11 tanto más y más=12.13 \add lo\add*= divulgaban;=14
+7:37 Y=1 en grande manera=2 se espantaban,=3 diciendo:=4 Bien=5 lo ha hecho=7 todo:=6 hace=11 a=8? los=9 sordos=10 oír,=12 y=13 a los=14 mudos=15 hablar.=16
+8:1 En=1 aquellos=2 días,=3.4 como hubo una muy grande multitud=5.6.7? \add de gente\add*,= y=8 no=9 tenían=10 qué=11 comer,=12 Jesús=14.15 llamó=13 a=16 sus=18 discípulos,=17 y les=20 dijo:=19
+8:2 « Tengo misericordia=1 de=2 la=3 multitud,=4 porque=5 ya=6 hace tres=8 días=7 que están=9 conmigo;=10 y=11 no=12 tienen=13 qué=14 comer.=15
+8:3 Y=1 si=2 los=4 envío=3 en ayunas=5 a=6 sus=8 casas,=7 desmayarán=9 en=10 el=11 camino;=12 porque=14 algunos=13 de ellos=15 han venido=17 de lejos.=16 »
+8:4 Y=1 sus=6 discípulos=4.5 le=3 respondieron:=2 ¿De dónde=7 podrá=9 alguien=10 hartar=12 a estos=8 de pan=13 aquí=11 en=14 el desierto?=15
+8:5 Y=1 les=3 preguntó:=2 « ¿Cuántos=4 panes=6 tenéis?=5 » Y=8 ellos=7 dijeron:=9 Siete.=10
+8:6 Entonces=1 mandó=2 a la=3 multitud=4 que se recostasen=5 sobre=6 la=7 tierra;=8 y=9 tomando=10 los=11 siete=12 panes,=13 habiendo dado gracias,=14 \add los\add*= rompió,=15 y=16 dio=17 a=18 sus=20 discípulos=19 para que=21 \add los\add*= pusiesen delante;=22 y=23 \add los\add*= pusieron delante=24 a la=25 multitud.=26
+8:7 Tenían=2 también=1 unos pocos=4 pececillos,=3 y=5 habiendo bendecido,=6 dijo=7 que también=9 \add se\add*= los=10 pusiesen delante.=8
+8:8 Y=2 comieron,=1 y=3 se hartaron,=4 y=5 levantaron=6 de los pedazos=8 que habían sobrado,=7 siete=9 espuertas.=10
+8:9 Y=2 eran=1 los que=3 comieron,=4 como=5 cuatro mil;=6 y=7 los=9 despidió.=8
+8:10 ¶= Y=1 luego=2 entrando=3 en=4 la=5 nave=6 con=7 sus=10 discípulos,=8.9 vino=11 a=12 las=13 partes=14 de Dalmanuta.=15
+8:11 Y=1 vinieron=2 los=3 Fariseos,=4 y=5 comenzaron=6 a altercar=7 con él,=8 demandándole=9.10.11 señal=12 del=13.14 cielo,=15 tentándole.=16.17
+8:12 Y=1 gimiendo profundamente=2 en=3 su=5 espíritu,=4 dice:=6 « ¿Por qué=7 pide=12 señal=11 esta=10 generación?=8.9 De cierto=13 os=15 digo,=14 que no=16? se dará=17 señal=21 a=18 esta=20 generación.=19 »
+8:13 Y=1 dejándoles,=2.3 volvió a=5 entrar=4 en=6 la=7 nave,=8 y se fue=9 a=10 la otra parte.=11.12
+8:14 ¶= Y=1 \add los discípulos\add*= se habían olvidado=2 de tomar=5 pan,=6 y=7 no=12 tenían=13 sino=8.9 un=10 pan=11 consigo=14.15 en=16 la=17 nave.=18
+8:15 Y=1 les=3 mandó,=2 diciendo:=4 « Mirad,=5 guardaos=6 de=7 la=8 levadura=9 de los=10 Fariseos,=11 y=12 \add de\add*= la=13 levadura=14 de Herodes.=15 »
+8:16 Y=1 discurrían=2 entre=3 sí,=4 diciendo:=5 \add Es\add*= porque=6 no=8 tenemos=9 pan.=7
+8:17 Y=1 como Jesús \add lo\add* entendió,=2.3.4? les=6 dice:=5 « ¿Qué=7 discurrís,=8 porque=9 no=11 tenéis=12 pan?=10 ¿No=13? consideráis,=14 ni=15 entendéis?=16 ¿Aún=17 tenéis=19 endurecido=18 vuestro=22 corazón?=20.21
+8:18 ¿Teniendo=2 ojos=1 no=3 veis,=4 y=5 teniendo=7 oídos=6 no=8 oís?=9 ¿Y=10 no=11 os acordáis?=12
+8:19 Cuando=1 rompí=5 los=2 cinco=3 panes=4 entre=6 cinco mil,=7?.8 ¿cuántas=9 espuertas=10 llenas=11 de los pedazos=12 alzasteis?=13 » Y ellos=15? dijeron:=14 Doce.=16
+8:20 « Y=2 cuando=1 los=3 siete=4 \add panes\add*= entre=5 cuatro mil,=6?.7 ¿cuántas=8 espuertas=9 llenas=10 de los pedazos=11 alzasteis?=12 » Y=14 ellos=13 dijeron:=15 Siete.=16
+8:21 Y=1 les=3 dijo:=2 « ¿Cómo=4 aún= no=5 entendéis?=6 »
+8:22 ¶= Y=1 vino=2 a=3 Betsaida,=4 y=5 le=7 traen=6 un ciego,=8 y=9 le=11 ruegan=10 que=12 le=13 tocase.=14
+8:23 Entonces=1 tomando=2 al=5 ciego=6 de la=3 mano,=4 le=8 sacó=7 fuera de=9 la=10 aldea,=11 y=12 escupiendo=13 en=14 sus=17 ojos,=15.16 y poniéndole las manos encima,=18.19.20.21? le=23 preguntó,=22 si=24 veía=26 algo.=25
+8:24 Y=1 él mirando,=2 dijo:=3 Veo=4 los=5 hombres=6 como=8 árboles=9 que andan.=11
+8:25 Luego=1 le puso=3 otra vez=2 las=4 manos=5 sobre=6 sus=9 ojos,=7.8 y=10 le=12 hizo=11 que mirase;=13 y=14 quedó restituido,=15 y=16 vio=17 de lejos y claramente=18 a todos.=19
+8:26 Y=1 le=3 envió=2 a=4 su=7 casa,=5.6 diciendo:=8 « No=9 entres=13 en=10 la=11 aldea,=12 ni=14 \add lo\add*= digas=15 a nadie=16 en=17 la=18 aldea.=19 »
+8:27 ¶= Y=1 salió=2 Jesús=3.4 y=5 sus=8 discípulos=6.7 por=9 las=10 aldeas=11 de Cesarea=12 de=13 Filipo.=14 Y=15 en=16 el=17 camino=18 preguntó=19 a=20 sus=22 discípulos,=21 diciéndoles:=23.24 « ¿Quién=25 dicen=27 los=28 hombres=29 que soy=30 yo?=26 »
+8:28 Y=2 ellos=1 respondieron:=3 Juan=4 el=5 Bautista;=6 y=7 otros:=8 Elías;=9 y=11 otros:=10 Alguno=12 de los=13 profetas.=14
+8:29 Entonces=1 él=2 les=4 dice:=3 « ¿Y=6 vosotros,=5 quién=7 decís=9 que soy=10 yo?=8 » Y=12 respondiendo=11 Pedro=13.14 le=16 dice:=15 Tú=17 eres=18 el=19 Cristo.=20
+8:30 Y=1 mandoles con rigor=2.3 que=4 a ninguno=5 dijesen esto=6 de=7 él.=8
+8:31 Y=1 comenzó=2 a enseñarles,=3.4 que=5 era menester=6 que el=7 Hijo=8 del=9 hombre=10 padeciese=12 mucho,=11 y=13 ser reprobado=14 de=15 los=16 ancianos,=17 y=18 \add de\add*= los príncipes de los sacerdotes,=19 y=20 de los escribas,=21 y=22 ser muerto,=23 y=24 resucitar=28 después de=25 tres=26 días.=27
+8:32 Y=1 claramente=2 decía=5 esta=3 palabra.=4 Entonces=6 Pedro=9.10 le=8 tomó,=7 y le=13 comenzó=11 a reñir.=12
+8:33 Y=2 él,=1 volviéndose,=3 y=4 mirando=5 a=6 sus=8 discípulos,=7 riñó=9 a=10 Pedro,=11 diciendo:=12 « Apártate=13 de=14 mí,=15 Satanás;=16 porque=17 no=18 sabes=19 las cosas que son=20 de=21 Dios,=22 sino=23 las que son=24 de los=25 hombres.=26 »
+8:34 Y=1 llamando=2 a la=3 multitud=4 con=5 sus=8 discípulos,=6.7 les=10 dijo:=9 « Cualquiera que=11 quisiere=12 venir=15 en pos de=13 mí,=14 niéguese=16 a sí mismo,=17 y=18 tome=19 su=22 cruz,=20.21 y=23 sígame.=24.25
+8:35 Porque=2 el que=1.3 quisiere=4 salvar=8 su=7 vida,=5.6 la=10 perderá;=9 y=12 el que=11.13 perdiere=14 su=17 vida=15.16 por causa de=18 mí=19 y=20 del=21 evangelio,=22 este=23 la=25 salvará.=24
+8:36 Porque=2 ¿qué=1 aprovechará=3 al hombre=4 si=5 granjeare=6 todo=9 el=7 mundo,=8 y=10 pierde=11 su=14 alma?=12.13
+8:37 ¿O=1 qué=2 recompensa=5 dará=3 el hombre=4 por=6? su=8 alma?=7
+8:38 Porque=2 el que=1.3 se avergonzare=4 de mí=5 y=6 de=7? mis=8 palabras=9 en=10 esta=13 generación=11.12 adulterina=14.15 y=16 pecadora,=17 el=19 Hijo=20 del=21 hombre=22 se avergonzará=23 de él,=24 cuando=25 vendrá=26 en=27 la=28 gloria=29 de=30 su=32 Padre=31 con=33 los=34 santos=36.37 ángeles.=35
+9:1 » Díjoles=2.3 también:=1 « De cierto=4 os=6 digo,=5 que=7 hay=8 algunos=9 de los que=10 están=12 aquí=11 que=13 no=14.15 gustarán=16 la muerte,=17 hasta que=18.19 hayan visto=20 el=21 reino=22 de=23 Dios=24 que viene=25 con=26 poder.=27 »
+9:2 Y=1 seis=4 días=3 después=2 tomó=5 Jesús=6.7 a=8 Pedro,=9 y=10 a=11 Santiago,=12 y=13 a=14 Juan,=15 y=16 los=18 sacó=17 aparte=22.23 solos=24 a=19 un monte=20 alto,=21 y=25 fue transfigurado=26 delante de=27 ellos.=28
+9:3 Y=1 sus=4 vestidos=2.3 fueron vueltos=5 resplandecientes,=6 muy=8 blancos=7 como=9 la nieve,=10 cuales=11 lavador=12 no=16 los puede=17 blanquear=18 en=13 la=14 tierra.=15
+9:4 Y=1 les=3 apareció=2 Elías=4 con=5 Moisés,=6 que=7? hablaban=8.9 con=10 Jesús.=11
+9:5 Entonces=1 respondiendo=2 Pedro,=3.4 dice=5 a=6 Jesús:=7 Maestro,=8 bien=9 será=10 que nos=11 quedemos=13 aquí,=12 y=14 hagamos=15 tres=17 cabañas:=16 para ti=18 una,=19 y=20 para Moisés=21 otra,=22 y=23 para Elías=24 otra;=25
+9:6 Porque=2 no=1 sabía=3 lo que=4 hablaba,=5 que=7 estaban=6 fuera de sí.=8
+9:7 Y=1 vino=2 una nube=3 que los=5 asombró,=4 y=6 una voz=7?.8 de=9 la=10 nube=11 que decía:=12 Este=13 es=14 mi=17 hijo=15.16 amado,=18.19 a él=20 oíd.=21
+9:8 Y=1 luego,=2 como miraron,=3 no=4? vieron=6 más=4? a nadie=5 consigo,=11.12 sino=7 a=8 solo=10 Jesús.=9
+9:9 Y=2 descendiendo=1 ellos=3 del=4.5 monte,=6 les=8 mandó=7 que=9 a nadie=10 dijesen=11 lo que=12 habían visto,=13 sino=14.15 cuando=16 el=17 Hijo=18 del=19 hombre=20 hubiese resucitado=23 de=21 los muertos.=22
+9:10 Y=1 \add ellos\add*= retuvieron=4 el=2 caso=3 en=5 sí=6 altercando=7 qué=8 sería=9 aquello:=10 Resucitar=13 de=11 los muertos.=12
+9:11 Y=1 le=3 preguntaron,=2 diciendo:=4 ¿Qué es lo que=5? los=7 escribas=8 dicen,=6 que=9 es menester=11 que Elías=10 venga=12 antes?=13
+9:12 Y=2 respondiendo=3 él,=1 les=5 dijo:=4 « Elías=6 a la verdad,=7 cuando viniere=8 antes,=9 restituirá=10 todas las cosas;=11 y=12 como=13 está escrito=14 del=15.16 Hijo=17 del=18 hombre;=19 que=20 padezca=22 mucho,=21 y=23 sea tenido en nada.=24
+9:13 Empero=1 os=3 digo=2 que=4 Elías=5?.6 \add ya\add*= vino,=7 y=8 le=10 hicieron=9 todo lo que=11 quisieron,=12 como=13 está escrito=14 de=15 él.=16 »
+9:14 ¶= Y=1 como vino=2 a=3 los=4 discípulos,=5 vio=6 una grande=8 multitud=7 al derredor de=9 ellos,=10 y=11 los escribas=12 que disputaban=13 con ellos.=14
+9:15 Y=1 luego=2 toda=3 la=4 multitud,=5 viéndole,=6.7 se espantó,=8 y=9 corriendo a \add él\add*,=10 le=12 saludaron.=11
+9:16 Y=1 preguntó=2 a los=3 escribas:=4 « ¿Qué=5 disputáis=6 con=7 ellos?=8 »
+9:17 Y=1 respondiendo=2 uno=3 de=4 la=5 multitud,=6 dijo:=7 Maestro,=8 traje=9 mi=12 hijo=10.11 a=13 ti,=14 que tiene=15 un espíritu=16 mudo,=17
+9:18 El cual=1? donde quiera que=2.3 le=4 toma,=5 le=7 despedaza,=6 y=8 echa espumarajos,=9 y=10 cruje=11 los=12 dientes,=13.14? y=15 se va secando;=16 y=17 dije=18 a=19 tus=21 discípulos=20 que=22 le=23 echasen fuera,=24 y=25 no=26 pudieron.=27
+9:19 Y=2 respondiendo=3 él,=1 le=4 dijo:=5 « ¡Oh=6 generación=7 infiel!=8 ¿Hasta=9 cuándo=10 estaré=13 con=11 vosotros?=12 ¿Hasta=14 cuándo=15 os=17 tengo de sufrir?=16 Traédmele.=18.19.20.21 »
+9:20 Y=1 se le=3.4?.5? trajeron;=2 y=6 como \add él\add* le vio,=7.8 luego=9 el=10 espíritu=11 le=13 comenzó a despedazar;=12 y=14 cayendo=15 en=16 tierra=17.18 se revolcaba,=19 echando espumarajos.=20
+9:21 Y=1 preguntó=2 a=3 su=5 padre:=4 « ¿Cuánto=6 tiempo=7 ha=8 que=9 le=12 aconteció=11 esto?=10 » Y=14 él=13 dijo:=15 Desde niño:=16
+9:22 Y=1 muchas veces=2 le=3 echa=7 en=5 el fuego,=6 y=8 en=9 aguas,=10 para=11 matarle;=12.13 mas,=14 si=15 puedes=17 algo,=16 ayúdanos,=18.19 teniendo misericordia=20 de=21 nosotros.=22
+9:23 Y=2 Jesús=1.3 le=5 dijo:=4 « Si=6?.7 puedes=8 creer=9 esto,=0? al que=12 cree=13 todo=10 \add es\add*= posible.=11 »
+9:24 Y=1 luego=2 el=4 padre=5 del=6 muchacho=7 dijo,=10 clamando=3 con=8 lágrimas:=9 Creo,=11 Señor:=12 ayuda=13 mi=14 incredulidad.=15.16
+9:25 Y=2 como=1? Jesús=3.4 vio=1? que=5 la multitud=7 concurría,=6 riñó=8 al=9 espíritu=10 inmundo,=11.12 diciéndole:=13.14 « Espíritu=15.16 mudo=17.18 y=19 sordo,=20 yo=21 te=22 mando,=23 sal=24 de=25 él,=26 y=27 no=28? entres=29 más=28? en=30 él.=31 »
+9:26 Entonces=1 \add el espíritu\add*= clamando,=2 y=3 despedazándole=5.6 mucho,=4 salió;=7 y=8 \add él\add*= quedó=9 como=10 muerto,=11 de manera que=12 muchos=13 decían,=14 que=15 era muerto.=16
+9:27 Mas=2 Jesús=1.3 tomándole=4.5 de la=6 mano,=7 le=9 enhestó,=8 y=10 se levantó.=11
+9:28 Y=1 como él se entró=2.3 en=4 casa,=5 sus=8 discípulos=6.7 le=10 preguntaron=9 aparte:=11.12 ¿Por qué=13 nosotros=14 no=15 pudimos=16 echarle fuera?=17.18
+9:29 Y=1 les=3 dijo:=2 « Este=4 género=5.6 \add de demonios\add*= con=7 nada=8 puede=9 salir,=10 sino=11.12 con=13 oración=14 y=15 ayuno.=16 »
+9:30 ¶= Y=1 salidos=3 de allí,=2 caminaron juntos=4 por=5 Galilea;=6.7 y=8 no=9 quería=10 que=11 nadie=12 \add lo\add*= supiese.=13
+9:31 Porque=2 enseñaba=1 a=3 sus=5 discípulos,=4 y=6 les=8 decía:=7.9 « El=10 Hijo=11 del=12 hombre=13 será entregado=14 en=15 manos=16 de hombres,=17 y=18 le=20 matarán;=19 mas=21 muerto él,=22 resucitará=26 al=23 tercero=24 día.=25 »
+9:32 Mas=2 ellos=1 no entendían=3 esta=4 palabra,=5 y=6 tenían miedo=7 de preguntarle.=8.9
+9:33 ¶= Y=1 vino=2 a=3 Capernaum;=4 y=5 como vino=9 a=6 casa,=7.8 les=11 preguntó:=10 « ¿Qué=12 disputabais=18 entre=16 vosotros=17 en=13 el=14 camino?=15 »
+9:34 Mas=2 ellos=1 callaron;=3 porque=6 los unos con los otros=4.5 habían disputado=7 en=8 el=9 camino,=10 quién=11 \add de ellos había de ser\add*= el mayor.=12
+9:35 Entonces=1 sentándose,=2 llamó=3 a los=4 doce,=5 y=6 les=8 dice:=7 « El que=9.10 quisiere=11 ser=13 el primero,=12 será=14 el postrero=16 de todos,=15 y=17 el servidor=19 de todos.=18 »
+9:36 Y=1 tomando=2 a un niño,=3 le=5 puso=4 en=6 medio=7 de ellos;=8 y=9 tomándole en sus brazos,=10.11 les=13 dice:=12
+9:37 « El que=1.2 recibiere=7 en=8 mi=11 nombre=9.10 a uno=3 de los=4 tales=5 niños,=6 a mí=12 recibe;=13 y=14 el que=15.16 a mí=17 recibe,=18 no=19 me=20? recibe=21 a mí,=20? sino=22 al que=23 me=25 envió.=24 »
+9:38 Y=2 le=3 respondió=1 Juan,=4.5 diciendo:=6 Maestro,=7 hemos visto=8 a uno,=9 que en=10 tu=13 nombre=11.12 echaba fuera=14 los demonios,=15 el cual=16 no=17 nos=19 sigue;=18 y=20 se lo=22 vedamos,=21 porque=23 no=24 nos=26 sigue.=25
+9:39 Y=2 Jesús=1.3 le= dijo:=4 « No=5 se lo=7 vedéis;=6 porque=9 ninguno=8 hay=10 que=11 haga=12 milagro=13 en=14 mi=17 nombre=15.16 que=18? luego=20 pueda=19 decir mal=21 de mí.=22
+9:40 Porque=2 el que=1 no=3 es=4 contra=5 nosotros,=9 por=10 nosotros=11 es.=12
+9:41 Porque=2 cualquiera que=1.3 os=5 diere=4 un jarro=6 de agua=7 en=8 mi=11 nombre,=9.10 porque=12 sois=14 de Cristo,=13 de cierto=15 os=17 digo,=16 que no=18.19 perderá=20 su=23 recompensa.=21.22
+9:42 Y=1 cualquiera que=2.3 ofendiere=4 a uno=5 de=6 estos=8 pequeñitos=7 que=9 creen=10 en=11 mí,=12 mejor=13.16? le=15 sería=14 que=17 le=24 fuera puesta=18 al=21.22 cuello=23 una piedra=19 de molino,=20 y=25 que fuese echado=26 en=27 la=28 mar.=29
+9:43 Mas=1 si=2 tu=7 mano=5.6 te=4 fuere ocasión de caer,=3 córtala:=8.9 mejor=10 te=11 es=12 entrar=17 en=14 la=15 vida=16 manco,=13 que=18 teniendo=22 dos=19?.20 manos=21 ir=23 al=24.25 infierno,=26 al=27.28 fuego=29 que=30 no puede ser apagado:=31
+9:44 Donde=1 su=4 gusano=2.3 no=5 muere,=6 y=7 su=8 fuego=9 nunca=10 se apaga.=11
+9:45 Y=1 si=2 tu=5 pie=3.4 te=7 fuere ocasión de caer,=6 córtale:=8.9 mejor=10 te=12 es=11 entrar=13 en=14 la=15 vida=16 cojo,=17 que=18 teniendo=22 dos=19?.20 pies=21 ser echado=23 en=24 el=25 infierno,=26 al=27.28 fuego=29 que=30 no puede ser apagado.=31
+9:46 Donde=1 su=4 gusano=2.3 no=5 muere,=6 y=7 su=8 fuego=9 nunca=10 se apaga.=11
+9:47 Y=1 si=2 tu=5 ojo=3.4 te=7 fuere ocasión de caer,=6 sácale:=8.9 mejor=10 te=11 es=12 entrar=14 en=15 el=16 reino=17 de=18 Dios=19 con un ojo,=13 que=20 teniendo=23 dos=21 ojos=22 ser echado=24 al=25? fuego=29 del=26?.28 infierno:=27
+9:48 Donde=1 su=4 gusano=2.3 no=5 muere,=6 y=7 el=8 fuego=9 nunca=10 se apaga.=11
+9:49 Porque=2 todo=1 \add hombre\add*= será salado=4 con fuego,=3 y=5 todo=6 sacrificio=7 será salado=9 con sal.=8
+9:50 Buena=1 \add es\add*= la=2 sal;=3 mas=5 si=4 la=6 sal=7 perdiere su sabor,=8.9 ¿con=10 qué=11 la=12 sazonaréis?=13 Tened=14 en=15 vosotros mismos=16 sal;=17 y=18 tened paz=19 los unos con los otros.=20.21 »
+10:1 Y levantándose=2 de allí,=1 vino=3 a=4 los=5 términos=6 de=7 Judea=8 por=9 la otra parte=10.11 del=12 Jordán;=13 y=14 volvió la multitud a juntarse=15.16.17? a=18 él;=19 y=20 volviolos a enseñar,=23.24.25? como=21 acostumbraba.=22
+10:2 Y=1 llegándose=2 los=3 Fariseos,=4 le=6 preguntaron:=5.7? ¿Es lícito=8 al marido=9 despedir=11 a \add su\add* mujer?=10 tentándole.=12.13
+10:3 Mas=2 él=1 respondiendo,=3 les=5 dijo:=4 « ¿Qué=6 os=7 mandó=8 Moisés?=9 »
+10:4 Y=2 ellos=1 dijeron:=3 Moisés=4 permitió=5 escribir=8 carta=6 de divorcio,=7 y=9 despedir\add la\add*.=10
+10:5 Y=1 respondiendo=2 Jesús,=3.4 les=6 dijo:=5 « Por=7 la=8 dureza de vuestro corazón=9.10? os=12 escribió=11 este=15 mandamiento.=13.14
+10:6 Que=2? al=1 principio=3 de la creación,=4 macho=5 y=6 hembra=7 los=9 hizo=8 Dios.=10.11
+10:7 Por=1 esto=2 dejará=3 el hombre=4 a=5 su=7 padre=6 y=8 a la=9 madre,=10 y=11 se juntará=12 a=13 su=16 mujer.=14.15
+10:8 Y=1 los que \add eran\add*=3 dos,=4 serán hechos=2.5? una=7 carne:=6 así que=8 no=9? son=10 más=9? dos,=11 sino=12 una=13 carne.=14
+10:9 Pues=2 lo que=1 Dios=3.4 juntó,=5 no=7 \add lo\add*= aparte=8 el hombre.=6 »
+10:10 Y=1 en=2 casa=3.4 volvieron los discípulos a preguntarle=5.6.7.12.13? de=9 lo mismo.=10.11
+10:11 Y=1 les=3 dice:=2 « Cualquiera que=4.5 despidiere=6 a=7 su=9 mujer,=8 y=10 se casare=11 con otra,=12 comete adulterio=13 contra=14 ella.=15
+10:12 Y=1 si=2 la mujer=3 despidiere=4 a=5 su=7 marido,=6 y=8 se casare=9 con otro,=10 adultera.=11 »
+10:13 ¶= Y=1 le=3 presentaban=2 niños=4 para que=5 les=7 tocase;=6 y=9 los=8 discípulos=10 reñían=11 a los que=12 \add los\add*= presentaban.=13
+10:14 Y=2 viéndo\add lo\add*=1 Jesús,=3.4 se enojó,=5 y=6 les=8 dijo:=7 « Dejad=9 los=10 niños=11 venir,=12.13?.14? y=15 no=16 se lo=18 vedéis;=17 porque=20 de los=19 tales=21 es=22 el=23 reino=24 de=25 Dios.=26
+10:15 De cierto=1 os=3 digo,=2 que el que=4.5 no=6 recibiere=7 el=8 reino=9 de=10 Dios=11 como=12 un niño,=13 no=14.15 entrará=16 en=17 él.=18 »
+10:16 Y=1 tomándolos en los brazos,=2.3 poniendo=4 las=5 manos=6 sobre=7 ellos,=8 los=10 bendecía.=9
+10:17 ¶= Y=1 saliendo=2 él=3 para=4 ir su camino,=5 llegose uno corriendo,=6.7? e=8 hincando la rodilla=9 delante de él,=10 le=12 preguntó:=11 Maestro=13 bueno,=14 ¿qué=15 haré=16 para=17 poseer=20 la vida=18 eterna?=19
+10:18 Y=2 Jesús=1.3 le=5 dijo:=4 « ¿Por qué=6 me=7 dices=8 bueno?=9 Ninguno=10 \add hay\add*= bueno,=11 sino=12.13 uno,=14 Dios.=15.16
+10:19 Sabes=3 los=1 mandamientos:=2 No=4 adulteres:=5 No=6 mates:=7 No=8 hurtes:=9 No=10 digas falso testimonio:=11 No=12 defraudes:=13 Honra=14 a=15 tu=17 padre,=16 y=18 a=19? tu madre.=20 »
+10:20 Él=1 entonces=2 respondiendo,=3 le=5 dijo:=4 Maestro,=6 todo=8 esto=7 he guardado=9 desde=10 mi=12 mocedad.=11
+10:21 Entonces=2 Jesús=1.3 mirándole,=4.5 le=7 amó,=6 y=8 le=10 dijo:=9 « Una cosa=11 te=12 falta:=13 ve,=14 todo lo que=15 tienes=16 vende,=17 y=18 da=19 a los=20 pobres,=21 y=22 tendrás=23 tesoro=24 en=25 el cielo;=26 y=27 ven,=28 toma=31 tu=32? cruz,=33 y sígueme.=29.30 »
+10:22 Mas=2 él,=1 entristecido=3 por=4 esta=5 palabra,=6 se fue=7 triste,=8 porque=10 tenía=9.11 muchas=13 posesiones.=12
+10:23 Entonces=1 Jesús=3.4 mirando al derredor,=2 dice=5 a=6 sus=8 discípulos:=7 « ¡Cuán=9 difícilmente=10 entrarán=20 en=15 el=16 reino=17 de=18 Dios=19 los que=11 tienen=14 riquezas!=12.13 »
+10:24 Y=2 los=1 discípulos=3 se espantaron=4 de=5 sus=8 palabras:=6.7 mas=10 Jesús=9.11 respondiendo,=13 les=15 volvió a decir:=12.14? « ¡Hijos,=16 cuán=17 difícil=18 es=19 entrar=30 en=25 el=26 reino=27 de=28 Dios,=29 los que=20 confían=21 en=22 las=23 riquezas!=24
+10:25 Más fácil=1 es=2 pasar=10 un camello=3 por=4 el=5 ojo=6 de una=7 aguja,=8 que=11 el rico=12 entrar=18 en=13 el=14 reino=15 de=16 Dios.=17 »
+10:26 Y=2 ellos=1 se espantaban=4 más y más,=3 diciendo=5 dentro de=6 sí:=7 ¿Y=8 quién=9 podrá=10 salvarse?=11
+10:27 Entonces=2 Jesús=4.5 mirándolos,=1.3 dice:=6 « Acerca de=7 los hombres,=8 \add es\add*= imposible;=9 mas=10 acerca de=12 Dios,=13.14 no;=11 porque=16 todas cosas=15 son=18 posibles=17 acerca de=19 Dios.=20.21 »
+10:28 ¶= Entonces=1 Pedro=3.4 comenzó=2 a decirle:=5.6 He aquí,=7 nosotros=8 hemos dejado=9 todas las cosas,=10 y=11 te=13 hemos seguido.=12
+10:29 Y=2 respondiendo=1 Jesús,=3.4 dijo:=5 « De cierto=6 os=8 digo,=7 que ninguno=9 hay=10 que=11 haya dejado=12 casa,=13 o=14 hermanos,=15 o=16 hermanas,=17 o=18 padre,=19 o=20 madre,=21 o=22 mujer,=23 o=24 hijos,=25 o=26 heredades=27 por causa de=28 mí=29 y=30 del=31 evangelio,=32
+10:30 Que no=1.2? reciba=3 cien tantos,=4 ahora=5 en=6 este=9 tiempo,=7.8 casa,=10 y=11 hermanos,=12 y=13 hermanas,=14 y=15 madres,=16 e=17 hijos,=18 y=19 heredades,=20 con=21 persecuciones;=22 y=23 en=24 el=25 siglo=26 venidero,=27.28 vida=29 eterna.=30
+10:31 Empero=2 muchos=1 primeros=4 serán=3 postreros,=5 y=6 postreros=7.8 primeros.=9 »
+10:32 ¶= Y=2 estaban=1 en=3 el=4 camino=5 subiendo=6 a=7 Jerusalem;=8 y=9 Jesús=13.14 iba delante=10.11 de ellos,=12 y=15 se espantaban,=16 y=17 le seguían=18 con miedo:=19 entonces=20 volviendo a tomar=21.22 a los=23 doce=24 \add aparte\add*= les=26 comenzó=25 a decir=27 las cosas que=28 le=30 habían de=29 acontecer:=31
+10:33 « He aquí,=1?.2 subimos=3 a=4 Jerusalem,=5 y=6 el=7 Hijo=8 del=9 hombre=10 será entregado=11 a los=12 príncipes de los sacerdotes,=13 y=14 a los=15 escribas,=16 y=17 le=19 condenarán=18 a muerte,=20 y=21 le=23 entregarán=22 a los=24 Gentiles;=25
+10:34 \add Los cuales\add*=1? le=3 escarnecerán,=2 y=4 le=6 azotarán,=5 y=7 escupirán en=8 él,=9 y=10 le=12 matarán;=11 mas=13 al=14 tercero=15 día=16 resucitará.=17 »
+10:35 ¶= Entonces=1 Santiago=4 y=5 Juan,=6 hijos=7.8 de Zebedeo,=9 se llegaron a=2 él,=3 diciendo:=10 Maestro,=11 querríamos=12 que=13 nos=18 hagas=17 lo que=14.15 pidiéremos.=16
+10:36 Y=2 él=1 les=4 dijo:=3 « ¿Qué=5 queréis=6 que os=9 haga?=7.8 »
+10:37 Y=2 ellos=1 le=4 dijeron:=3 Danos=5.6 que=7 en=18 tu=21 gloria=19.20 nos sentemos=17 el uno=8 a=9 tu=11 diestra,=10 y=12 el otro=13 a=14 tu=16 siniestra.=15
+10:38 Entonces=2 Jesús=1.3 les=5 dijo:=4 « No=6 sabéis=7 lo que=8 pedís:=9 ¿Podéis=10 beber=11 la=12 copa=13 que=14 yo=15 bebo,=16 y=17 ser bautizados=23 del=18 bautismo=19 de que=20 yo=21 soy bautizado?=22 »
+10:39 Y=2 ellos=1 le=4 dijeron:=3 Podemos.=5 Y=7 Jesús=6.8 les=10 dijo:=9 « A la verdad=12 la=11 copa=13 que=14 yo=15 bebo,=16 beberéis;=17 y=18 del=19 bautismo=20 de que=21 yo=22 soy bautizado,=23 seréis bautizados;=24
+10:40 Mas=2 que=1? os sentéis=3 a=4 mi=6 diestra,=5 y=7 a=8 mi=10 siniestra,=9 no=11 es=12 mío=13 darlo,=14 sino=15 a los que=16 está aparejado=17 \add por mi Padre\add*.= »
+10:41 Y=1 como \add lo\add* oyeron los diez,=2.3.4 comenzaron=5 a enojarse=6 de=7 Santiago=8 y=9 de Juan.=10
+10:42 Mas=2 Jesús=1.3 llamándolos,=4.5 les=7 dice:=6 « Sabéis=8 que=9 los que=10 se ven=11 ser príncipes=12 en las=13 naciones,=14 se enseñorean=15 de ellas;=16 y=17 los que=18 entre ellas=20 son grandes,=19 tienen sobre ellas potestad.=21.22
+10:43 Mas=3 no=1 será=4 así=2 entre=5 vosotros,=6 antes=7 cualquiera que=8.9 quisiere=10 hacerse=11 grande=12 entre=13 vosotros,=14 será=15 vuestro=17 servidor.=16
+10:44 Y=1 cualquiera=2.3? de vosotros=5 que quisiere=4 hacerse=6 el primero,=7 será=8 siervo=10 de todos.=9
+10:45 Porque=2 el=3 Hijo=4 del=5 hombre=6 tampoco=1.7? vino=8 para ser servido,=9 sino=10 para servir,=11 y=12 dar=13 su=16 vida=14.15 en rescate=17 por=18 muchos.=19 »
+10:46 ¶= Entonces=1 vienen=2 a=3 Jericó;=4 y=5 saliendo=6 él=7 de=8 Jericó=9 con=10?.11? sus=13 discípulos=12 y=14 una gran=16 multitud,=15 Bartimeo=19 el=20 ciego,=21 hijo=17 de Timeo,=18 estaba sentado=22 junto al=23.24 camino=25 mendigando.=26
+10:47 Y=1 oyendo=2 que=3 era=7 Jesús=4 el=5 Nazareno,=6 comenzó=8 a dar voces,=9 y=10 decir:=11 Jesús,=15 Hijo=12.13 de David,=14 ten misericordia=16 de mí.=17
+10:48 Y=1 muchos=4 le=3 reñían,=2 para que=5 callase;=6 mas=8 él=7 daba mayores voces:=9.10.11? Hijo=12 de David,=13 ten misericordia=14 de mí.=15
+10:49 Entonces=1 Jesús=3.4 parándose,=2 mandó=5 llamarle;=6.7 y=8 llaman=9 al=10 ciego,=11 diciéndole:=12.13 Ten confianza:=14 levántate,=15 \add que\add*= te=17 llama.=16
+10:50 Él=1 entonces=2 echando a un lado=3 su=6 capa,=4.5 se levantó,=7 y vino=8 a=9 Jesús.=10.11
+10:51 Y=1 respondiendo=2 Jesús,=5.6 le=4 dice:=3 « ¿Qué=7 quieres=8 que te=10 haga?=9 » El=11.12? ciego=13 le=15 dice:=14 Señor,=16 que=17 vea yo.=18
+10:52 Y=2 Jesús=1.3 le=5 dijo:=4 « Ve:=6 tu=9 fe=7.8 te=11 ha sanado.=10 » Y=12 luego=13 vio,=14 y=15 seguía=16 a=17 Jesús=18 en=19 el=20 camino.=21
+11:1 Y=1 como=2 llegaron cerca=3 de=4 Jerusalem,=5 de=6 Betfage,=7 y=8 de Betania,=9 al=10.11 monte=12 de las=13 Olivas,=14 envía=15 dos=16 de=17 sus=19 discípulos,=18
+11:2 Y=1 les=3 dice:=2 « Id=4 al=5.6 lugar=7 que está=8 delante de=9 vosotros,=10 y=11 luego=12 entrados=13 en=14 él,=15 hallaréis=16 un pollino=17 atado,=18 sobre=19 el cual=20 ningún=21 hombre=22 ha subido:=23 desatadle,=24.25 y traed\add le\add*.=26
+11:3 Y=1 si=2 alguien=3 os=4 dijere:=5 ¿Por qué=6 hacéis=7 eso?=8 Decid=9 que=10 el=11 Señor=12 lo=13 ha menester;=14.15 y=16 luego=17 le=18 enviará=19 acá.=20 »
+11:4 Y=2 fueron,=1 y=3 hallaron=4 el=5 pollino=6 atado=7 a=8 la=9 puerta=10 fuera,=11 entre=12 dos caminos;=13?.14 y=15 le=17 desatan.=16
+11:5 Y=1 unos=2 de los que=3 estaban=5 allí,=4 les=7 dijeron:=6 ¿Qué=8 hacéis=9 desatando=10 el=11 pollino?=12
+11:6 Ellos=1 entonces=2 les=4 dijeron=3 como=5 Jesús=7.8 había mandado;=6 y=9 los=11 dejaron.=10
+11:7 Y=1 trajeron=2 el=3 pollino=4 a=5 Jesús,=6.7 y=8 echaron sobre=9 él=10 sus=13 vestidos,=11.12 y=14 \add él\add*= se sentó=15 sobre=16 él.=17
+11:8 Y=2 muchos=1 tendían=6 sus=5 vestidos=3.4 por=7 el=8 camino,=9 y=11 otros=10 cortaban=13 ramas=12 de=14 los=15 árboles,=16 y=17 \add las\add*= tendían=18 por=19 el=20 camino.=21
+11:9 Y=1 los que=2 iban delante,=3 y=4 los que=5 iban detrás=6 aclamaban,=7 diciendo:=8 ¡Hosanna!=9 ¡Bendito=10 el que=11 viene=12 en=13 el nombre=14 del Señor!=15
+11:10 Bendito=1 \add sea\add*= el=2 reino=4 de=8 nuestro=10 padre=9 David,=11 que viene=3 en=5 el nombre=6 del Señor:=7 ¡Hosanna=12 en=13 las=14 alturas!=15
+11:11 Y=1 entró=2 Jesús=5.6 en=3 Jerusalem,=4 y=7 en=8 el=9 templo;=10 y=11 habiendo mirado al derredor=12 todas las cosas,=13 y siendo=16 ya=15 tarde,=14.17.18? se salió=19 a=20 Betania=21 con=22 los=23 doce.=24
+11:12 ¶= Y=1 el=2 día siguiente,=3 como salieron=4.5 de=6 Betania,=7 tuvo hambre.=8
+11:13 Y=1 viendo=2 de lejos=4 una higuera,=3 que tenía=5 hojas,=6 vino=7 a \add ver\add* si=8 quizá=9 hallaría=10 en=12 ella=13 algo,=11 y=14 como vino=15 a=16 ella,=17 nada=18 halló=19 sino=20.21 hojas;=22 porque=24 \add aún\add*= no=23 era=25 tiempo=26 de higos.=27
+11:14 Entonces=1 Jesús=3.4 respondiendo,=2 dijo=5 a la higuera:=6 « Nunca más=7 nadie=13 coma=15 de=8 ti=9 fruto=14 para siempre.=10.11.12 » Y=16 \add esto lo\add*= oyeron=17 sus=20 discípulos.=18.19
+11:15 Vienen=2 pues=1 a=3 Jerusalem;=4 y=5 entrando=6 Jesús=7.8 en=9 el=10 templo,=11 comenzó=12 a echar fuera=13 a los que=14 vendían=15 y=16 compraban=17 en=18 el=19 templo;=20 y=21 trastornó=33 las=22 mesas=23 de los=24 cambiadores,=25 y=26 las=27 sillas=28 de los que=29 vendían=30 palomas.=31.32
+11:16 Y=1 no=2 consentía=3 que=4 alguien=5 llevase=6 vaso=7 por=8 el=9 templo.=10
+11:17 Y=1 les=4 enseñaba,=2 diciendo:=3 « ¿No=5 está escrito,=6 que=7 mi=10 casa,=8.9 casa=11 de oración=12 será llamada=13 de todas=14 las=15 naciones?=16 mas=18 vosotros=17 la=20 habéis hecho=19 cueva=21 de ladrones.=22 »
+11:18 Y=1 oyéron\add lo\add*=2 los=3 escribas=4 y=5 los=6 príncipes de los sacerdotes,=7 y=8 procuraban=9 cómo=10 le=11 matarían;=12 porque=14 le=15 tenían miedo,=13 por cuanto=16 toda=17 la=18 multitud=19 estaba fuera de sí=20 por=21 su=24 doctrina.=22.23
+11:19 Mas=1 como=2 fue=4 tarde,=3 Jesús= salió=5 de=6 la=7 ciudad.=8
+11:20 Y=1 pasando=3 por la mañana,=2 vieron=4 que la=5 higuera=6 se había secado=7 desde=8 las raíces.=9
+11:21 Entonces=1 Pedro=3.4 acordándose,=2 le=6 dice:=5 Maestro,=7 he aquí,=8 la=9 higuera=10 que=11 maldijiste=12 se ha secado.=13
+11:22 Y=1 respondiendo=2 Jesús,=3 les=5 dice:=4 « Tened=6 fe=7 de Dios.=8
+11:23 Porque=2 de cierto=1 os=4 digo,=3 que=5 cualquiera que=6.7 dijere=8 a=9 este=11 monte:=10 Quítate,=12 y=13 échate=14 en=15 la=16 mar;=17 y=18 no=19 dudare=20 en=21 su=24 corazón,=22.23 mas=25 creyere=26 que=27 será hecho=30 lo que=28 dice,=29 lo que=33.34 dijere=35 le=32 será hecho.=31
+11:24 Por tanto=1.2 os=4 digo,=3 que todo=5 lo que=6.7 orando=8 pidiereis,=9 creed=10 que=11 \add lo\add*= recibiréis,=12 y=13 os=15 vendrá.=14
+11:25 Y=1 cuando=2 estuviereis=3 orando,=4 perdonad,=5 si=6 tenéis=8 algo=7 contra=9 alguno,=10 para que=11 vuestro=15 Padre=13.14 que \add está\add*=16 en=17 los=18 cielos,=19 os=21? perdone=20 a vosotros=21 vuestras=24 ofensas.=22.23
+11:26 Porque=2 si=1 vosotros=3 no=4 perdonareis,=5 tampoco=6 vuestro=9 Padre=7.8 que \add está\add*=10 en=11 los=12 cielos,=13 os= perdonará=14 vuestras=17 ofensas.=15.16 »
+11:27 ¶= Y=1 volvieron=2.3 a=4 Jerusalem;=5 y=6 andando=10 él=11 por=7 el=8 templo,=9 vienen=12 a=13 él=14 los=15 príncipes de los sacerdotes,=16 y=17 los=18 escribas,=19 y=20 los=21 ancianos,=22
+11:28 Y=1 le=3 dicen:=2 ¿Con=4 qué=5 facultad=6 haces=8 estas cosas,=7 y=9 quién=10 te=11 ha dado=15 esta=14 facultad=12.13 para=16 hacer=18 estas cosas?=17
+11:29 Y=2? Jesús=1.3 entonces=2? respondiendo,=4 les=6 dice:=5 « Preguntaros he=7.8 también yo=9 una=10 palabra,=11 y=12 respondedme,=13.14 y=15 os=17 diré=16 con=18 qué=19 facultad=20 hago=22 estas cosas.=21
+11:30 ¿El=1 bautismo=2 de Juan,=3 era=6 del=4 cielo,=5 o=7 de=8 los hombres?=9 Respondedme.=10.11 »
+11:31 Entonces=1 ellos pensaron=2 dentro de=3 sí,=4 diciendo:=5 Si=6 dijéremos:=7 Del=8 cielo,=9 dirá:=10 ¿Por qué=11.12 pues=13 no=14 le=16 creísteis?=15
+11:32 Y=1 si=2 dijéremos:=3 De=4 los hombres,=5 tememos=6 al=7 pueblo;=8 porque=10 todos=9 tenían=11 de=12 Juan,=13 que=14 verdaderamente=15 era=17 profeta.=16
+11:33 Y=1 respondiendo,=2 dicen=3 a=4 Jesús:=5 No=6 sabemos.=7 Entonces=8 respondiendo=11 Jesús,=9.10 les=13 dice:=12 « Tampoco=14 yo=15 os=17 diré=16 con=18 que=19 facultad=20 hago=22 estas cosas.=21 »
+12:1 Y=1 comenzó=2 a hablarles=3.6 por=4 parábolas:=5 « Plantó=8 un hombre=9 una viña,=7 y=10 \add la\add*= cercó=11 con seto,=12 y=13 le hizo un foso,=14.15 y=16 edificó=17 una torre,=18 y=19 la=21 arrendó=20 a labradores,=22 y=23 se partió lejos.=24
+12:2 Y=1 envió=2 un siervo=8 a=3 los=4 labradores,=5 al=6 tiempo,=7 para que=9 tomase=13 de=10 los=11 labradores=12 del=14.15 fruto=16 de la=17 viña:=18
+12:3 Mas=2 ellos=1 tomándo\add le\add*=3 le=4 hirieron,=5 y=6 \add le\add*= enviaron=7 vacío.=8
+12:4 Y=1 volvió a enviarles=2.3.4?.5 otro=6 siervo;=7 mas ellos=8? apedreándole,=9 \add le\add*= hirieron en la cabeza,=10 y=11 volvieron a enviar\add le\add*=12 afrentado.=13
+12:5 Y=1 volvió a=2 enviar=4 otro,=3 y a aquel=5 mataron;=6 y=7 a otros=9 muchos,=8 hiriendo=12 a unos=10.11 y=14 matando=15 a otros.=13
+12:6 Teniendo,=5 pues,=2 aún=1 un=3 hijo=4 suyo=7 muy amado,=6 le=10 envió=8 también=9 a=11 ellos=12 el postrero,=13 diciendo:=14 Porque=15 tendrán en reverencia=16 a=17 mi=19 hijo.=18
+12:7 Mas=2 aquellos=1 labradores=3.4 dijeron=5 entre=6 sí:=7.8? este=9 es=10 el=11 heredero,=12 venid,=13 matémosle,=14.15 y=16 la=19 heredad=20 será=18 nuestra.=17
+12:8 Y=1 prendiéndole,=2.3 \add le\add*= mataron,=4 y=5 echaron=6 fuera de=7 la=8 viña.=9
+12:9 ¿Qué,=1 pues,=2 hará=3 el=4 señor=5 de la=6 viña?=7 Vendrá,=8 y=9 destruirá=10 a estos=11 labradores,=12 y=13 dará=14 su=15 viña=16 a otros.=17
+12:10 ¿Ni aun=1 esta=4 Escritura=2.3 habéis leído:=5 La piedra=6 que=7 desecharon=8 los que=9 edificaban,=10 esta=11 es puesta=12 por=13 cabeza=14 de la esquina:=15
+12:11 Por=1 el Señor=2 es hecho=3 esto,=4 y=5 es=6 cosa maravillosa=7 en=8 nuestros=10 ojos?=9 »
+12:12 Y=1 procuraban=2 prenderle;=3.4 mas=5 temían=6 a la=7 multitud,=8 porque=10 entendían=9 que=11 decía=16 contra=12 ellos=13 aquella=14 parábola;=15 y=17 dejándole=18.19 se fueron.=20
+12:13 ¶= Y=1 envían=2 a=3 él=4 algunos=5 de los=6 Fariseos=7 y=8 de los=9 Herodianos,=10 para que=11 le=12 tomasen=13 en \add alguna\add* palabra.=14
+12:14 Y=2 viniendo=3 ellos,=1 le=5 dicen:=4 Maestro,=6 \add ya\add*= sabemos=7 que=8 eres=10 hombre de verdad;=9 y=11 no=12 te=14 cuidas=13 de=15 nadie;=16 porque=18 no=17 miras=19 a=20 la apariencia=21 de hombres,=22 antes=23 con=24 verdad=25 enseñas=30 el=26 camino=27 de=28 Dios.=29 ¿Es lícito=31 dar=34 tributo=32 a César,=33 o=35 no?=36
+12:15 ¿Daremos,=1 o=2 no=3 daremos?=4 Entonces=6 él=5 como entendía=7 la=9 hipocresía=10 de ellos,=8 les=12 dijo:=11 « ¿Por qué=13 me=14 tentáis?=15 Traedme=16.17 un denario=18 para que=19 \add lo\add*= vea.=20 »
+12:16 Y=2 ellos=1 \add se lo\add*= trajeron;=3 y=4 les=6 dice:=5 « ¿Cuya=7 \add es\add*= esta=10 imagen,=8.9 y=11 esta=12? inscripción?=13 » Y=15 ellos=14 le=17 dijeron:=16 De César.=18
+12:17 Y=1 respondiendo=2 Jesús,=3.4 les=6 dijo:=5 « Pagad=7 lo \add que es\add*=8 de César,=9 a César;=10 y=11 lo \add que es\add*=12 de=13 Dios,=14 a=15 Dios.=16 » Y=17 se maravillaron=18 de=19 ello.=20
+12:18 ¶= Entonces=1 vienen=2 a=4 él=5 los Saduceos,=3 que=6 dicen=7 que no=9 hay=10 resurrección,=8 y=11 le=13 preguntaron,=12 diciendo:=14
+12:19 Maestro,=1 Moisés=2 nos=4 escribió,=3 que=5 si=6 el hermano=8 de alguno=7 muriese,=9 y=10 dejase=11 mujer,=12 y=13 no=15 dejase=16 hijos,=14 que=17 su=21 hermano=19.20 tome=18 su=24 mujer,=22.23 y=25 despierte=26 simiente=27 a=28 su=30 hermano.=29
+12:20 Fueron,=4 pues,=2 siete=1 hermanos;=3 y=5 el=6 primero=7 tomó=8 mujer;=9 y=10 muriendo,=11 no=12 dejó=13 simiente.=14
+12:21 Y=1 la=5 tomó=4 el=2 segundo,=3 y=6 murió;=7 y=8 ni=9? aquel=10 tampoco=9? dejó=11 simiente;=12 y=13 el=14 tercero,=15 de la misma manera.=16
+12:22 Y=1 la=3 tomaron=2 los=4 siete;=5 y=6 tampoco=7 dejaron=8 simiente:=9 a la postre=10.11? murió=12 también=13 la=14 mujer.=15
+12:23 En=1 la=2 resurrección,=4 pues,=3 cuando=5 resucitaren,=6 ¿mujer=10 de cuál=7 de ellos=8 será?=9 porque=12 los=11 siete=13 la=15 tuvieron=14 por mujer.=16
+12:24 Entonces=1 respondiendo=2 Jesús,=3.4 les=6 dice:=5 « ¿No=7 erráis=10 por eso,=8.9 porque no=11 sabéis=12 las=13 Escrituras,=14 ni=15 el=16 poder=17 de=18 Dios?=19
+12:25 Porque=2 cuando=1 resucitarán=5 de=3 los muertos,=4 no=6? se casan,=7 ni=8 se dan en matrimonio;=9 mas=10 son=11 como=12 los ángeles=13 que están=14 en=15 los=16 cielos.=17
+12:26 Y=2 de=1 los=3 muertos=4 que=5 hayan de resucitar,=6 ¿no=7 habéis leído=8 en=9 el=10 libro=11 de Moisés,=12 cómo=16 le=18 habló=17 Dios=19.20 en=13 el=14 zarzal,=15 diciendo:=21 Yo=22 \add soy\add*= el=23 Dios=24 de Abraham,=25 y=26 el=27 Dios=28 de Isaac,=29 y=30 el=31 Dios=32 de Jacob?=33
+12:27 No=1 es=2 Dios=3.4 de muertos,=5 sino=6 Dios=7 de vivos:=8 así que=10 vosotros=9 erráis=12 mucho.=11 »
+12:28 ¶= Y=1 llegándose=2 uno=3 de los=4 escribas,=5 que los=7 había oído=6 disputar,=8 y sabía=9 que=10 les=12 había respondido=13 bien,=11 le=15 preguntó:=14 ¿Cuál=16 es=17 el más principal=18 mandamiento=20 de todos?=19
+12:29 Y=2 Jesús=1.3 le=5 respondió:=4.6 « El más principal=7 mandamiento=9?.10 de todos=8 \add es\add*:= Oye,=11 Israel,=12 el Señor=13 nuestro=16 Dios,=14.15 el Señor,=17 uno=18 es.=19
+12:30 Amarás=2 pues=1 al Señor=3 tu=6 Dios=4.5 de=7 todo=8 tu=11 corazón,=9.10 y=12 de=13 toda=14 tu=17 alma,=15.16 y=18 de=19 todo=20 tu=23 entendimiento,=21.22 y=24 de=25 todas=26 tus=29 fuerzas:=27.28 este=30 \add es\add*= el más principal=31 mandamiento.=32
+12:31 Y=1 el segundo=2 \add es\add*= semejante=3 a él:=4? Amarás=5 a=6 tu=8 prójimo,=7 como=9 a ti mismo.=10 No=15 hay=16 otro=13 mandamiento=14 mayor=11 que estos.=12 »
+12:32 Entonces=1 el=4 escriba=5 le=3 dijo:=2 Bien,=6 Maestro,=7 verdad=8.9 has dicho,=10 porque=11 uno=12 es=13 Dios,=14 y=15 no=16 hay=17 otro=18 fuera de=19 él;=20
+12:33 Y=1 amarle=2.3.4 de=5 todo=6 corazón,=7.8 y=9 de=10 todo=11 entendimiento,=12.13 y=14 de=15 toda=16 el=17 alma,=18 y=19 de=20 todas=21 las=22 fuerzas,=23 y=24 amar=25.26 al=27 prójimo=28 como=29 a sí mismo,=30 más=31 es=32 que todos=33 los=34 holocaustos=35 y=36 sacrificios.=37.38
+12:34 Jesús=2.3 entonces=1 viendo=4.5? que=6 había respondido=8 sabiamente,=7 le=10 dijo:=9 « No=11 estás=13 lejos=12 del=14.15 reino=16 de=17 Dios.=18 » Y=19 ninguno=20 le=23 osaba=22 ya=21 preguntar.=24
+12:35 ¶= Y=1 respondiendo=2 Jesús=3.4 decía,=5 enseñando=6 en=7 el=8 templo:=9 « ¿Cómo=10 dicen=11 los=12 escribas=13 que=14 el=15 Cristo=16 es=18 hijo=17 de David?=19
+12:36 Porque=2 el mismo=1 David=3 dijo=4 por=5 el=6 Espíritu=7 Santo:=8.9 Dijo=10 el=11 Señor=12 a=13 mi=15 Señor:=14 Asiéntate=16 a=17 mi=19 diestra,=18 hasta que=20.21 ponga=22 tus=25 enemigos=23.24 por estrado=26 de=27 tus=29 pies.=28
+12:37 Luego=2 llamándole=4.5 el mismo=1 David=3 Señor,=6 ¿de dónde=7?.8 \add pues\add*= es=11 su=10 hijo?=9 » Y=12 la=13 grande=14 multitud=15 le=17 oía=16 de buena gana.=18
+12:38 ¶= Y=1 les=3 decía=2 en=4 su=7 doctrina:=5.6 « Guardaos=8 de=9 los=10 escribas,=11 que=12 quieren=13 andar=16 con=14 ropas largas,=15 y=17 \add aman\add*= las salutaciones=18 en=19 las=20 plazas,=21
+12:39 Y=1 las primeras sillas=2 en=3 las=4 sinagogas,=5 y=6 los primeros asientos=7 en=8 las=9 cenas:=10
+12:40 Que=1 devoran=2 las=3 casas=4 de las=5 viudas,=6 y=7 ponen delante=8 que hacen largas oraciones.=9.10? Estos=11 recibirán=12 mayor=13 condenación.=14 »
+12:41 ¶= Y=1 estando sentado=2 Jesús=3.4 delante del=5.6 arca de las ofrendas,=7 miraba=8 cómo=9 el=10 pueblo=11 echaba=12 dinero=13 en=14 el=15 arca;=16 y=17 muchos=18 ricos=19 echaban=20 mucho.=21
+12:42 Y=1 vino=2 una=3 viuda=4 pobre,=5 y echó=6 dos=8 blancas=7 que=9 es=10 un maravedí.=11
+12:43 Entonces=1 llamando=2 a=3 sus=5 discípulos,=4 les=7 dice:=6 « De cierto=8 os=10 digo,=9 que=11 esta=14 viuda=12.13 pobre=15.16 echó=19 más=17 que todos=18 los que=20 han echado=21 en=22 el=23 arca;=24
+12:44 Porque=2 todos=1 \add ellos\add*= han echado=7 de=3 lo que=4 les=6 sobra;=5 mas=9 esta=8 de=10 su=13 pobreza=11.12 echó=17 todo=14 lo que=15 tenía,=16 todo=18 su=21 sustento.=19.20 »
+13:1 Y=1 saliendo=2.3 del=4.5 templo=6 le=8 dice=7 uno=9 de=10 sus=12 discípulos:=11 Maestro,=13 mira=14 qué=15 piedras,=16 y=17 qué=18 edificios.=19
+13:2 Y=1 Jesús=2.3 respondiendo,=4 le=6 dijo:=5 « ¿Ves=7 estos=8 grandes=10 edificios?=9.11 no=12.13 quedará=14 piedra=15 sobre=16 piedra=17 que=18 no=19.20 sea derribada.=21 »
+13:3 Y=1 sentándose=2.3 en=4 el=5 monte=6 de las=7 Olivas=8 delante=9 del=10 templo,=11 le=13 preguntaron=12 aparte=14.15 Pedro,=16 y=17 Santiago,=18 y=19 Juan,=20 y=21 Andrés:=22
+13:4 Dinos,=1.2 ¿cuándo=3 serán=5 estas cosas?=4 ¿Y=6 qué=7 señal=8.9 \add habrá\add*= cuando=10 todas=12 las cosas=13 han de=11 ser acabadas?=14
+13:5 Y=2 Jesús=1.3 respondiéndoles,=4.5 comenzó=6 a decir:=7 « Mirad=8 que nadie=9.10 os=11 engañe:=12
+13:6 Porque=2 vendrán=3 muchos=1 en=4 mi=7 nombre,=5.6 diciendo:=8.9 Yo=10 soy=11 \add el Cristo\add*;= y=12 engañarán=14 a muchos.=13
+13:7 Mas=2 cuando=1 oyereis=3 de guerras,=4 y=5 de rumores=6 de guerras,=7 no=8 os turbéis;=9 porque=11 es menester=10 que suceda=12 \add así\add*,= mas=13 aún no=14 \add será\add*= el=15 fin.=16
+13:8 Porque=2 nación=3 se levantará=1 contra=4 nación,=5 y=6 reino=7 contra=8 reino;=9 y=10 habrá=11 terremotos=12 por=13 los lugares,=14 y=15 habrá=16 hambres,=17 y=18 alborotos:=19 principios=20 de dolores=21 \add serán\add*= estos.=22
+13:9 Mas=2 vosotros=3 mirad=1 por vosotros;=4 porque=6 os=7 entregarán=5 a=8 los concilios;=9 y=10 en=11 las sinagogas=12 seréis azotados;=13 y=14 delante de=15 presidentes=16 y=17 de reyes=18 seréis llamados=20? por causa de=21 mí,=22 por=23 testimonio=24 contra ellos.=25
+13:10 Y=1 en=2 todas=3 las=4 naciones=5 es menester=6 que el=9 evangelio=10 sea predicado=8 antes.=7
+13:11 Y=2 cuando=1 os=4 llevaren=3 entregándoos,=5 no=6 premeditéis=7 qué=8 habéis de decir,=9 ni=10 \add lo\add*= penséis;=11 mas=12 lo que=13.14 os=16 fuere dado=15 en=17 aquella=18 hora,=19.20 eso=21 hablad;=22 porque=24 no=23 sois=25 vosotros=26 los que=27 habláis,=28 sino=29 el=30 Espíritu=31 Santo.=32.33
+13:12 Y=2 entregará=1 a=5 la muerte=6 el hermano=3 al hermano,=4 y=7 el padre=8 al hijo;=9 y=10 se levantarán=11 los hijos=12 contra=13 los padres,=14 y=15 los=17 harán morir.=16
+13:13 Y=1 seréis=2 aborrecidos=3 de=4 todos=5 por=6 mi=9 nombre;=7.8 mas=11 el que=10 perseverare=12 hasta=13 el fin,=14 este=15 será salvo.=16
+13:14 Empero=2 cuando=1 viereis=3 la=4 abominación=5 de=6 asolamiento,=7 de que=8 habló=9.10 el=12 profeta=13 Daniel,=11 que estará=15 donde=16 no=17 debe,=18 (el que=19 lee,=20 entienda,)=21 entonces=22 los que=23 \add estuvieren\add*= en=24 Judea=25.26 huyan=27 a=28 los=29 montes;=30
+13:15 Y=2 el que estuviere=1 sobre=3 la=4 casa,=5 no=6 descienda=7 a=8 la=9 casa,=10 ni=11 entre=12 para tomar=13 algo=14 de=15 su=18 casa;=16.17
+13:16 Y=1 el que=2 estuviere=6 en=3 el=4 campo,=5 no=7 torne=8 atrás,=9.10.11 \add ni aun a\add*= tomar=12 su=15 capa.=13.14
+13:17 Mas=2 ¡ay=1 de las=3 preñadas,=4.5.6 y=7 de las que=8 criaren=9 en=10 aquellos=11 días!=12.13
+13:18 Orad=1 pues=2 que=3 no=4 acontezca=5 vuestra=8 huida=6.7 en invierno.=9
+13:19 Porque=2 \add en\add*= aquellos=5 días=3.4 habrá=1 aflicción,=6 cual=7.10 nunca=8 fue=9 desde=11 el principio=12 de la creación=13 \add de las cosas\add*= que=14 creó=15 Dios,=16.17 hasta=18 este tiempo,=19.20 ni=21 habrá=24 jamás.=22.23
+13:20 Y=1 si=2 el Señor=4 no=3 hubiese acortado=5 aquellos=6? días,=7 ninguna=8.11 carne=12 se salvaría;=9.10 mas=13 por causa de=14 los=15 escogidos,=16 que=17 él escogió,=18 acortó=19 aquellos=20? días.=21
+13:21 Y=1 entonces=2 si=3 alguno=4 os=5 dijere:=6 He aquí,=7 aquí=8 \add está\add*= el=9 Cristo;=10 o=11 he aquí,=12 allí=13 \add está\add*,= no=14 \add le\add*= creáis;=15
+13:22 Porque=2 se levantarán=1 falsos Cristos=3 y=4 falsos profetas;=5 y=6 darán=7 señales=8 y=9 prodigios=10 para=11 engañar,=12.13 si=14 se pudiese hacer,=15 aun=16 a los=17 escogidos.=18
+13:23 Mas=2 vosotros=1 mirad:=3 he aquí,=4 os=6 lo he dicho antes=5 todo.=7
+13:24 Empero=1 en=2 aquellos=3 días,=4.5 después de=6 aquella=9 aflicción,=7.8 el=10 sol=11 se oscurecerá,=12 y=13 la=14 luna=15 no=16 dará=17 su=20 resplandor.=18.19
+13:25 Y=1 las=2 estrellas=3 caerán=6.7 del=4 cielo,=5 y=8 las=9 virtudes=10 que \add están\add*=11 en=12 los=13 cielos=14 serán conmovidas.=15
+13:26 Y=1 entonces=2 verán=3 al=4 Hijo=5 del=6 hombre,=7 que vendrá=8 en=9 las nubes=10 con=11 grande=13 poder=12 y=14 gloria.=15
+13:27 Y=1 entonces=2 enviará=3 sus=6 ángeles,=4.5 y=7 juntará=8 sus=11 escogidos=9.10 de=12 los=13 cuatro=14 vientos,=15 desde=16 el un cabo=17 de la tierra=18 hasta=19 el cabo=20 del cielo.=21
+13:28 De=1 la=3 higuera=4 aprended=5 la=6 semejanza:=7 Cuando=8 su=9 rama=11.12 ya=10 se hace=14 tierna,=13 y=15 brota=16 hojas,=17.18 conocéis=19 que=20 el=22 verano=23 está=24 cerca.=21
+13:29 Así=1 también=2 vosotros=3 cuando=4 viereis=6 hacerse=7 estas cosas,=5 conoced=8 que=9 está=11 cerca=10 a=12 las puertas.=13
+13:30 De cierto=1 os=3 digo,=2 que=4 no=5.6 pasará=7 esta=10 generación=8.9 sin que=11.12 todas=13 estas cosas=14 sean hechas.=15
+13:31 El=1 cielo=2 y=3 la=4 tierra=5 pasarán,=6 mas=8 mis=10 palabras=7.9 nunca=11.12 pasarán.=13
+13:32 Empero=2 de=1 aquel=5 día,=3.4 y=6 de la=7 hora,=8 nadie=9 sabe,=10 ni aun=11 los=12 ángeles=13 que están=14 en=15 el cielo,=16 ni=17 el mismo=18? Hijo,=19 sino=20.21 el=22 Padre.=23
+13:33 Mirad,=1 velad,=2 y=3 orad;=4 porque=7 no=5 sabéis=6 cuándo=8 será=11 el=9 tiempo.=10
+13:34 \add Porque el Hijo del hombre es\add*= como=1 el hombre=2 que partiéndose lejos,=3 dejó=4 su=7 casa,=5.6 y=8 dio=9 a=10 sus=12 siervos=11 su=13 hacienda,=14 y=15 a cada uno=16 cargo,=17.18 y=20 al=21 portero=22 mandó=23 que=24 velase.=25
+13:35 Velad=1 pues,=2 porque=5 no=3 sabéis=4 cuándo=6 el=7 señor=8 de la=9 casa=10 vendrá;=11 a la tarde,=12 o=13 a la media noche,=14 o=15 al canto del gallo,=16 o=17 a la mañana:=18
+13:36 Porque=0 cuando viniere=2 de repente,=3 no=1 os=5 halle=4 durmiendo.=6
+13:37 Y=2 las cosas que=1 a vosotros=3 digo,=4 a todos=5 \add las\add*= digo:=6 Velad.=7 »
+14:1 Y=2 era=1 la=3 pascua,=4 y=5 \add los días\add*= de los=6 panes sin levadura=7 dos=9 días=10 después;=8 y=11 procuraban=12 los=13 príncipes de los sacerdotes=14 y=15 los=16 escribas=17 cómo=18 le=19 prenderían=22 por=20 engaño,=21 y \add le\add* matarían.=23
+14:2 Mas=2 decían:=1 No=3 en=4 \add el día de\add*= la=5 fiesta=6 porque no=7? se haga=9 alboroto=8 del=10 pueblo.=11
+14:3 Y=1 estando=2 él=3 en=4 Betania=5 en=6 casa=7.8 de Simón=9 el=10 leproso,=11 y sentado a la mesa,=12.13 vino=14 una mujer=15 teniendo=16 un vaso de alabastro=17 de ungüento=18 de nardo=19 puro=20? de mucho precio,=21 y=22 quebrando=23 el=24 alabastro,=25 \add se lo\add*= derramó=26 sobre=28 su=27 cabeza.=29.30
+14:4 Y=2 hubo=1 algunos=3 que se enojaron=4 dentro de=5 sí,=6 y=7 dijeron:=8 ¿Para=9 qué=10 se ha hecho=16 este=13 desperdicio=11.12 de=14 ungüento?=15
+14:5 Porque=2 podía=1 esto=3 ser vendido=4 por más de=5 trescientos=6 denarios,=7 y=8 darse=9 a los=10 pobres.=11 Y=12 bramaban contra=13? ella.=14
+14:6 Mas=2 Jesús=1.3 dijo:=4 « Dejadla:=5.6 ¿por qué=7 la=8 molestáis?=9.10 buena=11 obra=12 me=14.15 ha hecho.=13
+14:7 Porque=2 siempre=1 tenéis=5 los=3 pobres=4 con=6 vosotros,=7 y=8 cuando=9 quisiereis,=10 les=12 podéis=11 hacer=14 bien;=13 mas=16 a mí=15 no=17 siempre=18 me=15? tenéis.=19
+14:8 Esta,=3 lo que=1 pudo,=2 hizo:=4 se ha anticipado=5 a ungir=6 mi=7 cuerpo=8.9 para=10 la=11 sepultura.=12
+14:9 De cierto=1 os=3 digo,=2 que donde quiera que=4.5 fuere predicado=6 este=9 evangelio=7.8 en=10 todo=11 el=12 mundo,=13 también=14 \add esto\add*= que=15 ha hecho=16 esta,=17 será dicho=18 para=19 memoria=20 de ella.=21 »
+14:10 Entonces=1 Judas=2.3 Iscariote,=4.5 uno=6 de los=7 doce,=8 fue=9 a=10 los=11 príncipes de los sacerdotes,=12 para=13 entregársele.=14.15.16
+14:11 Y=2 ellos=1 oyéndo\add lo\add*=3 se holgaron,=4 y=5 prometieron=6 que le=7 darían=9 dineros.=8 Y=10 buscaba=11 oportunidad=13 cómo=12 le=14 entregaría.=15
+14:12 ¶= Y=1 el=2 primer=3 día=4 \add de la fiesta\add*= de los=5 panes sin levadura,=6 cuando=7 sacrificaban=10 la=8 pascua,=9 sus=15 discípulos=13.14 le=12 dicen:=11 ¿Dónde=16 quieres=17 que vayamos=18 a preparar\add te\add*,=19 para que=20 comas=21 la=22 pascua?=23
+14:13 Y=1 envía=2 dos=3 de=4 sus=6 discípulos,=5 y=7 les=9 dice:=8 « Id=10 a=11 la=12 ciudad,=13 y=14 os=16 encontrará=15 un hombre=17 que lleva=20 un cántaro=18 de agua,=19 seguidle;=21.22
+14:14 Y=1 donde=2.3 entrare,=4 decid=5.8 al=6 señor de la casa:=7 El=9 Maestro=10 dice:=11 ¿Dónde=12 está=13 el=14 aposento=15 donde=16 tengo de comer=23 la=17 pascua=18 con=19 mis=22 discípulos?=20.21
+14:15 Y=1 él=2 os=3 mostrará=4 un gran=6 cenadero=5 aparejado,=7.8 aderezad=10 para nosotros=11 allí.=9 »
+14:16 Y=1 fueron=2 sus=5 discípulos,=3.4 y=6 vinieron=7 a=8 la=9 ciudad,=10 y=11 hallaron=12 como=13 les=15 había dicho,=14 y=16 aderezaron=17 la=18 pascua.=19
+14:17 Y=1 llegada=3 la tarde,=2 vino=4 con=5 los=6 doce.=7
+14:18 Y=1 como se sentaron a \add la mesa\add*,=2.3 y=4 comiesen,=5 dice=6 Jesús:=7.8 « De cierto=9 os=11 digo,=10 que=12 uno=13 de=14 vosotros,=15 que=18 come=19 conmigo,=20.21 me=17 ha de entregar.=16 »
+14:19 Entonces=2 ellos=1 comenzaron=3 a entristecerse,=4 y=5 a decirle=6.7 cada uno por sí:=8.9.10 ¿\add Seré\add*= yo?=11?.12 y=13 el otro:=14 ¿\add Seré\add*= yo?=15?.16
+14:20 Y=2 él=1 respondiendo,=3 les=5 dijo:=4 « \add Es\add*= uno=6 de=7 los=8 doce,=9 que=10 moja=11 conmigo=12.13 en=14 el=15 plato.=16
+14:21 A la verdad=2 el=1 Hijo=3 del=4 hombre=5 va,=6 como=7 está de él escrito;=8.9.10 mas=12 ¡ay=11 de=13 aquel=15 hombre=14 por=16 quien=17 el=18 Hijo=19 del=20 hombre=21 es entregado!=22 Bueno=23 le=25 fuera,=24 si=26 no=27 hubiera nacido=28 el=29 tal=31 hombre.=30 »
+14:22 Y=1 estando ellos comiendo,=2.3 tomó=4 Jesús=5.6 pan,=7 y bendiciendo=8 \add lo\add*= rompió,=9 y=10 les=12 dio,=11 y=13 dijo:=14 « Tomad,=15 comed,=16 este=17 es=18 mi=21 cuerpo.=19.20 »
+14:23 Y=1 tomando=2 la=3 copa,=4 habiendo dado gracias,=5 les=7 dio;=6 y=8 bebieron=9 de=10 ella=11 todos.=12
+14:24 Y=1 les=3 dice:=2 « Esta=4 es=5 mi=8 sangre=6.7 del=9.10 nuevo=11 testamento,=12 que=13 por=14 muchos=15 es derramada.=16
+14:25 De cierto=1 os=3 digo,=2 que=4 no=5.6.7 beberé=8 más=5 del=9.10 fruto=11 de la=12 vid=13 hasta=14 aquel=17 día,=15.16 cuando=18 lo=19 beberé=20 nuevo=21 en=22 el=23 reino=24 de=25 Dios.=26 »
+14:26 ¶= Y=1 como hubieron cantado un himno,=2 se salieron=3 al=4.5 monte=6 de las=7 Olivas.=8
+14:27 Jesús=4.5 entonces=1 les=3 dice:=2.6 « Todos=7 seréis escandalizados=8 en=9 mí=10 esta=14 noche,=11.12.13 porque=15 escrito está:=16 Heriré=17 al=18 pastor,=19 y=20 serán dispersas=21 las=22 ovejas.=23
+14:28 Mas=1 después que=2 haya resucitado,=3.4.5 iré delante=6 de vosotros=7 a=8 Galilea.=9.10 »
+14:29 Entonces=2 Pedro=1.3 le=5 dijo:=4 Aunque=6.7 todos=8 sean escandalizados,=9 mas=10 no=11 yo.=12
+14:30 Y=1 le=3 dice=2 Jesús:=4.5 « De cierto=6 te=8 digo,=7 que=9 tú,=0 hoy,=10 en=11 esta=14 \add misma\add*= noche,=12.13 antes que=15.16 el gallo=18 haya cantado=19 dos veces,=17 me=22 negarás=21 tres veces.=20 »
+14:31 Mas=2 él=1 con más vehemencia=3.4.6 decía:=5 Si=7 me=8 fuere menester=9 morir contigo,=10.11 no=12.13 te=14 negaré.=15 También=17.18 todos=19 decían=20 lo mismo.=16
+14:32 Y=1 vienen=2 al=3 lugar=4 que se llama=5.6.7 Getsemaní,=8 y=9 dice=10 a=11 sus=13 discípulos:=12 « Sentaos=14 aquí,=15 entre tanto que=16 oro.=17 »
+14:33 Y=1 toma=2 consigo=10.11 a=3 Pedro,=4 y=5 a=6 Santiago,=7 y=8 a Juan,=9 y=12 comenzó=13 a atemorizarse,=14 y=15 a angustiarse en gran manera.=16
+14:34 Y=1 les=3 dice:=2 « Del todo está triste=4.5 mi=8 alma=6.7 hasta=9 la muerte:=10 esperad=11 aquí,=12 y=13 velad.=14 »
+14:35 Y=1 yéndose un poco adelante,=2.3 se postró=4 en=5 tierra,=6.7 y=8 oró,=9 que=10 si=11 fuese=13 posible,=12 pasase=14 de=15 él=16 aquella=17? hora;=18
+14:36 Y=1 dijo:=2 « Abba,=3 Padre,=4.5 todas las cosas=6 \add son\add*= a ti=8 posibles;=7 aparta=9 de=12 mí=13 esta=14 copa;=10.11 empero=15 no=16 lo que=17 yo=18 quiero,=19 sino=20 lo que=21 tú.=22 »
+14:37 Y=1 vino,=2 y=3 los=5 halló=4 durmiendo;=6 y=7 dice=8 a=9 Pedro:=10 « ¿Simón,=11 duermes?=12 ¿No=13 has podido=14 velar=17 una=15 hora?=16
+14:38 Velad,=1 y=2 orad,=3 para que=4 no=5 entréis=6 en=7 tentación:=8 el=9 espíritu=11 a la verdad=10 \add está\add*= presto,=12 mas=14 la=13 carne=15 enferma.=16 »
+14:39 Y=1 volviéndose a ir,=2.3 oró,=4 y dijo=8 las=5 mismas=6 palabras.=7
+14:40 Y=1 vuelto,=2 los=4 halló=3 otra vez=5 durmiendo;=6 porque=8 los=9 ojos=10 de ellos=11 estaban=7 cargados,=12 y=13 no=14 sabían=15 qué=16 responderle.=17.18
+14:41 Y=1 vino=2 la=3 tercera vez,=4 y=5 les=7 dice:=6 « Dormid=8 ya,=9.10 y=11 descansad.=12 Basta:=13 la=15 hora=16 es venida:=14 he aquí,=17 el=19 Hijo=20 del=21 hombre=22 es entregado=18 en=23 manos=24.25 de=26 pecadores.=27
+14:42 Levantaos,=1 vamos:=2 he aquí,=3 el que=4 me=6 entrega=5 está cerca.=7 »
+14:43 Y=1 luego,=2 aún=3 hablando=5 él,=4 vino=6 Judas,=7 que era=9 uno=8 de los=10 doce,=11 y=12 con=13 él=14 mucha=16 gente=15 con=17 espadas=18 y=19 palos,=20 de parte de=21 los=22 príncipes de los sacerdotes,=23 y=24 de los=25 escribas,=26 y=27 de los=28 ancianos.=29
+14:44 Y=2 el que=3 le=5 entregaba=4 les=7 había dado=1 una señal,=6 diciendo:=8 Al que=9.10 yo besare,=11 aquel=12 es:=13 prendedle,=14.15 y=16 llevad\add le\add*=17 seguramente.=18
+14:45 Y=1 como vino,=2 se llegó=4 luego=3 a él,=5 y le dice:=6 Maestro,=7 Maestro,=8 y=9 le=11 besó.=10
+14:46 Entonces=2 ellos=1 echaron=3 en=4 él=5 sus=8 manos,=6.7 y=9 le=11 prendieron.=10
+14:47 Y=2 uno=1.3 de los que=4 estaban allí,=5 sacando=6 la=7 espada,=8 hirió=9 al=10 siervo=11 del=12 sumo sacerdote,=13 y=14 le=16 cortó=15 la=17 oreja.=18
+14:48 Y=1 respondiendo=2 Jesús,=3.4 les=6 dijo:=5 « ¿Como=7 a=8 ladrón,=9 habéis salido=10 con=11 espadas=12 y=13 \add con\add*= palos=14 a tomarme?=15.16
+14:49 Cada=1 día=2 estaba=3 con=4 vosotros=5 enseñando=9 en=6 el=7 templo,=8 y=10 no=11 me=13 tomasteis.=12 Mas=14 \add es así\add*= para que=15 se cumplan=16 las=17 Escrituras.=18 »
+14:50 Entonces=1 dejándole=2.3 todos=4 \add sus discípulos\add*= huyeron.=5
+14:51 Empero=1 un=2.3 mancebo=4 le=6 seguía=5 cubierto=7 de una sábana=8 sobre=9 \add el cuerpo\add*= desnudo;=10 y=11 los=14 mancebos=15 le=13 prendieron.=12
+14:52 Mas=2 él,=1 dejando=3 la=4 sábana,=5 se huyó=7 de=8 ellos=9 desnudo.=6
+14:53 ¶= Y=1 trajeron=2 a=3 Jesús=4 al=5.6 sumo sacerdote;=7 y=8 se juntaron=9 a él=10 todos=11 los=12 príncipes de los sacerdotes,=13 y=14 los=15 ancianos,=16 y=17 los=18 escribas.=19
+14:54 Pedro=2.3 empero=1 le=7 siguió=6 de=4 lejos=5 hasta=8 dentro=9 del=10.11 palacio=12 del=13 sumo sacerdote;=14 y=15 estaba=16 sentado=17 con=18 los=19 criados,=20 y=21 calentándose=22 al=23.24 fuego.=25
+14:55 Y=2 los=1 príncipes de los sacerdotes,=3 y=4 todo=5 el=6 concilio,=7 buscaban=8 testimonio=12 contra=9 Jesús,=10.11 para=13 entregarle a la muerte;=14.15.16 mas=17 no=18 hallaban.=19
+14:56 Porque=2 muchos=1 decían falso testimonio=3 contra=4 él;=5 mas=6 sus=8 testimonios=9 no=10 concertaban.=7.11
+14:57 Entonces=1 levantándose=3 unos,=2 dieron falso testimonio=4 contra=5 él,=6 diciendo:=7
+14:58 Nosotros=2 le=4 hemos oído=3 decir:=5.6 Yo=7 derribaré=8 este=11 templo,=9.10 que=12 es hecho de manos,=13 y=14 en=15 tres=16 días=17 edificaré=20 otro=18 hecho sin manos.=19
+14:59 Mas=1 ni aun=2 así=3 se concertaba=4.5 el=6 testimonio=7 de ellos.=8
+14:60 El=3 sumo sacerdote=4 entonces,=1 levantándose=2 en=5 medio,=6.7 preguntó=8 a=9 Jesús,=10 diciendo:=11 ¿No=12 respondes=13 algo?=14 ¿Qué=15 atestiguan=18 estos=16 contra ti?=17
+14:61 Mas=2 él=1 callaba,=3 y=4 nada=5 respondió.=6 El=8 sumo sacerdote=9 le=11 volvió a preguntar,=7.10 y=12 le=14 dice:=13 ¿Eres=16 tú=15 el=17 Cristo,=18 el=19 Hijo=20 del=21 Bendito?=22
+14:62 Y=2 Jesús=1.3 le dijo:=4 « Yo=5 soy;=6 y=7 veréis=8 al=9 Hijo=10 del=11 hombre=12 asentado=13 a=14 la diestra=15 del=16 poder=17 \add de Dios\add*,= y=18 que viene=19 en=20 las=21 nubes=22 del=23 cielo.=24 »
+14:63 Entonces=2 el=1 sumo sacerdote,=3 rompiendo=4 sus=7 vestidos,=5.6 dijo:=8 ¿Qué=9 más=10 tenemos=12 necesidad=11 de testigos?=13
+14:64 Oído habéis=1 la=2 blasfemia:=3 ¿Qué=4 os=5 parece?=6 Y=8 ellos=7 todos=9 le=11 condenaron=10 ser=12 culpado=13 de muerte.=14
+14:65 Y=1 algunos=3 comenzaron=2 a escupir en=4 él,=5 y=6 a cubrir=7 su=10 rostro,=8.9 y=11 a darle bofetadas,=12.13 y=14 decirle:=15.16 Profetiza.=17 Y=18 los=19 criados=20 le=22 herían=23 de bofetadas.=21
+14:66 ¶= Y=1 estando=2 Pedro=3.4 en=5 el=6 palacio=7 abajo,=8 vino=9 una=10 de las=11 criadas=12 del=13 sumo sacerdote;=14
+14:67 Y=1 como vio=2 a=3 Pedro=4 que se calentaba,=5 mirándole,=6.7 dice:=8 Y=9 tú=10 con=11 Jesús=14 el=12 Nazareno=13 estabas.=15
+14:68 Mas=2 él=1 negó,=3 diciendo:=4 No=5 \add le\add*= conozco,=6 ni=7 sé=8 lo que=9 te=10? dices.=11 Y=12 se salió=13 fuera=14 a=15 la=16 entrada,=17 y=18 cantó=20 el gallo.=19
+14:69 Y=1 la=2 criada=3 viéndole=4.5 otra vez,=6 comenzó=7 a decir=8.11 a los que=9 estaban allí:=10 Este=12 es=15 \add uno\add*= de=13 ellos.=14
+14:70 Mas=2 él=1 negó=4 otra vez.=3 Y=5 poco=7 después=6 otra vez=8 los que=9 estaban allí,=10 dijeron=11 a=12 Pedro:=13 Verdaderamente=14 \add tú\add*= eres=17 de=15 ellos;=16 porque=18.19 eres=21 Galileo,=20 y=22 tu=25 habla=23.24 es semejante.=26
+14:71 Y=2 él=1 comenzó=3 a echarse maldiciones=4 y=5 a jurar,=6.7 \add diciendo\add*:= No=8 conozco=9 a=10 ese=12 hombre=11 de que=13 habláis.=14
+14:72 Y=1 el gallo=4 cantó=5 la segunda vez;=2.3 y=6 Pedro=8.9 se acordó=7 de las=10 palabras=11 que=12 Jesús=15.16 le=14 había dicho:=13.17 Antes que=18 el gallo=19 cante=20 dos veces,=21 me=23 negarás=22 tres veces;=24 y=25 comenzó=26? a llorar.=27
+15:1 Y=1 luego=2 por=3 la=4 mañana,=5 hecho=7 consejo,=6 los=8 sumos sacerdotes=9 con=10 los=11 ancianos,=12 y=13 con los escribas,=14 y=15 con todo=16 el=17 concilio,=18 trajeron=22 a=20 Jesús=21 atado,=19 y=23 \add le\add*= entregaron=24 a=25 Pilato.=26
+15:2 Y=1 le=3 preguntó=2 Pilato:=4.5 ¿Eres=7 tú=6 el=8 Rey=9 de los=10 Judíos?=11 Y=13 respondiendo=14 él,=12 le=16 dijo:=15 « Tú=17 \add lo\add*= dices.=18 »
+15:3 Y=1 le=3 acusaban=2 los=4 príncipes de los sacerdotes=5 de muchas cosas.=6
+15:4 Y=2 le=6 preguntó=5 otra vez=4 Pilato,=1.3 diciendo:=7 ¿No=8 respondes=9 algo?=10 Mira=11 cuán muchas cosas=12 atestiguan=14 contra ti.=13
+15:5 Mas=2 Jesús=1.3 ni aun con eso=4.5? respondió,=6 de manera que=7 Pilato=9.10 se maravillaba.=8
+15:6 Empero=2 en=1 \add el día de\add*= la fiesta=3 les=5 soltaba=4 un=6 preso,=7 cualquiera que=8 pidiesen.=9
+15:7 Y=2 había=1 \add uno\add*= que=3 se llamaba=4 Barrabás,=5 preso=9 con=6 sus=7 compañeros de la revuelta,=8 que=10 en=11 una revuelta=12.13 habían hecho=15 una muerte.=14
+15:8 Y=1 la=3 multitud,=4 dando voces,=2 comenzó=5 a pedir=6 \add que les hiciese\add*= como=7 siempre=8 les=10 había hecho.=9
+15:9 Y=2 Pilato=1.3 les=5 respondió,=4 diciendo:=6 ¿Queréis=7 que os=9 suelte=8 al=10 Rey=11 de los=12 Judíos?=13
+15:10 Porque=2 conocía=1 que=3 por=4 envidia=5 le=7 habían entregado=6 los=8 príncipes de los sacerdotes.=9
+15:11 Mas=2 los=1 príncipes de los sacerdotes=3 incitaron=4 a la=5 multitud,=6 que=7 les=12 soltase=11 antes=8 a=9 Barrabás.=10
+15:12 Y=2 respondiendo=4 Pilato,=1.3 les=7 dice=6 otra vez:=5 ¿Qué=8 pues=9 queréis=10 que haga=11 de él que=12 llamáis=13 Rey=14 de los=15 Judíos?=16
+15:13 Y=2 ellos=1 volvieron a dar voces:=3.4 Crucifícale.=5.6
+15:14 Mas=2 Pilato=1.3 les=5 decía:=4 ¿Pues,=7 qué=6 mal=8 ha hecho?=9 Y=11 ellos=10 daban mayores voces:=12.13 Crucifícale.=14.15
+15:15 Y=2 Pilato,=1.3 queriendo=4 satisfacer=7.8.9 al=5 pueblo,=6 les=11 soltó=10 a=12 Barrabás,=13 y=14 entregó=15 a=16 Jesús,=17 azotado,=18 para que=19 fuese crucificado.=20
+15:16 Entonces=2 los=1 soldados=3 le=5 llevaron=4 dentro=6 de la=7 sala,=8 es a saber,=9.10 a la audiencia;=11 y=12 convocan=13 toda=14 la=15 cuadrilla,=16
+15:17 Y=1 le=3 visten=2 de púrpura,=4 y=5 le=7 ponen=6 una corona=10 tejida=8 de espinas;=9
+15:18 Y=1 comenzaron=2 a saludarle,=3.4 y decir:=0 Tengas gozo,=5 Rey=6 de los=7 Judíos.=8
+15:19 Y=1 le=3 herían=2 su=4 cabeza=5 con una caña,=6 y=7 escupían en=8 él,=9 y=10 le=15 hacían reverencia=14 hincadas=11 las=12 rodillas.=13
+15:20 Y=1 después que=2 le=4 hubieron escarnecido,=3 le=6 desnudaron=5 de la=7 púrpura,=8 y=9 le=11 vistieron=10 sus=12 propios=14.15 vestidos;=13 y=16 le=18 sacan=17 para=19 crucificarle.=20.21
+15:21 Y=1 cargaron=2 a uno=4 que pasaba,=3 (Simón=5 Cireneo=6 padre=10.11 de Alejandro=12 y=13 de Rufo,=14 que venía=7 del=8 campo,)=9 para que=15 llevase=16 su=19 cruz.=17.18
+15:22 Y=1 le=3 llevan=2 al=4 lugar=6 de Gólgota,=5 que=7 interpretado=9 quiere decir,=8 lugar=11 de la Calavera.=10
+15:23 Y=1 le=3 dieron=2 a beber=4 vino=6 mezclado con mirra;=5 mas=8 él=7 no=9 \add lo\add*= tomó.=10
+15:24 Y=1 cuando le hubieron crucificado,=2.3 repartieron=4 sus=7 vestidos,=5.6 echando=8 suertes=9 sobre=10 ellos,=11 qué=13 llevaría=14 cada uno.=12
+15:25 Y=2 era=1 la hora=3 de tercia=4 cuando=5 le=7 crucificaron.=6
+15:26 Y=1 el=3 título=4 escrito=8 de=5 su=7 causa=6 era,=2 EL=9 REY=10 DE LOS=11 JUDÍOS.=12
+15:27 Y=1 crucificaron=4 con=2 él=3 dos=5 ladrones,=6 uno=7 a=8 su=14? mano derecha,=9 y=10 otro=11 a=12 su=14 mano izquierda.=13
+15:28 Y=1 se cumplió=2 la=3 Escritura=4 que=5 dice:=6 Y=7 con=8 los inicuos=9 fue contado.=10
+15:29 Y=1 los que=2 pasaban=3 le=5 denostaban,=4 meneando=6 la=7 cabeza,=8 y=10 diciendo:=11 ¡Ah!=12 que=13 derribas=14 el=15 templo=16 de Dios,=0 y=17 en=18 tres=19 días=20 \add lo\add*= edificas:=21
+15:30 Sálvate=1 a ti mismo,=2 y=3 desciende=4 de=5 la=6 cruz.=7
+15:31 Y=2 de esta manera=1 también=3 los=4 príncipes de los sacerdotes=5 escarneciendo,=6 decían=12 unos a otros,=7.8 con=9 los=10 escribas:=11 A otros=13 salvó,=14 a sí mismo=15 no=16 puede=17 salvar.=18
+15:32 El=1 Cristo,=2 Rey=3.4 de=5 Israel,=6 descienda=7 ahora=8 de=9 la=10 cruz=11 para que=12 veamos=13 y=14 creamos.=15 También=16 los que=17 estaban crucificados con él,=18.19 le=21 denostaban.=20
+15:33 Y=2 cuando vino=1 la hora=3 de sexta,=4 fueron hechas=6 tinieblas=5 sobre=7 toda=8 la=9 tierra,=10 hasta=11 la hora=12 de nona.=13
+15:34 Y=1 a la=2 hora=3 de nona=4.5 exclamó=6 Jesús=7.8 a gran=10 voz,=9 diciendo:=11 « ¿Eloí,=12 Eloí,=13 lamma=14 sabachthani?=15 » que=16 interpretado,=18 quiere decir:=17 Dios=19.20 mío,=21 Dios=22.23 mío,=24 ¿por qué=25.26 me=27 has desamparado?=28
+15:35 Y=1 oyéndo\add lo\add*=5 unos=2 de los que=3 estaban allí,=4 decían:=6 He aquí,=7 a Elías=8 llama.=9
+15:36 Y=2 corrió=1 uno,=3 e=4 hinchiendo=5 de vinagre=7 una esponja,=6 y=9 poniéndo\add la\add*=8 en una caña,=10 le=12 dio de beber,=11 diciendo:=13 Dejad,=14 veamos=15 si=16 vendrá=17 Elías=18 a quitarle.=19.20
+15:37 Mas=2 Jesús,=1.3 dando=4 una grande=6 voz,=5 espiró.=7
+15:38 Entonces=1 el=2 velo=3 del=4 templo=5 se partió=6 en=7 dos=8 de=9 alto=10 a=11 bajo.=12
+15:39 Y=2 el=3 centurión,=4 que=5 estaba=6 delante=7.8 de él,=9 viendo=1 que=10 había espirado=13 así=11 clamando,=12 dijo:=14 Verdaderamente=15 este=18 hombre=16.17 era=20 el Hijo=19 de Dios.=21
+15:40 Y=2 también=3 estaban=1 \add algunas\add*= mujeres=4 mirando=7 de=5 lejos:=6 entre=8 las cuales=9 era=10 María=12 Magdalena,=13.14 y=15 María=16 madre=17.24 de=18 Santiago=19 el=20 menor=21 y=22 de Joses,=23 y=25 Salomé;=26
+15:41 Las cuales,=1 estando aún él=3.4? en=5 Galilea=6.7 le=9 seguían,=8 y=10 le=12 servían;=11 y=13 otras=14 muchas=15 que=16 juntamente con él habían subido=17.18 a=19 Jerusalem.=20
+15:42 ¶= Y=1 cuando fue=4 la tarde,=3 porque=5 era=6 la preparación,=7 esto=8 es,=9 la víspera del sábado,=10
+15:43 José=2 de=3.4 Arimatea,=5 senador=7 noble,=6 que=8 también=9 él=10 esperaba=11.12 el=13 reino=14 de=15 Dios,=16 vino,=1 y osadamente=17 entró=18 a=19 Pilato,=20 y=21 pidió=22 el=23 cuerpo=24 de=25 Jesús.=26
+15:44 Y=2 Pilato=1.3 se maravilló,=4 si=5 ya=6 fuese muerto;=7 y=8 haciendo venir=9 al=10 centurión,=11 le=13 preguntó,=12 si=14 era ya muerto.=15.16
+15:45 Y=1 como \add lo\add* entendió=2 del=3.4 centurión,=5 dio=6 el=7 cuerpo=8 a=9 José.=10
+15:46 El cual=1? compró=2 una sábana,=3 y=4 quitándole,=5.6 le envolvió=7 en la=8 sábana,=9 y=10 le=12 puso=11 en=13 un sepulcro=14 labrado=15.16.17 en=18 una roca;=19 y=20 revolvió=21 una piedra=22 a=23 la=24 puerta=25 del=26 sepulcro.=27
+15:47 Y=2 María=1.3 Magdalena,=4.5 y=6 María=7 \add madre\add*= de Joses,=8 miraban=9 donde=10 le ponían.=11
+16:1 Y=1 como pasó=2 el=3 sábado,=4 María=5 Magdalena,=6.7 y=8 María=9.10 \add madre\add*= de=11 Santiago,=12 y=13 Salomé,=14 compraron=15 drogas aromáticas,=16 para=17 venir=18 a ungirle.=19.20
+16:2 Y=1 muy=2 de mañana,=3 el=4 primer día=5 de la semana,=6 vienen=7 al=8.9 sepulcro,=10 ya salido=11 el=12 sol.=13
+16:3 Y=1 decían=2 entre=3 sí:=4 ¿Quién=5 nos=7 revolverá=6 la=8 piedra=9 de=10 la=11 puerta=12 del=13 sepulcro?=14
+16:4 Y=1 como miraron,=2 ven=3 la=6 piedra=7 revuelta;=4?.5 porque=9 era=8 grande.=10
+16:5 Y=1 entradas=2 en=3 el=4 sepulcro,=5 vieron=6 un mancebo=7 sentado=8 a=9 la=10 mano derecha=11 cubierto=12 de una ropa larga=13 \add y\add*= blanca;=14 y=15 se espantaron.=16
+16:6 Mas=2 él=1 les=4 dice:=3 No=5 tengáis miedo:=6 buscáis=8 a Jesús=7 Nazareno,=9.10 que=11 fue crucificado:=12 resucitado ha,=13 no=14 está=15 aquí:=16 he aquí=17 el=18 lugar=19 donde=20 le=22 pusieron.=21
+16:7 Mas=1 id,=2 decid=3 a=4 sus=6 discípulos=5 y=7 a=8 Pedro,=9 que=10 él va antes=11 que vosotros=12 a=13 Galilea:=14.15 allí=16 le=17 veréis,=18 como=19 os=21 dijo.=20
+16:8 Y=1 ellas se fueron=2 huyendo=4 prestamente=3 del=5.6 sepulcro;=7 porque=9 las=10 había tomado=8 temblor=11 y=12 espanto;=13 ni=14.15? decían=17 nada=16 a nadie;=15 porque=19 tenían miedo.=18
+16:9 Mas=2 como Jesús resucitó=1? por la mañana,=3 el primer día=4 de la semana,=5 apareció=6 primeramente=7 a=9 María=8 Magdalena,=10 de=11 la cual=12 había echado=13 siete=14 demonios.=15
+16:10 Y yendo=2 ella,=1 lo hizo saber=3 a los que=4 habían estado=7 con=5 él,=6 \add que estaban\add*= tristes=8 y=9 llorando.=10
+16:11 Y ellos=1 como oyeron=2 que=3 vivía,=4 y=5 que había sido visto=6 de=7 ella,=8 no lo creyeron.=9
+16:12 Mas=2 después=1.3 apareció=8 en=9 otra=10 forma=11 a dos=4 de=5 ellos=6 que iban caminando,=7 yendo=12 al=13 campo.=14
+16:13 Y ellos=1 fueron,=2 y \add lo\add* hicieron saber=3 a los=4 otros;=5 mas ni aun=6 a ellos=7 creyeron.=8
+16:14 ¶= Posteriormente=1 se apareció=6 a los=4 once,=5 estando sentados a la mesa;=2.3? y=7 les zahirió=8 su=11 incredulidad=9.10 y=12 la dureza de corazón,=13 que=14 no=19 hubiesen creído=20 a los que=15 le=17 habían visto=16 resucitado.=18
+16:15 Y=1 les=3 dijo:=2 « Id=4 por=5 todo=8 el=6 mundo,=7 y predicad=9 el=10 evangelio=11 a toda=12 criatura.=13.14
+16:16 El que=1 creyere,=2 y=3 fuere bautizado,=4 será salvo;=5 mas=7 el que=6 no creyere,=8 será condenado.=9
+16:17 Y=2 estas=5 señales=1 seguirán=6 a los que=3 creyeren:=4 En=7 mi=10 nombre=8.9 echarán fuera=12 demonios:=11 hablarán=14 nuevas=15 lenguas:=13
+16:18 Alzarán=2 serpientes;=1 y si=3 bebieren=6 cosa mortífera,=4.5 no=7.8 les=9 dañará:=10 sobre=11 los enfermos=12 pondrán=14 las manos,=13 y=15 sanarán.=16.17 »
+16:19 Y=2.3? el=1 Señor,=4 después que=5 les=8 habló,=6.7 fue recibido arriba=9 en=10 el=11 cielo,=12 y=13 se asentó=14 a=15 la diestra=16 de=17 Dios.=18
+16:20 Y=2 ellos,=1 saliendo,=3 predicaron=4 en todas partes,=5 obrando con \add ellos\add*=8 el=6 Señor,=7 y=9 confirmando=12 la=10 palabra=11 con=13 las=14 señales=16 que se seguían.=15 Amén.=17
