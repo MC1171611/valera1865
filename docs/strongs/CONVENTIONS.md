@@ -6,6 +6,10 @@ places where Mateo is inconsistent and a choice is needed before other books are
 
 Status: **draft for review**. Nothing here is final until marked as decided.
 
+Decided so far: dictionary (lemma) numbers, not form numbers (section 12, item 1); names and 3588 follow the
+Greek (item 3); numbers on supplied words (item 5). the article gets its own row (item 2);
+the words of Jesus are marked in the data. All Vince, 2026-12-29. Possessives and similar words are split from their noun (item 6).
+
 ---
 
 ## 1. The unit of tagging: one row = one Greek correspondence
@@ -23,15 +27,15 @@ Each WPL row is the Spanish word or phrase that renders one Greek word (or a tig
 
 ## 2. Several numbers on one row
 
-- Up to 4 numbers per row (Mateo: 1 → 13,569 rows; 2 → 2,023; 3 → 343; 4 → 36).
+- Up to 4 numbers per row.
 - **Numbers are listed in Greek word order**, not Spanish order:
-  - `a su pueblo` → 3588, 2992, 846 (τὸν λαὸν αὐτοῦ)
-  - `el Señor` → 5259, 3588, 2962 (ὑπὸ τοῦ κυρίου)
+  - `cuando le vieron,` → 1492, 846 (ἰδόντες αὐτὸν)
+  - `el` → 5259, 3588 (ὑπὸ τοῦ, before `Señor` 2962)
   - `Juan` → 846, 3588, 2491 (αὐτὸς ὁ Ἰωάννης)
 - Use several numbers when the Spanish cannot be split without breaking a word or an idiom:
-  - `conviene` → 4241, 2076 (πρέπον ἐστίν)
+  - `conviene` → 4241, 1510 (πρέπον ἐστίν)
   - `haber concebido` → 1722, 1064, 2192 (ἐν γαστρὶ ἔχουσα)
-  - `que interpretado quiere decir:` → 3739, 2076, 3177
+  - `que interpretado quiere decir:` → 3739, 1510, 3177
 
 ## 3. The Greek article (3588)
 
@@ -68,13 +72,14 @@ Fixed phrases stay together: `en pos de` → 3694 · `al rededor de` → 4012 ·
   (`le` 154/159, `su` 106/111, `sus` 65/68).
 - Enclitic pronouns stay on the verb row, with 846 added when the Greek has it:
   `dejarla` → 630, 846 · `a adorarle.` → 4352, 846.
-- First and second person: see section 12, item 1 (inconsistent).
+- First and second person → the dictionary number: **1473** (ἐγώ: yo, me, mí, mi, nos, nosotros, nuestro) and
+  **4771** (σύ: tú, te, ti, tu, os, vosotros, vuestro).
 
 ## 6. Verbs
 
 - One row per Greek verb, including Spanish auxiliaries and reflexive `se`:
   `he venido` → 2064 · `se cumpliese` → 4137 · `habéis de comer,` → 5315.
-- `es` → 2076 (67) or 1510 (27) — see section 12, item 1.
+- Every form of εἰμί (`es`, `son`, `era`, `será`, `sea`…) → the dictionary number **1510**.
 
 ## 7. Conjunctions and particles
 
@@ -114,42 +119,73 @@ Fixed phrases stay together: `en pos de` → 3694 · `al rededor de` → 4012 ·
 - Leading `¿` (171), `¡` (27), `(` and `[` stay attached the same way.
 - Bracketed text not found in the Greek (1:11 `[a Joacim; y Joacim engendró]`) is untagged.
 - **WJ column**: `TRUE` on every row spoken by Jesus; speech introductions (`dijo:`) are not marked.
+  The marks belong in the data (`\wj` in the tagged USFM). The color is a display setting: each reader can turn the red on or off.
 
 ---
 
 ## 12. Inconsistencies to decide before tagging other books
 
-1. **Pronoun and verb numbers: form numbers or dictionary (lemma) numbers.**
-   Strong's has separate numbers for many inflected forms. Mateo uses both systems:
+1. **DECIDED 2026-12-29 (Vince): dictionary (lemma) numbers, not form numbers.**
+   Strong's has separate numbers for many inflected forms, and Mateo mixed both systems. The form numbers in
+   the spreadsheet were converted (806 cells in `MAT`; `2JN` had none):
 
-   | Spanish | Form numbers | Dictionary number |
+   | Dictionary number | Form numbers it replaces | Cells changed |
    |---|---|---|
-   | os | 5213, 5209 (78) | 4771 (25) |
-   | te | 4571, 4671 (35) | 4771 (16) |
-   | me | 3165, 3427, 3450 (32) | 1473 (5) |
-   | vosotros | 5210, 5216, 5209 (38) | 4771 (13) |
-   | nos | 2248, 2254 (5) | 1473 (2) |
-   | es | 2076 (67) | 1510 (27) |
+   | 1473 ἐγώ | 1691, 1698, 1700, 2248, 2249, 2254, 2257, 3165, 3427, 3450 | 191 |
+   | 4771 σύ | 4571, 4671, 4675, 5209, 5210, 5213, 5216 | 342 |
+   | 1510 εἰμί | 1488, 1498, 1511, 1526, 2070, 2071, 2075, 2076, 2077, 2252, 2258, 2277, 2468, 5600, 5607 | 214 |
+   | 3778 οὗτος | 5023, 5024, 5025, 5026, 5124–5130 | 59 |
 
-   Choosing the dictionary numbers (1473, 4771, 1510) matches what the tagged Greek texts and most modern
-   tools use, and makes the concordance/lexicon cleaner. Choosing form numbers matches older KJV-style
-   tagging. Either way, the other numbers can be converted automatically.
+   Not converted, because Strong's gives them entries of their own rather than calling them a case or person of
+   another word: 2036 (εἶπον), 4483 and 2046 (said), 1492 (saw), 2400 and 2396 (he aquí), 5315 (ate), 4119 and 4118 (more, most).
+   Robinson's tagged text files several of these under 3004, 3708 and 4183. Vince confirmed on 2026-12-29 that
+   Strong's own entries are kept.
 
-2. **Article on its own row or joined to the noun.** Both occur for the same construction:
-   `la` (3588) + `nave` (4143) on two rows, but `la transmigración` → 3588, 3350 on one row
-   (`el/la/los/las` alone as 3588: 482 rows; article joined to its noun with 3588 plus the noun's number:
-   535 rows).
-   Suggestion: give the article its own row whenever the Spanish article directly renders the Greek article,
-   and join only when something comes between them (`su padre,` → 3588, 3962).
+2. **DECIDED 2026-12-29 (Vince): split a row where a separate part of the Spanish translates its own Greek word.**
+   Anything that translates a single Greek word stays whole, however long it is. Applied in Mateo:
+   956 rows were split for the article (1,023 rows added), then 320 more under item 6 (401 rows added). 2 Juan needed none.
 
-3. **Names with and without 3588.** `Jesús` alone has 3588 141 times and not 20 times; `Dios` 24 / 26;
-   `Pedro` 16 / 8. Some are real Greek differences; others may be oversights. Check against the Greek text.
+   | Case | Example |
+   |---|---|
+   | Article, or preposition + article | `el` 3588 \| `mancebo` 3495 · `de los` 3588 \| `cielos` 3772 · `del` 3588 \| `hombre` 444 |
+   | Preposition standing for a Greek article | `de` 3588 \| `Dios` 2316 · `a` 3588 \| `Jesús` 2424 |
+   | Relative or pronoun | `lo que` 3588 \| `fue sembrado` 4687 · `ellos` 3588 \| `dijeron:` 2036 |
+   | `está`, `estaba` supplied beside an adverb or preposition: with the relative | `que está` 3588 \| `en` 1722 \| `los cielos` 3772 |
+   | `está`, `son`, `fue` as part of a verb form or adjective: with that word | `el que` 3588 \| `está sentado` 2521 · `los que` 3588 \| `son grandes` 3173 |
+   | Contraction of a Greek preposition and article: both numbers | `al` 1519, 3588 \| `templo,` 2411 |
+   | A long rendering of one Greek word | `los` 3588 \| `príncipes de los sacerdotes` 749 |
+   | Greek article with no Spanish word of its own: stays on the noun | `Jesús` 3588, 2424 · `miedo.` 3588, 5401 |
+   | Spanish article where the Greek has none: stays on the noun | `el ángel` 32 |
+   | Idiom that cannot be divided: stays whole | `para siempre.` 1519, 3588, 165 |
 
-4. **Repeated numbers on neighbouring rows.** 27 places where two neighbouring rows carry the same number.
-   Most are genuine (`Señor, Señor,`), but some look like copy errors:
-   6:25 `vida` | `no` both 5590 (`no` is probably 3780, οὐχί).
+   When a row is split, the last piece usually keeps the old `Line` number and the others take free numbers before it
+   (or a decimal, when there is none), so `Line` stays unique and in order.
 
-5. **Supplied words that render an article** (`\add hijo\add*` → 3588). Keep tagging these, or always leave
-   `\add` untagged?
+3. **DECIDED 2026-12-29: names follow the Greek.** 3588 when the Greek has the article, none when it doesn't.
+   Mateo was checked against the Greek; the 5 names that lacked it were corrected.
+
+4. **SETTLED 2026-12-29: repeated numbers.** When one Greek word is split over two Spanish rows, both rows carry its
+   number (`recibirán` | `por heredad.` → 2816). The copy errors found in Mateo (6:25, 24:21 and others) were corrected.
+
+5. **DECIDED 2026-12-29: supplied words.** An `\add` word keeps a number when a Greek word stands behind it
+   (`\add hijo\add*` → 3588, nine such rows in Mateo); otherwise it stays untagged.
+
+6. **DECIDED 2026-12-29 (Vince): possessives, demonstratives and similar words get their own row.**
+
+   | Case | Example |
+   |---|---|
+   | Possessive or demonstrative + noun | `su` 846 \| `nombre` 3588, 3686 · `esta` 3778 \| `piedra,` 3588, 3037 |
+   | The same after `a`, `de`, `con` that stands for the Greek article | `a` 3588 \| `su` 846 \| `pueblo` 2992 |
+   | Possessive where the Greek has only the article | `sus` 3588 \| `discípulos,` 3101 |
+   | Adjective or number + noun | `con gran` 3173 \| `voz,` 5456 |
+   | Object pronoun before the verb | `le` 846 \| `vistieron` 1746 |
+   | Preposition + noun | `de` 575 \| `lejos` 3113 |
+
+   Stays whole:
+
+   - One Greek word whose translation wraps around another: `como los diez oyeron` 191, 3588, 1176 · `cuando le vieron,` 1492, 846.
+   - One Greek word that is a phrase in Spanish, with its article: `los de Herodes,` 3588, 2265.
+   - A `y` or `como` with no Greek word of its own, which belongs to the verb: `y le adoraron,` 4352, 846.
+   - Fixed expressions: `por tanto`, `¿por qué`, `cualquiera que`, `hasta que`, `he menester`.
 
 See `MAT-wpl-issues.md` for invalid numbers and text differences.
