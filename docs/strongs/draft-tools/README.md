@@ -12,6 +12,9 @@ Working files for the Mark draft. Nothing here changes the Bible text or `RV1865
 
 The scripts use the working paths `/tmp/w` and `/tmp/gk/tr`; adjust them before running.
 
+`MRK-draft.txt` now holds all 16 chapters. Mark 1 was reviewed without corrections; Mark 2–16 wait for review.
+`out2.py` builds the review workbook for Mark 2–16.
+
 Blind test (2026-12-29, against commit 1cd9079): 1,348 places compared, 11 mistakes in the draft (0.8%), 8 of them caught by the
 checks, plus one speech (8:2) wrongly marked as words of Jesus.
 Lessons: added `su` stays untagged and 3588 stays on the noun; `no` before `a nadie` also takes 3367; `de` or `a` standing for
