@@ -40,6 +40,8 @@ About 16,000 word rows; 330 have no Strong's number (mostly `\add` words and `¶
 > - Second pass, the same day: a blind re-tagging of chapters 8, 17 and 28 led to 97 more corrected rows, at the end of the
 >   same CSV. 71 used 3004 or 3708 where the Greek form belongs to 2036 (said), 1492 (saw), 2396 or 3700, mostly in chapters 18-28;
 >   18 rows (9 pairs) had their numbers swapped with a neighbouring row (8:13 `su` | `criado`); 8 rows moved an article to its contraction.
+> - Third correction, approved by Vince 2026-12-29: 8 rows in six verses (1:25, 5:25, 6:17, 13:24, 19:9, 22:3), at the end of
+>   the same CSV.
 > - Words of Jesus: 14 rows that lacked the mark now have it: 4:10 `Vete,`, 14:16, 14:18, 26:25 `Tú lo has dicho.` and
 >   28:9 `Tengáis gozo.`
 > - Limit of the check: it finds a number whose Greek word is not in the verse, or is used more often than the Greek
