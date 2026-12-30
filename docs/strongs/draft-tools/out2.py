@@ -10,7 +10,7 @@ S={} # settled by approved rules: not shown
 for x in '''9:8 no;9:8 más;9:25 no;9:25 más;10:8 no;10:8 más;12:21 ni;12:21 tampoco;7:12 no;9:43 dos;9:45 dos;8:19 cinco mil,;8:20 cuatro mil,;11:4 dos caminos;;12:29 mandamiento;6:33 muchos,;6:2 que;10:45 tampoco;10:2 preguntaron:;10:14 venir,;11:4 dos caminos;'''.split(';'):
     if ' ' in x: S.setdefault(x.split(' ',1)[0],set()).add(x.split(' ',1)[1].rstrip(';'))
 ONE={ # individual questions
-'2:7 Decían:':"The Greek verb (3004) belongs to an earlier phrase; this word has no Greek of its own, so it has no number.",
+'2:7 Decían:':"I found no Greek word for this in Robinson's text, so it has no number.",
 '2:21 mismo':"The Greek is a pronoun, 'its' (846); the Spanish says 'mismo'. I put 846 there.",
 '2:26 siendo':"The Greek is 'in the time of' (1909). I put it on 'siendo'.",
 '3:20 ni aun':"'ni aun' carries both Greek negatives (3361, 3383).",
@@ -67,7 +67,7 @@ for t,(n,l) in GR.items():
 z=lambda s:s.rstrip(';')
 ONE={z(k):v for k,v in ONE.items()}
 used=set();one=[];gr=[];rest=[]
-def info(k,r): return (f"Mark {k[0]}:{k[1]}",r[0],', '.join(map(str,r[1])),' '.join(gk(g[k][i-1][0]) for i in r[4]))
+def info(k,r): return (f"Mark {k[0]}:{k[1]}",r[0],', '.join(map(str,r[1])),' '.join(gk(g[k][i-1][0]) for i in r[4] if i))
 for k,rows in d.items():
     if k[0]==1: continue
     for r in rows:
